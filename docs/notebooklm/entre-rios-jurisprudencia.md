@@ -2,163 +2,19 @@
 
 Fuente: SAIJ (datos publicos). Verificar cada cita en la URL indicada antes de usarla en un escrito.
 
-## Recurso de inaplicabilidad de ley, admisibilidad del recurso, cuestiones de hecho y prueba
+## Quiebra, cesación de pagos
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086713
-- **Caratula:** Medina Marina Soledad c/ s/ Quiebra
-- **Fecha:** 2026-11-26
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** recurso de inaplicabilidad de ley, admisibilidad del recurso, cuestiones de hecho y prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3176-800isoiramus
-
-La mera discrepancia del recurrente con la valoración probatoria efectuada por los tribunales ordinarios acerca de la existencia del estado de cesación de pagos no satisface los requisitos de fundamentación exigidos para habilitar la instancia...
-
----
-
-## Cesación de pagos, créditos personales
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086709
+- **Numero:** I0086708
 - **Caratula:** Medina Marina Soledad c/ s/ Quiebra
 - **Fecha:** 2026-11-26
 - **Provincia:** Entre Ríos
 - **Materia:** COMERCIAL
-- **Descriptores:** cesación de pagos, créditos personales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9076-800isoiramus
+- **Descriptores:** quiebra, cesación de pagos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8076-800isoiramus
 
-La utilización sucesiva de créditos para afrontar obligaciones contraídas con anterioridad constituye una circunstancia relevante para determinar la existencia del estado de cesación de pagos, cuando dicho mecanismo incrementa progresivamente el...
-
----
-
-## Quiebra, defensa del consumidor
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086706
-- **Caratula:** Medina Marina Soledad c/ s/ Quiebra
-- **Fecha:** 2026-11-26
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** quiebra, defensa del consumidor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6076-800isoiramus
-
-El análisis de la procedencia del pedido de propia quiebra de una persona sobreendeudada por obligaciones derivadas de relaciones de consumo requiere una interpretación integrada de la legislación concursal y de las disposiciones constitucionales y...
-
----
-
-## Quiebra, cesación de pagos, remuneración
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086707
-- **Caratula:** Medina Marina Soledad c/ s/ Quiebra
-- **Fecha:** 2026-11-26
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** quiebra, cesación de pagos, remuneración
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7076-800isoiramus
-
-La estabilidad laboral y la percepción regular de una remuneración no resultan suficientes para descartar el estado de cesación de pagos, cuya configuración debe determinarse atendiendo a la capacidad efectiva del deudor para cumplir regularmente...
-
----
-
-## Cesación de pagos, estado de insolvencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086716
-- **Caratula:** Pérez, Melanie Azul c/ s/ Pedido de quiebra
-- **Fecha:** 2026-11-26
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** cesación de pagos, insolvencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6176-800isoiramus
-
-La obtención de nuevos créditos para refinanciar obligaciones preexistentes debe valorarse como un hecho revelador del estado de cesación de pagos cuando genera un incremento progresivo del pasivo y dificulta la superación de la situación de...
-
----
-
-## Cesación de pagos, recurso de inaplicabilidad de ley, doctrina de la arbitrariedad
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086712
-- **Caratula:** Medina Marina Soledad c/ s/ Quiebra
-- **Fecha:** 2026-11-26
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** cesación de pagos, recurso de inaplicabilidad de ley, arbitrariedad
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2176-800isoiramus
-
-La determinación de la existencia del estado de cesación de pagos constituye una cuestión de hecho y prueba reservada, como regla, a los tribunales de mérito, cuya revisión mediante el recurso extraordinario de inaplicabilidad de ley requiere la...
-
----
-
-## Cesación de pagos, remuneración
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086715
-- **Caratula:** Pérez, Melanie Azul c/ s/ Pedido de quiebra
-- **Fecha:** 2026-11-26
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** cesación de pagos, remuneración
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5176-800isoiramus
-
-El cumplimiento de las obligaciones financieras mediante descuentos automáticos sobre los haberes no excluye necesariamente la existencia del estado de cesación de pagos cuando dichos descuentos comprometen los recursos necesarios para satisfacer...
-
----
-
-## Cesación de pagos, estado de insolvencia, entidades financieras
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086719
-- **Caratula:** Pérez, Melanie Azul c/ s/ Pedido de quiebra
-- **Fecha:** 2026-11-26
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** cesación de pagos, insolvencia, entidades financieras
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9176-800isoiramus
-
-La valoración de la información registrada en la Central de Deudores del Sistema Financiero debe atender a las calificaciones que revelan un elevado riesgo de insolvencia o la irrecuperabilidad de las acreencias, por constituir indicadores objetivos...
-
----
-
-## Quiebra, cesación de pagos, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086720
-- **Caratula:** Pérez, Melanie Azul c/ s/ Pedido de quiebra
-- **Fecha:** 2026-11-26
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** quiebra, cesación de pagos, valoración de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0276-800isoiramus
-
-El reconocimiento del estado de cesación de pagos efectuado por el propio deudor constituye uno de los hechos reveladores contemplados por el art. 79, inc. 1, de la Ley 24.522, pero no resulta suficiente por sí solo para declarar la quiebra, pues...
-
----
-
-## Quiebra, facultades jurisdiccionales
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086718
-- **Caratula:** Pérez, Melanie Azul c/ s/ Pedido de quiebra
-- **Fecha:** 2026-11-26
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** quiebra, tutela judicial efectiva
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8176-800isoiramus
-
-La invocación de vías alternativas para solucionar el sobreendeudamiento del consumidor, sin individualizar mecanismos concretos e idóneos para superar su situación patrimonial, resulta insuficiente para justificar el rechazo del pedido de propia...
+La ausencia de bienes susceptibles de liquidación no constituye un impedimento autónomo para la declaración de la propia quiebra, pues la legislación concursal contempla la posibilidad de tramitar procesos falenciales en los que se verifica...
 
 ---
 
@@ -178,6 +34,22 @@ La valoración judicial de la situación de sobreendeudamiento del consumidor de
 
 ---
 
+## Gratuidad del procedimiento, depósito previo, defensa del consumidor
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086710
+- **Caratula:** Medina Marina Soledad c/ s/ Quiebra
+- **Fecha:** 2026-11-26
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** beneficio de gratuidad, depósito previo, defensa del consumidor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0176-800isoiramus
+
+El beneficio de gratuidad previsto en la legislación de defensa del consumidor comprende la exención del depósito previo requerido para acceder a la instancia extraordinaria provincial cuando la pretensión se encuentra vinculada con el...
+
+---
+
 ## Quiebra, cesación de pagos
 
 - **Tipo:** Jurisprudencia
@@ -194,35 +66,19 @@ La dispensa del cumplimiento de determinados requisitos formales prevista en el 
 
 ---
 
-## Quiebra, facultades del juez, cesación de pagos
+## Cesación de pagos, remuneración
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086717
+- **Numero:** I0086715
 - **Caratula:** Pérez, Melanie Azul c/ s/ Pedido de quiebra
 - **Fecha:** 2026-11-26
 - **Provincia:** Entre Ríos
 - **Materia:** COMERCIAL
-- **Descriptores:** quiebra, facultades del juez, cesación de pagos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7176-800isoiramus
+- **Descriptores:** cesación de pagos, remuneración
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5176-800isoiramus
 
-Ante la existencia de dudas acerca de la configuración de los presupuestos de apertura del proceso falencial solicitado por el propio consumidor, el juez puede ejercer las facultades ordenatorias y disponer medidas de investigación destinadas a...
-
----
-
-## Gratuidad del procedimiento, depósito previo, defensa del consumidor
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086710
-- **Caratula:** Medina Marina Soledad c/ s/ Quiebra
-- **Fecha:** 2026-11-26
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** beneficio de gratuidad, depósito previo, defensa del consumidor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0176-800isoiramus
-
-El beneficio de gratuidad previsto en la legislación de defensa del consumidor comprende la exención del depósito previo requerido para acceder a la instancia extraordinaria provincial cuando la pretensión se encuentra vinculada con el...
+El cumplimiento de las obligaciones financieras mediante descuentos automáticos sobre los haberes no excluye necesariamente la existencia del estado de cesación de pagos cuando dichos descuentos comprometen los recursos necesarios para satisfacer...
 
 ---
 
@@ -242,34 +98,163 @@ La situación de sobreendeudamiento del consumidor debe examinarse mediante una 
 
 ---
 
-## Quiebra, cesación de pagos
+## Cesación de pagos, recurso de inaplicabilidad de ley, doctrina de la arbitrariedad
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086708
+- **Numero:** I0086712
+- **Caratula:** Medina Marina Soledad c/ s/ Quiebra
+- **Fecha:** 2026-11-26
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** cesación de pagos, recurso de inaplicabilidad de ley, arbitrariedad
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2176-800isoiramus
+
+La determinación de la existencia del estado de cesación de pagos constituye una cuestión de hecho y prueba reservada, como regla, a los tribunales de mérito, cuya revisión mediante el recurso extraordinario de inaplicabilidad de ley requiere la...
+
+---
+
+## Cesación de pagos, estado de insolvencia, entidades financieras
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086719
+- **Caratula:** Pérez, Melanie Azul c/ s/ Pedido de quiebra
+- **Fecha:** 2026-11-26
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** cesación de pagos, insolvencia, entidades financieras
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9176-800isoiramus
+
+La valoración de la información registrada en la Central de Deudores del Sistema Financiero debe atender a las calificaciones que revelan un elevado riesgo de insolvencia o la irrecuperabilidad de las acreencias, por constituir indicadores objetivos...
+
+---
+
+## Recurso de inaplicabilidad de ley, admisibilidad del recurso, cuestiones de hecho y prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086713
+- **Caratula:** Medina Marina Soledad c/ s/ Quiebra
+- **Fecha:** 2026-11-26
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** recurso de inaplicabilidad de ley, admisibilidad del recurso, cuestiones de hecho y prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3176-800isoiramus
+
+La mera discrepancia del recurrente con la valoración probatoria efectuada por los tribunales ordinarios acerca de la existencia del estado de cesación de pagos no satisface los requisitos de fundamentación exigidos para habilitar la instancia...
+
+---
+
+## Quiebra, cesación de pagos, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086720
+- **Caratula:** Pérez, Melanie Azul c/ s/ Pedido de quiebra
+- **Fecha:** 2026-11-26
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** quiebra, cesación de pagos, valoración de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0276-800isoiramus
+
+El reconocimiento del estado de cesación de pagos efectuado por el propio deudor constituye uno de los hechos reveladores contemplados por el art. 79, inc. 1, de la Ley 24.522, pero no resulta suficiente por sí solo para declarar la quiebra, pues...
+
+---
+
+## Quiebra, defensa del consumidor
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086706
 - **Caratula:** Medina Marina Soledad c/ s/ Quiebra
 - **Fecha:** 2026-11-26
 - **Provincia:** Entre Ríos
 - **Materia:** COMERCIAL
-- **Descriptores:** quiebra, cesación de pagos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8076-800isoiramus
+- **Descriptores:** quiebra, defensa del consumidor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6076-800isoiramus
 
-La ausencia de bienes susceptibles de liquidación no constituye un impedimento autónomo para la declaración de la propia quiebra, pues la legislación concursal contempla la posibilidad de tramitar procesos falenciales en los que se verifica...
+El análisis de la procedencia del pedido de propia quiebra de una persona sobreendeudada por obligaciones derivadas de relaciones de consumo requiere una interpretación integrada de la legislación concursal y de las disposiciones constitucionales y...
 
 ---
 
-## Derecho laboral, fecha cierta, ingreso al trabajo, carga probatoria dinámica, prueba testimonial
+## Quiebra, facultades del juez, cesación de pagos
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085874
-- **Caratula:** Muñóz Griselda María Lucrecia c/ Lonardi Álvaro c/ s/ Cobro de pesos y entrega de certificación laboral
+- **Numero:** I0086717
+- **Caratula:** Pérez, Melanie Azul c/ s/ Pedido de quiebra
+- **Fecha:** 2026-11-26
 - **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, fecha cierta, ingreso al trabajo, carga probatoria dinámica, prueba testimonial
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4785-800isoiramus
+- **Materia:** COMERCIAL
+- **Descriptores:** quiebra, facultades del juez, cesación de pagos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7176-800isoiramus
 
-Para que la prueba testimonial sea suficiente para desvirtuar las constancias de registración llevadas en legal forma por el empleador (como recibos y asientos documentales), las declaraciones deben ser de una "fornida contundencia", y deben ser...
+Ante la existencia de dudas acerca de la configuración de los presupuestos de apertura del proceso falencial solicitado por el propio consumidor, el juez puede ejercer las facultades ordenatorias y disponer medidas de investigación destinadas a...
+
+---
+
+## Cesación de pagos, estado de insolvencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086716
+- **Caratula:** Pérez, Melanie Azul c/ s/ Pedido de quiebra
+- **Fecha:** 2026-11-26
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** cesación de pagos, insolvencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6176-800isoiramus
+
+La obtención de nuevos créditos para refinanciar obligaciones preexistentes debe valorarse como un hecho revelador del estado de cesación de pagos cuando genera un incremento progresivo del pasivo y dificulta la superación de la situación de...
+
+---
+
+## Quiebra, cesación de pagos, remuneración
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086707
+- **Caratula:** Medina Marina Soledad c/ s/ Quiebra
+- **Fecha:** 2026-11-26
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** quiebra, cesación de pagos, remuneración
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7076-800isoiramus
+
+La estabilidad laboral y la percepción regular de una remuneración no resultan suficientes para descartar el estado de cesación de pagos, cuya configuración debe determinarse atendiendo a la capacidad efectiva del deudor para cumplir regularmente...
+
+---
+
+## Quiebra, facultades jurisdiccionales
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086718
+- **Caratula:** Pérez, Melanie Azul c/ s/ Pedido de quiebra
+- **Fecha:** 2026-11-26
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** quiebra, tutela judicial efectiva
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8176-800isoiramus
+
+La invocación de vías alternativas para solucionar el sobreendeudamiento del consumidor, sin individualizar mecanismos concretos e idóneos para superar su situación patrimonial, resulta insuficiente para justificar el rechazo del pedido de propia...
+
+---
+
+## Cesación de pagos, créditos personales
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086709
+- **Caratula:** Medina Marina Soledad c/ s/ Quiebra
+- **Fecha:** 2026-11-26
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** cesación de pagos, créditos personales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9076-800isoiramus
+
+La utilización sucesiva de créditos para afrontar obligaciones contraídas con anterioridad constituye una circunstancia relevante para determinar la existencia del estado de cesación de pagos, cuando dicho mecanismo incrementa progresivamente el...
 
 ---
 
@@ -285,6 +270,21 @@ Para que la prueba testimonial sea suficiente para desvirtuar las constancias de
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6274-800isoiramus
 
 Si la sentencia que decreta el divorcio vincular no fija una fecha determinada de extinción de la comunidad de bienes, aún cuando se cite el art. 480 CCC, frente al planteo nulificatorio, debe resaltarse que si del escrito promocional se planteó la...
+
+---
+
+## Derecho laboral, fecha cierta, ingreso al trabajo, carga probatoria dinámica, prueba testimonial
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085874
+- **Caratula:** Muñóz Griselda María Lucrecia c/ Lonardi Álvaro c/ s/ Cobro de pesos y entrega de certificación laboral
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** Derecho laboral, fecha cierta, ingreso al trabajo, carga probatoria dinámica, prueba testimonial
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4785-800isoiramus
+
+Para que la prueba testimonial sea suficiente para desvirtuar las constancias de registración llevadas en legal forma por el empleador (como recibos y asientos documentales), las declaraciones deben ser de una "fornida contundencia", y deben ser...
 
 ---
 
@@ -316,22 +316,6 @@ Cuando la relación laboral se encuentra formalmente registrada (registración q
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9966-800isoiramus
 
 La valoración de los presupuestos de procedencia de las medidas cautelares admite una ponderación interrelacionada de la verosimilitud del derecho y el peligro en la demora, de modo que la mayor intensidad de uno de ellos permite atenuar la...
-
----
-
-## Medidas cautelares, contracautela, fianza
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086700
-- **Caratula:** Ríos Oscar Fabián c/ Superior Gobierno de la Provincia de Entre Ríos y otro s/ medida cautelar innovativa
-- **Fecha:** 2026-10-26
-- **Provincia:** Entre Ríos
-- **Materia:** ADMINISTRATIVO
-- **Descriptores:** medidas cautelares, contracautela, fianza
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0076-800isoiramus
-
-La fianza personal del solicitante de una medida cautelar resulta insuficiente cuando no proporciona una garantía adicional a la derivada del principio de responsabilidad patrimonial universal, en atención a la finalidad resarcitoria de la...
 
 ---
 
@@ -367,19 +351,19 @@ Corresponde disponer cautelarmente el levantamiento del bloqueo de registros san
 
 ---
 
-## Medidas cautelares, prescripción adquisitiva, tierras fiscales
+## Medidas cautelares, contracautela, fianza
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086701
+- **Numero:** I0086700
 - **Caratula:** Ríos Oscar Fabián c/ Superior Gobierno de la Provincia de Entre Ríos y otro s/ medida cautelar innovativa
 - **Fecha:** 2026-10-26
 - **Provincia:** Entre Ríos
 - **Materia:** ADMINISTRATIVO
-- **Descriptores:** medidas cautelares, usucapión, tierras fiscales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1076-800isoiramus
+- **Descriptores:** medidas cautelares, contracautela, fianza
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0076-800isoiramus
 
-La existencia de un proceso judicial pendiente en el que se discute la titularidad del inmueble constituye una circunstancia que debe ponderarse al examinar la procedencia de una tutela cautelar frente a restricciones administrativas que afectan la...
+La fianza personal del solicitante de una medida cautelar resulta insuficiente cuando no proporciona una garantía adicional a la derivada del principio de responsabilidad patrimonial universal, en atención a la finalidad resarcitoria de la...
 
 ---
 
@@ -399,6 +383,22 @@ La ausencia de constancias que acrediten la notificación fehaciente y los funda
 
 ---
 
+## Medidas cautelares, prescripción adquisitiva, tierras fiscales
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086701
+- **Caratula:** Ríos Oscar Fabián c/ Superior Gobierno de la Provincia de Entre Ríos y otro s/ medida cautelar innovativa
+- **Fecha:** 2026-10-26
+- **Provincia:** Entre Ríos
+- **Materia:** ADMINISTRATIVO
+- **Descriptores:** medidas cautelares, usucapión, tierras fiscales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1076-800isoiramus
+
+La existencia de un proceso judicial pendiente en el que se discute la titularidad del inmueble constituye una circunstancia que debe ponderarse al examinar la procedencia de una tutela cautelar frente a restricciones administrativas que afectan la...
+
+---
+
 ## Medios de prueba, CÓDIGO PROCESAL PENAL DE ENTRE RÍOS, apreciación de la prueba, producción de la prueba, investigación del hecho, drones, medidas cautelares
 
 - **Tipo:** Jurisprudencia
@@ -415,22 +415,6 @@ La captación de imágenes mediante VANT no constituye un acto definitivo e irre
 
 ---
 
-## Constitución Nacional, derechos y garantías constitucionales, medios de prueba, control de razonabilidad, facultades jurisdiccionales, investigación del hecho, drones, tutela preventiva, principio de contradicción, medidas cautelares
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086704
-- **Caratula:** Bernárdez Miguel Alfredo. Mahmud Ramírez Selene Estefania. Comercio de estupefacientes c/ s/ Recurso de Casación
-- **Fecha:** 2026-09-16
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-PROCESAL
-- **Descriptores:** Constitución Nacional, derechos y garantías constitucionales, medios de prueba, control de razonabilidad, tutela judicial efectiva, investigación del hecho, drones, tutela preventiva, principio de contradicción, medidas cautelares
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4076-800isoiramus
-
-La medida de observación por VANT no requiere declaración de secreto total del legajo. Constituye una diligencia específica cuya eficacia depende inherentemente de su ejecución inaudita parte. La intromisión estatal en la observación aérea no fue...
-
----
-
 ## Derecho a la privacidad, drones, vivienda, control de razonabilidad, Constitución Nacional, investigación del hecho, delitos, CÓDIGO PROCESAL PENAL DE ENTRE RÍOS
 
 - **Tipo:** Jurisprudencia
@@ -444,6 +428,22 @@ La medida de observación por VANT no requiere declaración de secreto total del
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3076-800isoiramus
 
 El patio y las adyacencias inmediatas de una vivienda participan de la expectativa de intimidad que ampara la morada. No toda captación aérea vulnera dicha expectativa con igual intensidad, ya que no es lo mismo una toma vertical y perpendicular...
+
+---
+
+## Constitución Nacional, derechos y garantías constitucionales, medios de prueba, control de razonabilidad, facultades jurisdiccionales, investigación del hecho, drones, tutela preventiva, principio de contradicción, medidas cautelares
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086704
+- **Caratula:** Bernárdez Miguel Alfredo. Mahmud Ramírez Selene Estefania. Comercio de estupefacientes c/ s/ Recurso de Casación
+- **Fecha:** 2026-09-16
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL-PROCESAL
+- **Descriptores:** Constitución Nacional, derechos y garantías constitucionales, medios de prueba, control de razonabilidad, tutela judicial efectiva, investigación del hecho, drones, tutela preventiva, principio de contradicción, medidas cautelares
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4076-800isoiramus
+
+La medida de observación por VANT no requiere declaración de secreto total del legajo. Constituye una diligencia específica cuya eficacia depende inherentemente de su ejecución inaudita parte. La intromisión estatal en la observación aérea no fue...
 
 ---
 
@@ -499,22 +499,6 @@ La cuota alimentaria puede funcionar como un instrumento de acompañamiento haci
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086647
-- **Caratula:** P., H. O. y J., I. G. c/ P., I. E. s/ Incidente de cese de cuota alimentaria
-- **Fecha:** 2026-09-08
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** cuota alimentaria, alimentos, alimentado de escasos recursos, grupos vulnerables
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7466-800isoiramus
-
-Las circunstancias de salud constituyen un elemento relevante para valorar en concreto las posibilidades actuales de autosustento. La mayoría de edad, por sí sola, no puede operar como presunción automática de capacidad económica cuando se encuentra...
-
----
-
-## Cuota alimentaria, alimentos, alimentado de escasos recursos, grupos vulnerables
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0086646
 - **Caratula:** P., H. O. y J., I. G. c/ P., I. E. s/ Incidente de cese de cuota alimentaria
 - **Fecha:** 2026-09-08
@@ -543,6 +527,22 @@ La obligación alimentaria prevista para el hijo mayor de veintiún años que co
 
 ---
 
+## Cuota alimentaria, alimentos, alimentado de escasos recursos, grupos vulnerables
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086647
+- **Caratula:** P., H. O. y J., I. G. c/ P., I. E. s/ Incidente de cese de cuota alimentaria
+- **Fecha:** 2026-09-08
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** cuota alimentaria, alimentos, alimentado de escasos recursos, grupos vulnerables
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7466-800isoiramus
+
+Las circunstancias de salud constituyen un elemento relevante para valorar en concreto las posibilidades actuales de autosustento. La mayoría de edad, por sí sola, no puede operar como presunción automática de capacidad económica cuando se encuentra...
+
+---
+
 ## Derecho a la información, acción de amparo, acceso a la información pública, ley de protección de los datos personales
 
 - **Tipo:** Jurisprudencia
@@ -559,51 +559,19 @@ Conforme lo dispone el art. 2 de la Ley de Protección de Datos Personales 25.32
 
 ---
 
-## Violencia de género, código penal, incumplimiento de resolución judicial, revocación de la libertad condicional, derechos de la víctima, pena privativa de la libertad, reglas de conducta, restricción de acercamiento
+## Revocación de la libertad condicional, violencia de género, código penal, incumplimiento de resolución judicial, derechos de la víctima, pena privativa de la libertad, reglas de conducta
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086650
+- **Numero:** I0086656
 - **Caratula:** M., D. K. Desobediencia en contexto de violencia de género y amenazas c/ s/ Recurso de Casación
 - **Fecha:** 2026-09-03
 - **Provincia:** Entre Ríos
 - **Materia:** PENAL
-- **Descriptores:** violencia de género, código penal, incumplimiento de resolución judicial, revocación de la libertad condicional, derechos de la víctima, pena privativa de la libertad, reglas de conducta, restricción de acercamiento
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0566-800isoiramus
+- **Descriptores:** revocación de la libertad condicional, violencia de género, código penal, incumplimiento de resolución judicial, derechos de la víctima, pena privativa de la libertad, reglas de conducta
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6566-800isoiramus
 
-El ingreso reiterado del condenado al barrio donde reside la víctima, constituye una forma de violencia psicológica, aun cuando no hubiera existido contacto directo o agresión física hacia la misma, porque la regla territorial tenía por finalidad...
-
----
-
-## Revocación de la libertad condicional, violencia de género, código penal, incumplimiento de resolución judicial, derechos de la víctima, pena privativa de la libertad, reglas de conducta, restricción de acercamiento
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086655
-- **Caratula:** M., D. K. Desobediencia en contexto de violencia de género y amenazas c/ s/ Recurso de Casación
-- **Fecha:** 2026-09-03
-- **Provincia:** Entre Ríos
-- **Materia:** PENAL
-- **Descriptores:** revocación de la libertad condicional, violencia de género, código penal, incumplimiento de resolución judicial, derechos de la víctima, pena privativa de la libertad, reglas de conducta, restricción de acercamiento
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5566-800isoiramus
-
-Una correcta interpretación indica que cuando la norma exige persistencia o reiteración -art. 27 del Código Penal- lo hace en un sentido material -de sustanciales incumplimientos- y no formal -en tanto pretender se deban llevar a cabo diversas y...
-
----
-
-## Violencia de género, código penal, incumplimiento de resolución judicial, revocación de la libertad condicional, derechos de la víctima, pena privativa de la libertad, reglas de conducta, voto en disidencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086651
-- **Caratula:** M., D. K. Desobediencia en contexto de violencia de género y amenazas c/ s/ Recurso de Casación
-- **Fecha:** 2026-09-03
-- **Provincia:** Entre Ríos
-- **Materia:** PENAL
-- **Descriptores:** violencia de género, código penal, incumplimiento de resolución judicial, revocación de la libertad condicional, derechos de la víctima, pena privativa de la libertad, reglas de conducta, voto en disidencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1566-800isoiramus
-
-En relación a la entidad de la regla incumplida, se consideró que la regla territorial era accesoria, amplia y confusa, mientras que las prohibiciones centrales -acercamiento, contacto y actos de violencia- no habían sido incumplidas. Se estimó por...
+El art. 27 bis del Código Penal contempla una potestad de tipo facultativa y no obligatoria para la magistratura. Como pauta orientada a limitar la prisionalización y dando prioridad a los fines de prevención especial, ante un primer incumplimiento...
 
 ---
 
@@ -639,19 +607,51 @@ La persistencia que exige la ley penal de fondo, no puede medirse de forma meram
 
 ---
 
-## Revocación de la libertad condicional, violencia de género, código penal, incumplimiento de resolución judicial, derechos de la víctima, pena privativa de la libertad, reglas de conducta
+## Pena privativa de la libertad, violencia de género, código penal, incumplimiento de resolución judicial, revocación de la libertad condicional, derechos de la víctima, reglas de conducta
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086656
+- **Numero:** I0086649
 - **Caratula:** M., D. K. Desobediencia en contexto de violencia de género y amenazas c/ s/ Recurso de Casación
 - **Fecha:** 2026-09-03
 - **Provincia:** Entre Ríos
 - **Materia:** PENAL
-- **Descriptores:** revocación de la libertad condicional, violencia de género, código penal, incumplimiento de resolución judicial, derechos de la víctima, pena privativa de la libertad, reglas de conducta
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6566-800isoiramus
+- **Descriptores:** pena privativa de la libertad, violencia de género, código penal, incumplimiento de resolución judicial, revocación de la libertad condicional, derechos de la víctima, reglas de conducta
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9466-800isoiramus
 
-El art. 27 bis del Código Penal contempla una potestad de tipo facultativa y no obligatoria para la magistratura. Como pauta orientada a limitar la prisionalización y dando prioridad a los fines de prevención especial, ante un primer incumplimiento...
+Exigir que se produzca una agresión física hacia la víctima o un intento delictual violento para recién autorizar la revocación de la condena condicional, implica neutralizar la función preventiva de la regla de conducta. Implica reducir al Estado a...
+
+---
+
+## Revocación de la libertad condicional, violencia de género, código penal, incumplimiento de resolución judicial, derechos de la víctima, pena privativa de la libertad, reglas de conducta, restricción de acercamiento
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086655
+- **Caratula:** M., D. K. Desobediencia en contexto de violencia de género y amenazas c/ s/ Recurso de Casación
+- **Fecha:** 2026-09-03
+- **Provincia:** Entre Ríos
+- **Materia:** PENAL
+- **Descriptores:** revocación de la libertad condicional, violencia de género, código penal, incumplimiento de resolución judicial, derechos de la víctima, pena privativa de la libertad, reglas de conducta, restricción de acercamiento
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5566-800isoiramus
+
+Una correcta interpretación indica que cuando la norma exige persistencia o reiteración -art. 27 del Código Penal- lo hace en un sentido material -de sustanciales incumplimientos- y no formal -en tanto pretender se deban llevar a cabo diversas y...
+
+---
+
+## Violencia de género, código penal, incumplimiento de resolución judicial, revocación de la libertad condicional, derechos de la víctima, pena privativa de la libertad, reglas de conducta, restricción de acercamiento
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086650
+- **Caratula:** M., D. K. Desobediencia en contexto de violencia de género y amenazas c/ s/ Recurso de Casación
+- **Fecha:** 2026-09-03
+- **Provincia:** Entre Ríos
+- **Materia:** PENAL
+- **Descriptores:** violencia de género, código penal, incumplimiento de resolución judicial, revocación de la libertad condicional, derechos de la víctima, pena privativa de la libertad, reglas de conducta, restricción de acercamiento
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0566-800isoiramus
+
+El ingreso reiterado del condenado al barrio donde reside la víctima, constituye una forma de violencia psicológica, aun cuando no hubiera existido contacto directo o agresión física hacia la misma, porque la regla territorial tenía por finalidad...
 
 ---
 
@@ -671,51 +671,19 @@ Para activar los mecanismos de control, convocar a una audiencia de apercibimien
 
 ---
 
-## Pena privativa de la libertad, violencia de género, código penal, incumplimiento de resolución judicial, revocación de la libertad condicional, derechos de la víctima, reglas de conducta
+## Violencia de género, código penal, incumplimiento de resolución judicial, revocación de la libertad condicional, derechos de la víctima, pena privativa de la libertad, reglas de conducta, voto en disidencia
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086649
+- **Numero:** I0086651
 - **Caratula:** M., D. K. Desobediencia en contexto de violencia de género y amenazas c/ s/ Recurso de Casación
 - **Fecha:** 2026-09-03
 - **Provincia:** Entre Ríos
 - **Materia:** PENAL
-- **Descriptores:** pena privativa de la libertad, violencia de género, código penal, incumplimiento de resolución judicial, revocación de la libertad condicional, derechos de la víctima, reglas de conducta
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9466-800isoiramus
+- **Descriptores:** violencia de género, código penal, incumplimiento de resolución judicial, revocación de la libertad condicional, derechos de la víctima, pena privativa de la libertad, reglas de conducta, voto en disidencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1566-800isoiramus
 
-Exigir que se produzca una agresión física hacia la víctima o un intento delictual violento para recién autorizar la revocación de la condena condicional, implica neutralizar la función preventiva de la regla de conducta. Implica reducir al Estado a...
-
----
-
-## Medios de prueba, apreciación de la prueba, grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, autonomía de la voluntad, restricciones a la capacidad, facultades jurisdiccionales, debido proceso
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086637
-- **Caratula:** S., M. A. c/ s/ Restricciones a la Capacidad
-- **Fecha:** 2026-08-27
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-DERECHOS HUMANOS
-- **Descriptores:** medios de prueba, valoración probatoria, grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, autonomía de la voluntad, restricciones a la capacidad, tutela judicial efectiva, debido proceso
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7366-800isoiramus
-
-El informe interdisciplinario resulta contundente en cuanto a que la persona no comprende cabalmente el valor del dinero, presenta limitaciones para efectuar operaciones económicas y no cuenta actualmente con aptitudes suficientes para administrar o...
-
----
-
-## Convención sobre los Derechos de las Personas con Discapacidad, grupos vulnerables, derechos humanos de las personas con discapacidad, derecho de voto, derechos políticos, sistemas de apoyo, autonomía de la voluntad, restricciones a la capacidad, facultades jurisdiccionales, debido proceso
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086636
-- **Caratula:** S., M. A. c/ s/ Restricciones a la Capacidad
-- **Fecha:** 2026-08-27
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-DERECHOS HUMANOS-INTERNACIONAL PUBLICO
-- **Descriptores:** Convención sobre los Derechos de las Personas con Discapacidad, grupos vulnerables, derechos humanos de las personas con discapacidad, derecho de voto, derechos políticos, sistemas de apoyo, autonomía de la voluntad, restricciones a la capacidad, tutela judicial efectiva, debido proceso
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6366-800isoiramus
-
-Una restricción general y anticipada para intervenir en procesos judiciales no resultaría compatible con el derecho de acceso a justicia reconocido por el art. 13 de la Convención sobre los Derechos de las Personas con Discapacidad. La persona...
+En relación a la entidad de la regla incumplida, se consideró que la regla territorial era accesoria, amplia y confusa, mientras que las prohibiciones centrales -acercamiento, contacto y actos de violencia- no habían sido incumplidas. Se estimó por...
 
 ---
 
@@ -751,22 +719,6 @@ No se encuentran reunidos los presupuestos excepcionales que permitirían manten
 
 ---
 
-## Código civil y comercial, derechos humanos de las personas con discapacidad, sistemas de apoyo, autonomía de la voluntad, restricciones a la capacidad
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086633
-- **Caratula:** S., M. A. c/ s/ Restricciones a la Capacidad
-- **Fecha:** 2026-08-27
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** código civil y comercial, derechos humanos de las personas con discapacidad, sistemas de apoyo, autonomía de la voluntad, restricciones a la capacidad
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3366-800isoiramus
-
-El art. 43 del Código Civil y Comercial define como apoyo toda medida judicial o extrajudicial destinada a facilitar la toma de decisiones para dirigir la propia persona, administrar bienes y celebrar actos jurídicos, debiendo promover la autonomía...
-
----
-
 ## Grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, autonomía de la voluntad, restricciones a la capacidad
 
 - **Tipo:** Jurisprudencia
@@ -783,6 +735,102 @@ Una sentencia sobre capacidad no puede constituirse en un catálogo preventivo d
 
 ---
 
+## Código civil y comercial, derechos humanos de las personas con discapacidad, sistemas de apoyo, autonomía de la voluntad, restricciones a la capacidad
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086633
+- **Caratula:** S., M. A. c/ s/ Restricciones a la Capacidad
+- **Fecha:** 2026-08-27
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** código civil y comercial, derechos humanos de las personas con discapacidad, sistemas de apoyo, autonomía de la voluntad, restricciones a la capacidad
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3366-800isoiramus
+
+El art. 43 del Código Civil y Comercial define como apoyo toda medida judicial o extrajudicial destinada a facilitar la toma de decisiones para dirigir la propia persona, administrar bienes y celebrar actos jurídicos, debiendo promover la autonomía...
+
+---
+
+## Convención sobre los Derechos de las Personas con Discapacidad, grupos vulnerables, derechos humanos de las personas con discapacidad, derecho de voto, derechos políticos, sistemas de apoyo, autonomía de la voluntad, restricciones a la capacidad, facultades jurisdiccionales, debido proceso
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086636
+- **Caratula:** S., M. A. c/ s/ Restricciones a la Capacidad
+- **Fecha:** 2026-08-27
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL-DERECHOS HUMANOS-INTERNACIONAL PUBLICO
+- **Descriptores:** Convención sobre los Derechos de las Personas con Discapacidad, grupos vulnerables, derechos humanos de las personas con discapacidad, derecho de voto, derechos políticos, sistemas de apoyo, autonomía de la voluntad, restricciones a la capacidad, tutela judicial efectiva, debido proceso
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6366-800isoiramus
+
+Una restricción general y anticipada para intervenir en procesos judiciales no resultaría compatible con el derecho de acceso a justicia reconocido por el art. 13 de la Convención sobre los Derechos de las Personas con Discapacidad. La persona...
+
+---
+
+## Medios de prueba, apreciación de la prueba, grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, autonomía de la voluntad, restricciones a la capacidad, facultades jurisdiccionales, debido proceso
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086637
+- **Caratula:** S., M. A. c/ s/ Restricciones a la Capacidad
+- **Fecha:** 2026-08-27
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL-DERECHOS HUMANOS
+- **Descriptores:** medios de prueba, valoración probatoria, grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, autonomía de la voluntad, restricciones a la capacidad, tutela judicial efectiva, debido proceso
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7366-800isoiramus
+
+El informe interdisciplinario resulta contundente en cuanto a que la persona no comprende cabalmente el valor del dinero, presenta limitaciones para efectuar operaciones económicas y no cuenta actualmente con aptitudes suficientes para administrar o...
+
+---
+
+## Fallos de la Corte Suprema, jurisprudencia aplicable, control de razonabilidad, división de poderes, revisión judicial, política ambiental, políticas públicas, Administración Pública
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086685
+- **Caratula:** Frette Mónica y otros c/ Municipalidad de La Paz s/ Acción de Amparo
+- **Fecha:** 2026-08-25
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL-MEDIO AMBIENTE
+- **Descriptores:** fallos de la Corte Suprema, jurisprudencia aplicable, control de razonabilidad, división de poderes, control judicial, política ambiental, políticas públicas, Administración Pública
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5866-800isoiramus
+
+La jurisprudencia de la Corte Suprema de Justicia de la Nación reconoce que el diseño, implementación y ejecución de las políticas públicas ambientales constituye una competencia primaria de los poderes políticos, reservando al Poder Judicial una...
+
+---
+
+## División de poderes, tutela ambiental, protección del medio ambiente, Municipalidad, política ambiental, políticas públicas, poder de policía municipal, gestión ambiental, ordenanzas municipales, Administración Pública, razones de oportunidad, mérito o conveniencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086682
+- **Caratula:** Frette Mónica y otros c/ Municipalidad de La Paz s/ Acción de Amparo
+- **Fecha:** 2026-08-25
+- **Provincia:** Entre Ríos
+- **Materia:** ADMINISTRATIVO-MEDIO AMBIENTE
+- **Descriptores:** división de poderes, tutela ambiental, protección del medio ambiente, Municipalidad, política ambiental, políticas públicas, poder de policía municipal, gestión ambiental, ordenanzas municipales, Administración Pública, razones de oportunidad, mérito o conveniencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2866-800isoiramus
+
+La problemática ambiental reclamada por los amparistas fue asumida por las autoridades competentes mediante la activación de los instrumentos institucionales previstos por el ordenamiento jurídico, circunstancia que también fue expresamente...
+
+---
+
+## Administración Pública, facultades del Poder Judicial, división de poderes, tutela ambiental, protección del medio ambiente, Municipalidad, política ambiental, políticas públicas, poder de policía municipal, gestión ambiental, ordenanzas municipales
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086687
+- **Caratula:** Frette Mónica y otros c/ Municipalidad de La Paz s/ Acción de Amparo
+- **Fecha:** 2026-08-25
+- **Provincia:** Entre Ríos
+- **Materia:** ADMINISTRATIVO-CONSTITUCIONAL-MEDIO AMBIENTE
+- **Descriptores:** Administración Pública, facultades del Poder Judicial, división de poderes, tutela ambiental, protección del medio ambiente, Municipalidad, política ambiental, políticas públicas, poder de policía municipal, gestión ambiental, ordenanzas municipales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7866-800isoiramus
+
+El rol del Poder Judicial en materia ambiental se configura como una pieza de equilibrio institucional. Su intervención no procura sustituir la voluntad de los órganos democráticamente legitimados ni asumir funciones de administración o gobierno,...
+
+---
+
 ## Acción de amparo, fallos del Superior Tribunal, jurisprudencia no aplicable, tutela ambiental, protección del medio ambiente, Municipalidad, poder de policía municipal, gestión ambiental, contaminación ambiental, daño ambiental, división de poderes, ordenanzas municipales, política ambiental, políticas públicas, Administración Pública
 
 - **Tipo:** Jurisprudencia
@@ -796,6 +844,22 @@ Una sentencia sobre capacidad no puede constituirse en un catálogo preventivo d
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3866-800isoiramus
 
 Este Superior Tribunal en diversos precedentes vinculados con la tutela del ambiente frente a la existencia de basurales a cielo abierto, ha considerado procedente una intervención jurisdiccional particularmente intensa. Sin embargo, las...
+
+---
+
+## División de poderes, tutela ambiental, protección del medio ambiente, Municipalidad, política ambiental, políticas públicas, poder de policía municipal, gestión ambiental, ordenanzas municipales, Administración Pública, razones de oportunidad, mérito o conveniencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086684
+- **Caratula:** Frette Mónica y otros c/ Municipalidad de La Paz s/ Acción de Amparo
+- **Fecha:** 2026-08-25
+- **Provincia:** Entre Ríos
+- **Materia:** ADMINISTRATIVO-MEDIO AMBIENTE
+- **Descriptores:** división de poderes, tutela ambiental, protección del medio ambiente, Municipalidad, política ambiental, políticas públicas, poder de policía municipal, gestión ambiental, ordenanzas municipales, Administración Pública, razones de oportunidad, mérito o conveniencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4866-800isoiramus
+
+La problemática ambiental reclamada por los amparistas fue asumida por las autoridades competentes mediante la activación de los instrumentos institucionales previstos por el ordenamiento jurídico, circunstancia que también fue expresamente...
 
 ---
 
@@ -831,86 +895,6 @@ Si bien la tutela del derecho a un ambiente sano justifica una intervención jud
 
 ---
 
-## Administración Pública, facultades del Poder Judicial, división de poderes, tutela ambiental, protección del medio ambiente, Municipalidad, política ambiental, políticas públicas, poder de policía municipal, gestión ambiental, ordenanzas municipales
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086687
-- **Caratula:** Frette Mónica y otros c/ Municipalidad de La Paz s/ Acción de Amparo
-- **Fecha:** 2026-08-25
-- **Provincia:** Entre Ríos
-- **Materia:** ADMINISTRATIVO-CONSTITUCIONAL-MEDIO AMBIENTE
-- **Descriptores:** Administración Pública, facultades del Poder Judicial, división de poderes, tutela ambiental, protección del medio ambiente, Municipalidad, política ambiental, políticas públicas, poder de policía municipal, gestión ambiental, ordenanzas municipales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7866-800isoiramus
-
-El rol del Poder Judicial en materia ambiental se configura como una pieza de equilibrio institucional. Su intervención no procura sustituir la voluntad de los órganos democráticamente legitimados ni asumir funciones de administración o gobierno,...
-
----
-
-## División de poderes, tutela ambiental, protección del medio ambiente, Municipalidad, política ambiental, políticas públicas, poder de policía municipal, gestión ambiental, ordenanzas municipales, Administración Pública, razones de oportunidad, mérito o conveniencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086684
-- **Caratula:** Frette Mónica y otros c/ Municipalidad de La Paz s/ Acción de Amparo
-- **Fecha:** 2026-08-25
-- **Provincia:** Entre Ríos
-- **Materia:** ADMINISTRATIVO-MEDIO AMBIENTE
-- **Descriptores:** división de poderes, tutela ambiental, protección del medio ambiente, Municipalidad, política ambiental, políticas públicas, poder de policía municipal, gestión ambiental, ordenanzas municipales, Administración Pública, razones de oportunidad, mérito o conveniencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4866-800isoiramus
-
-La problemática ambiental reclamada por los amparistas fue asumida por las autoridades competentes mediante la activación de los instrumentos institucionales previstos por el ordenamiento jurídico, circunstancia que también fue expresamente...
-
----
-
-## División de poderes, tutela ambiental, protección del medio ambiente, Municipalidad, política ambiental, políticas públicas, poder de policía municipal, gestión ambiental, ordenanzas municipales, Administración Pública, razones de oportunidad, mérito o conveniencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086682
-- **Caratula:** Frette Mónica y otros c/ Municipalidad de La Paz s/ Acción de Amparo
-- **Fecha:** 2026-08-25
-- **Provincia:** Entre Ríos
-- **Materia:** ADMINISTRATIVO-MEDIO AMBIENTE
-- **Descriptores:** división de poderes, tutela ambiental, protección del medio ambiente, Municipalidad, política ambiental, políticas públicas, poder de policía municipal, gestión ambiental, ordenanzas municipales, Administración Pública, razones de oportunidad, mérito o conveniencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2866-800isoiramus
-
-La problemática ambiental reclamada por los amparistas fue asumida por las autoridades competentes mediante la activación de los instrumentos institucionales previstos por el ordenamiento jurídico, circunstancia que también fue expresamente...
-
----
-
-## Fallos de la Corte Suprema, jurisprudencia aplicable, control de razonabilidad, división de poderes, revisión judicial, política ambiental, políticas públicas, Administración Pública
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086685
-- **Caratula:** Frette Mónica y otros c/ Municipalidad de La Paz s/ Acción de Amparo
-- **Fecha:** 2026-08-25
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-MEDIO AMBIENTE
-- **Descriptores:** fallos de la Corte Suprema, jurisprudencia aplicable, control de razonabilidad, división de poderes, control judicial, política ambiental, políticas públicas, Administración Pública
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5866-800isoiramus
-
-La jurisprudencia de la Corte Suprema de Justicia de la Nación reconoce que el diseño, implementación y ejecución de las políticas públicas ambientales constituye una competencia primaria de los poderes políticos, reservando al Poder Judicial una...
-
----
-
-## Grupos vulnerables, embarazada, condiciones dignas de trabajo, discriminación arbitraria, licencia con goce de sueldo, protección de la maternidad, ENTRE RÍOS, acción de amparo, Ley de protección integral para prevenir sancionar y erradicar la violencia contra las mujeres, discriminación de la mujer, violencia de género, perspectiva de género
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086691
-- **Caratula:** Pérez Agustina Belen c/ Hospital Materno Infantil San Roque y Superior Gobierno de Entre Ríos s/ Acción de amparo
-- **Fecha:** 2026-08-22
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-LABORAL
-- **Descriptores:** grupos vulnerables, embarazada, condiciones dignas de trabajo, discriminación arbitraria, licencia con goce de sueldo, protección de la maternidad, ENTRE RÍOS, acción de amparo, Ley de protección integral para prevenir sancionar y erradicar la violencia contra las mujeres, discriminación de la mujer, discriminación, violencia de género, perspectiva de género
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1966-800isoiramus
-
-El cese en el empleo de una trabajadora embarazada constituye un paradigma de acto discriminatorio y, como tal, se encuentra tutelado por los tratados internacionales de derechos humanos que protegen a la mujer embarazada, por la Ley 23.592 que...
-
----
-
 ## Grupos vulnerables, embarazada, condiciones dignas de trabajo, discriminación arbitraria, principio de no discriminación, protección de la maternidad, acción de amparo, Constitución Nacional, discriminación de la mujer, violencia de género, perspectiva de género, violencia laboral, control de razonabilidad, derechos de la mujer, control de convencionalidad, derechos y garantías constitucionales, Convención sobre eliminación de todas las formas de discriminación contra la mujer, jerarquía de los tratados internacionales de derechos humanos, interpretación de la constitución
 
 - **Tipo:** Jurisprudencia
@@ -943,6 +927,22 @@ Cuando una mujer alega haber perdido el empleo en función de su estado de embar
 
 ---
 
+## Grupos vulnerables, embarazada, condiciones dignas de trabajo, discriminación arbitraria, licencia con goce de sueldo, protección de la maternidad, ENTRE RÍOS, acción de amparo, Ley de protección integral para prevenir sancionar y erradicar la violencia contra las mujeres, discriminación de la mujer, violencia de género, perspectiva de género
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086691
+- **Caratula:** Pérez Agustina Belen c/ Hospital Materno Infantil San Roque y Superior Gobierno de Entre Ríos s/ Acción de amparo
+- **Fecha:** 2026-08-22
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL-LABORAL
+- **Descriptores:** grupos vulnerables, embarazada, condiciones dignas de trabajo, discriminación arbitraria, licencia con goce de sueldo, protección de la maternidad, ENTRE RÍOS, acción de amparo, Ley de protección integral para prevenir sancionar y erradicar la violencia contra las mujeres, discriminación de la mujer, discriminación, violencia de género, perspectiva de género
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1966-800isoiramus
+
+El cese en el empleo de una trabajadora embarazada constituye un paradigma de acto discriminatorio y, como tal, se encuentra tutelado por los tratados internacionales de derechos humanos que protegen a la mujer embarazada, por la Ley 23.592 que...
+
+---
+
 ## Daños y perjuicios, interés superior del niño, daño moral, filiación
 
 - **Tipo:** Jurisprudencia
@@ -956,22 +956,6 @@ Cuando una mujer alega haber perdido el empleo en función de su estado de embar
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7166-800isoiramus
 
 Los pocos años de vida de la niña constituyen un elemento de valoración del monto a resarcir, toda vez que la indemnización debe determinarse acorde con la magnitud del perjuicio, y aquella edad infiere una menor incidencia negativa de la falta de...
-
----
-
-## Convención sobre los derechos del niño, código civil y comercial, interés superior del niño, reconocimiento de hijo extramatrimonial
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086620
-- **Caratula:** B., D. A. c/ D. S. J. I. s/ Ordinario filiación e indemnización de daños
-- **Fecha:** 2026-08-11
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** Convención sobre los derechos del niño, código civil y comercial, interés superior del niño, reconocimiento de la filiación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0266-800isoiramus
-
-El carácter voluntario del acto jurídico de reconocimiento, no lo hace discrecional y más bien se relaciona con su carácter individual, ya que se trata de un deber, que no está librado al arbitrio del progenitor ni a ninguna condición, porque existe...
 
 ---
 
@@ -1007,6 +991,22 @@ El Código Civil y Comercial receptó la corriente positiva y mayoritaria que ad
 
 ---
 
+## Convención sobre los derechos del niño, código civil y comercial, interés superior del niño, reconocimiento de hijo extramatrimonial
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086620
+- **Caratula:** B., D. A. c/ D. S. J. I. s/ Ordinario filiación e indemnización de daños
+- **Fecha:** 2026-08-11
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** Convención sobre los derechos del niño, código civil y comercial, interés superior del niño, reconocimiento de la filiación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0266-800isoiramus
+
+El carácter voluntario del acto jurídico de reconocimiento, no lo hace discrecional y más bien se relaciona con su carácter individual, ya que se trata de un deber, que no está librado al arbitrio del progenitor ni a ninguna condición, porque existe...
+
+---
+
 ## Medidas cautelares, peligro en la demora, phishing, bancos, daño irreparable, gravamen irreparable, relación de consumo
 
 - **Tipo:** Jurisprudencia
@@ -1039,19 +1039,19 @@ Según doctrina especializada, si bien la norma convencional parecería referir 
 
 ---
 
-## Medidas cautelares, peligro en la demora, phishing, bancos, facultades jurisdiccionales, daño irreparable, cuentas bancarias, gravamen irreparable, relación de consumo, código civil y comercial, plataformas electrónicas, estafa informática, ley de defensa del consumidor, in dubio pro consumidor, derechos y garantías constitucionales
+## Medidas cautelares, peligro en la demora, phishing, bancos, facultades jurisdiccionales, daño irreparable, cuentas bancarias, gravamen irreparable, relación de consumo, código civil y comercial, plataformas electrónicas, estafa informática, ley de defensa del consumidor, in dubio pro consumidor
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086643
+- **Numero:** I0086642
 - **Caratula:** Taborda Maximiliano Ariel c/ s/ Medida Cautelar Innovativa
 - **Fecha:** 2026-08-04
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PENAL-PROCESAL
-- **Descriptores:** medidas cautelares, peligro en la demora, phishing, bancos, tutela judicial efectiva, daño irreparable, cuentas bancarias, gravamen irreparable, relación de consumo, código civil y comercial, plataformas electrónicas, estafa informática, ley de defensa del consumidor, in dubio pro consumidor, derechos y garantías constitucionales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3466-800isoiramus
+- **Materia:** CIVIL-PROCESAL-PENAL
+- **Descriptores:** medidas cautelares, peligro en la demora, phishing, bancos, tutela judicial efectiva, daño irreparable, cuentas bancarias, gravamen irreparable, relación de consumo, código civil y comercial, plataformas electrónicas, estafa informática, ley de defensa del consumidor, in dubio pro consumidor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2466-800isoiramus
 
-Dados los hechos descriptos y los derechos en juego, el vínculo entre los litigantes encuadra en un típica relación de consumo, atento a la profesionalidad de la empresa demandada -productora de servicios financieros, entre otros - y las...
+En casos de phishing o estafa informática, se ha calificado a las plataformas digitales como cosa riesgosa, ponderando los medios empleados o las circunstancias de su realización. Prestigiosa doctrina ha señalado que el sistema tradicional sólo...
 
 ---
 
@@ -1071,19 +1071,51 @@ El peligro en la demora se configura ante la existencia de un perjuicio irrepara
 
 ---
 
-## Medidas cautelares, peligro en la demora, phishing, bancos, facultades jurisdiccionales, daño irreparable, cuentas bancarias, gravamen irreparable, relación de consumo, código civil y comercial, plataformas electrónicas, estafa informática, ley de defensa del consumidor, in dubio pro consumidor
+## Phishing, bancos, facultades jurisdiccionales, cuentas bancarias, relación de consumo, plataformas electrónicas, estafa informática, ley de defensa del consumidor, in dubio pro consumidor
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086642
+- **Numero:** I0086644
 - **Caratula:** Taborda Maximiliano Ariel c/ s/ Medida Cautelar Innovativa
 - **Fecha:** 2026-08-04
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL-PENAL
-- **Descriptores:** medidas cautelares, peligro en la demora, phishing, bancos, tutela judicial efectiva, daño irreparable, cuentas bancarias, gravamen irreparable, relación de consumo, código civil y comercial, plataformas electrónicas, estafa informática, ley de defensa del consumidor, in dubio pro consumidor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2466-800isoiramus
+- **Materia:** PENAL
+- **Descriptores:** phishing, bancos, tutela judicial efectiva, cuentas bancarias, relación de consumo, plataformas electrónicas, estafa informática, ley de defensa del consumidor, in dubio pro consumidor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4466-800isoiramus
 
-En casos de phishing o estafa informática, se ha calificado a las plataformas digitales como cosa riesgosa, ponderando los medios empleados o las circunstancias de su realización. Prestigiosa doctrina ha señalado que el sistema tradicional sólo...
+La maniobra que el actor alega haber sido víctima se relaciona con la nuevas modalidades de fraude conocidas como "phishing" o "vishing" cuando es telefónica, que consisten en un conjunto de técnicas que persiguen engañar a la víctima haciéndose...
+
+---
+
+## Medidas cautelares, peligro en la demora, phishing, bancos, facultades jurisdiccionales, daño irreparable, cuentas bancarias, gravamen irreparable, relación de consumo, código civil y comercial, plataformas electrónicas, estafa informática, ley de defensa del consumidor, in dubio pro consumidor, derechos y garantías constitucionales
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086643
+- **Caratula:** Taborda Maximiliano Ariel c/ s/ Medida Cautelar Innovativa
+- **Fecha:** 2026-08-04
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PENAL-PROCESAL
+- **Descriptores:** medidas cautelares, peligro en la demora, phishing, bancos, tutela judicial efectiva, daño irreparable, cuentas bancarias, gravamen irreparable, relación de consumo, código civil y comercial, plataformas electrónicas, estafa informática, ley de defensa del consumidor, in dubio pro consumidor, derechos y garantías constitucionales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3466-800isoiramus
+
+Dados los hechos descriptos y los derechos en juego, el vínculo entre los litigantes encuadra en un típica relación de consumo, atento a la profesionalidad de la empresa demandada -productora de servicios financieros, entre otros - y las...
+
+---
+
+## Colegio profesional, responsabilidad del colegio profesional, acción de amparo, derecho a la información, interés público, acceso a la información pública
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086630
+- **Caratula:** Fleytas Roossi María Verónica c/ Colegio de Médicos Veterinarios de la Provincia de Entre Ríos s/ Acción de Amparo
+- **Fecha:** 2026-08-04
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** colegio profesional, responsabilidad del colegio profesional, acción de amparo, derecho a la información, interés público, acceso a la información pública
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0366-800isoiramus
+
+Respecto de los colegios profesionales con funciones públicas delegadas están obligados a brindar información pública mediante la acción de amparo. El derecho a la información se impone sobre consideraciones formales o excusas procedimentales, y se...
 
 ---
 
@@ -1119,35 +1151,19 @@ La información pública es un derecho individual, pero a su vez constituye un b
 
 ---
 
-## Phishing, bancos, facultades jurisdiccionales, cuentas bancarias, relación de consumo, plataformas electrónicas, estafa informática, ley de defensa del consumidor, in dubio pro consumidor
+## Control de constitucionalidad, inconstitucionalidad, baremo, incapacidad laboral, decreto reglamentario, ley sobre riesgos del trabajo, irretroactividad, derechos adquiridos, daño resarcible, principios laborales, crédito laboral, código civil y comercial, garantía de inviolabilidad de la propiedad, derechos y garantías constitucionales
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086644
-- **Caratula:** Taborda Maximiliano Ariel c/ s/ Medida Cautelar Innovativa
-- **Fecha:** 2026-08-04
+- **Numero:** I0086624
+- **Caratula:** Migueles María Rosa c/ Instituto Autárquico Provincial del Seguro de Entre Ríos ART (IAPSER ART) s/ Enfermedad profesional
+- **Fecha:** 2026-08-03
 - **Provincia:** Entre Ríos
-- **Materia:** PENAL
-- **Descriptores:** phishing, bancos, tutela judicial efectiva, cuentas bancarias, relación de consumo, plataformas electrónicas, estafa informática, ley de defensa del consumidor, in dubio pro consumidor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4466-800isoiramus
+- **Materia:** CONSTITUCIONAL-LABORAL
+- **Descriptores:** control de constitucionalidad, inconstitucionalidad, baremo, incapacidad laboral, decreto reglamentario, ley sobre riesgos del trabajo, irretroactividad, derechos adquiridos, daño resarcible, principios laborales, crédito laboral, código civil y comercial, garantía de inviolabilidad de la propiedad, garantías constitucionales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4266-800isoiramus
 
-La maniobra que el actor alega haber sido víctima se relaciona con la nuevas modalidades de fraude conocidas como "phishing" o "vishing" cuando es telefónica, que consisten en un conjunto de técnicas que persiguen engañar a la víctima haciéndose...
-
----
-
-## Colegio profesional, responsabilidad del colegio profesional, acción de amparo, derecho a la información, interés público, acceso a la información pública
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086630
-- **Caratula:** Fleytas Roossi María Verónica c/ Colegio de Médicos Veterinarios de la Provincia de Entre Ríos s/ Acción de Amparo
-- **Fecha:** 2026-08-04
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** colegio profesional, responsabilidad del colegio profesional, acción de amparo, derecho a la información, interés público, acceso a la información pública
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0366-800isoiramus
-
-Respecto de los colegios profesionales con funciones públicas delegadas están obligados a brindar información pública mediante la acción de amparo. El derecho a la información se impone sobre consideraciones formales o excusas procedimentales, y se...
+Resulta inconstitucional el art., 3 del Decr., 549/2025 que actualiza la tabla para evaluar incapacidades laborales en tanto afecta el principio de irretroactividad de la Ley (art. 7 del Código Civil y Comercial), al perjudicar derechos adquiridos...
 
 ---
 
@@ -1167,19 +1183,51 @@ Corresponde declarar inaplicable el Decreto 549/2025 que actualiza la tabla para
 
 ---
 
-## Control de constitucionalidad, inconstitucionalidad, baremo, incapacidad laboral, decreto reglamentario, ley sobre riesgos del trabajo, irretroactividad, derechos adquiridos, daño resarcible, principios laborales, crédito laboral, código civil y comercial, garantía de inviolabilidad de la propiedad, derechos y garantías constitucionales
+## Relaciones de familia, interés superior del niño, acceso a la justicia
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086624
-- **Caratula:** Migueles María Rosa c/ Instituto Autárquico Provincial del Seguro de Entre Ríos ART (IAPSER ART) s/ Enfermedad profesional
-- **Fecha:** 2026-08-03
+- **Numero:** I0086609
+- **Caratula:** F., N. c/ S. P. s/ autorización judicial autorización judicial
+- **Fecha:** 2026-07-29
 - **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-LABORAL
-- **Descriptores:** control de constitucionalidad, inconstitucionalidad, baremo, incapacidad laboral, decreto reglamentario, ley sobre riesgos del trabajo, irretroactividad, derechos adquiridos, daño resarcible, principios laborales, crédito laboral, código civil y comercial, garantía de inviolabilidad de la propiedad, garantías constitucionales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4266-800isoiramus
+- **Materia:** CIVIL
+- **Descriptores:** relaciones de familia, interés superior del niño, acceso a la justicia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9066-800isoiramus
 
-Resulta inconstitucional el art., 3 del Decr., 549/2025 que actualiza la tabla para evaluar incapacidades laborales en tanto afecta el principio de irretroactividad de la Ley (art. 7 del Código Civil y Comercial), al perjudicar derechos adquiridos...
+En la especie no surge controvertido que se trate de un trámite propio de instituciones del derecho de familia sin contenido económico y por tanto, que se dificulte poder cuantificar monetariamente la magnitud, significancia o trascendencia de los...
+
+---
+
+## Ley Procesal de Familia de Entre Ríos, costas en el orden causado, autorización para viajar, gastos del proceso, responsabilidad de los padres, interés superior del niño, relaciones de familia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086610
+- **Caratula:** F., N. c/ S. P. s/ autorización judicial autorización judicial
+- **Fecha:** 2026-07-29
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** Ley Procesal de Familia de Entre Ríos, costas en el orden causado, autorización para viajar, gastos del proceso, responsabilidad de los padres, interés superior del niño, relaciones de familia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0166-800isoiramus
+
+Si bien en la especie la Sección 2 de la Ley Procesal de Familia 10.668 titulada "Autorización para salir del país" no contiene expresamente regla alguna respecto de las costas, aplicando el criterio general antes descripto corresponde decir que,...
+
+---
+
+## Relaciones de familia, costas en el orden causado, gastos del proceso
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086612
+- **Caratula:** F., N. c/ S. P. s/ autorización judicial autorización judicial
+- **Fecha:** 2026-07-29
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** relaciones de familia, costas en el orden causado, gastos del proceso, costas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2166-800isoiramus
+
+Cuando se trata de asuntos de familia en que se debatan cuestiones referidas a los regímenes de responsabilidad parental, cuidado personal y de comunicación de los hijos las costas deben, por regla general, imponerse en el orden causado y no...
 
 ---
 
@@ -1215,22 +1263,6 @@ Debe recordarse que la finalidad de esta medida cautelar de alimentos provisorio
 
 ---
 
-## Relaciones de familia, costas en el orden causado, gastos del proceso
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086612
-- **Caratula:** F., N. c/ S. P. s/ autorización judicial autorización judicial
-- **Fecha:** 2026-07-29
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** relaciones de familia, costas en el orden causado, gastos del proceso, costas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2166-800isoiramus
-
-Cuando se trata de asuntos de familia en que se debatan cuestiones referidas a los regímenes de responsabilidad parental, cuidado personal y de comunicación de los hijos las costas deben, por regla general, imponerse en el orden causado y no...
-
----
-
 ## Costas en el orden causado, gastos del proceso, interés superior del niño, Ley Procesal de Familia de Entre Ríos, CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, recurso de apelación (procesal)
 
 - **Tipo:** Jurisprudencia
@@ -1244,102 +1276,6 @@ Cuando se trata de asuntos de familia en que se debatan cuestiones referidas a l
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3166-800isoiramus
 
 Las costas de esta segunda instancia, considerando que la apelación por parte de la progenitora fue discrecional, mas no impuesta por el otro progenitor como adujo para recurrir las de grado, y sin perjuicio del expreso pedido del actor de imponerse...
-
----
-
-## Ley Procesal de Familia de Entre Ríos, costas en el orden causado, autorización para viajar, gastos del proceso, responsabilidad de los padres, interés superior del niño, relaciones de familia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086610
-- **Caratula:** F., N. c/ S. P. s/ autorización judicial autorización judicial
-- **Fecha:** 2026-07-29
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** Ley Procesal de Familia de Entre Ríos, costas en el orden causado, autorización para viajar, gastos del proceso, responsabilidad de los padres, interés superior del niño, relaciones de familia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0166-800isoiramus
-
-Si bien en la especie la Sección 2 de la Ley Procesal de Familia 10.668 titulada "Autorización para salir del país" no contiene expresamente regla alguna respecto de las costas, aplicando el criterio general antes descripto corresponde decir que,...
-
----
-
-## Relaciones de familia, interés superior del niño, acceso a la justicia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086609
-- **Caratula:** F., N. c/ S. P. s/ autorización judicial autorización judicial
-- **Fecha:** 2026-07-29
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** relaciones de familia, interés superior del niño, acceso a la justicia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9066-800isoiramus
-
-En la especie no surge controvertido que se trate de un trámite propio de instituciones del derecho de familia sin contenido económico y por tanto, que se dificulte poder cuantificar monetariamente la magnitud, significancia o trascendencia de los...
-
----
-
-## Intereses, tasa activa, BANCO NACIÓN, sustanciación del recurso, indemnización por accidente de trabajo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086606
-- **Caratula:** Ovelar Ernesto c/ Instituto Autárquico Provincial del Seguro (IAPSER) s/ Accidente de trabajo. Recurso de inaplicabilidad de ley
-- **Fecha:** 2026-07-28
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** intereses, tasa activa, BANCO NACIÓN, sustanciación del recurso, indemnización por accidente de trabajo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6066-800isoiramus
-
-Los intereses a la tasa activa del Banco de la Nación Argentina previstos en la sentencia proceden a partir del incumplimiento de la obligación de pago, una vez firme la condena, y no durante el lapso en que la sentencia permaneció suspendida por la...
-
----
-
-## Código civil y comercial, obligación alimentaria entre parientes, alimentos provisionales, cuota alimentaria, derechos de las niñas, niños y adolescentes, interés superior del niño, grupos vulnerables, solidaridad familiar, interpretación de la ley
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086616
-- **Caratula:** K., M. S. c/ D. N. D. y Otros s/ Alimentos
-- **Fecha:** 2026-07-28
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** código civil y comercial, obligación alimentaria entre parientes, alimentos provisionales, cuota alimentaria, derechos de las niñas, niños y adolescentes, interés superior del niño, grupos vulnerables, solidaridad familiar, interpretación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6166-800isoiramus
-
-El argumento central de las críticas lo constituye la fuente de los alimentos ordenados, cuestionándose si es posible crear una obligación alimentaria respecto de familiares no comprendidos expresamente en el art. 537 Código Civil y Comercial, que...
-
----
-
-## Indemnización por accidente de trabajo, crédito laboral, liquidación definitiva, sentencia firme
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086604
-- **Caratula:** Ovelar Ernesto c/ Instituto Autárquico Provincial del Seguro (IAPSER) s/ Accidente de trabajo. Recurso de inaplicabilidad de ley
-- **Fecha:** 2026-07-28
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** indemnización por accidente de trabajo, crédito laboral, liquidación definitiva, sentencia firme
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4066-800isoiramus
-
-Cuando la sentencia que reconoció las prestaciones dinerarias fue recurrida y la condena sólo adquirió firmeza una vez agotada la vía recursiva, corresponde practicar una nueva liquidación definitiva del crédito conforme a las pautas establecidas en...
-
----
-
-## Actualización monetaria, indemnización por accidente de trabajo, sentencia firme
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086607
-- **Caratula:** Ovelar Ernesto c/ Instituto Autárquico Provincial del Seguro (IAPSER) s/ Accidente de trabajo. Recurso de inaplicabilidad de ley
-- **Fecha:** 2026-07-28
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** actualización monetaria, indemnización por accidente de trabajo, sentencia firme
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7066-800isoiramus
-
-La actualización del crédito reconocido en una sentencia firme, cuando la condena no pudo cumplirse oportunamente por la sustanciación de los recursos deducidos por la parte obligada al pago, no vulnera la cosa juzgada, sino que resguarda la...
 
 ---
 
@@ -1375,6 +1311,38 @@ La liquidación practicada al dictarse la sentencia constituye una estimación d
 
 ---
 
+## Código civil y comercial, obligación alimentaria entre parientes, alimentos provisionales, cuota alimentaria, derechos de las niñas, niños y adolescentes, interés superior del niño, grupos vulnerables, solidaridad familiar, interpretación de la ley
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086616
+- **Caratula:** K., M. S. c/ D. N. D. y Otros s/ Alimentos
+- **Fecha:** 2026-07-28
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** código civil y comercial, obligación alimentaria entre parientes, alimentos provisionales, cuota alimentaria, derechos de las niñas, niños y adolescentes, interés superior del niño, grupos vulnerables, solidaridad familiar, interpretación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6166-800isoiramus
+
+El argumento central de las críticas lo constituye la fuente de los alimentos ordenados, cuestionándose si es posible crear una obligación alimentaria respecto de familiares no comprendidos expresamente en el art. 537 Código Civil y Comercial, que...
+
+---
+
+## Actualización monetaria, indemnización por accidente de trabajo, sentencia firme
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086607
+- **Caratula:** Ovelar Ernesto c/ Instituto Autárquico Provincial del Seguro (IAPSER) s/ Accidente de trabajo. Recurso de inaplicabilidad de ley
+- **Fecha:** 2026-07-28
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** actualización monetaria, indemnización por accidente de trabajo, sentencia firme
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7066-800isoiramus
+
+La actualización del crédito reconocido en una sentencia firme, cuando la condena no pudo cumplirse oportunamente por la sustanciación de los recursos deducidos por la parte obligada al pago, no vulnera la cosa juzgada, sino que resguarda la...
+
+---
+
 ## Accidentes de trabajo, ley sobre riesgos del trabajo, decreto de necesidad y urgencia, asegurador por riesgos del trabajo, ingreso base mensual, indemnización por accidente de trabajo, actualización monetaria
 
 - **Tipo:** Jurisprudencia
@@ -1388,6 +1356,38 @@ La liquidación practicada al dictarse la sentencia constituye una estimación d
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5066-800isoiramus
 
 El mecanismo de actualización del ingreso base previsto en el art. 12 de la ley 24.557, según texto del Decreto de Necesidad y Urgencia 669/2019, debe aplicarse hasta el momento en que la aseguradora de riesgos del trabajo deba poner a disposición...
+
+---
+
+## Intereses, tasa activa, BANCO NACIÓN, sustanciación del recurso, indemnización por accidente de trabajo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086606
+- **Caratula:** Ovelar Ernesto c/ Instituto Autárquico Provincial del Seguro (IAPSER) s/ Accidente de trabajo. Recurso de inaplicabilidad de ley
+- **Fecha:** 2026-07-28
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** intereses, tasa activa, BANCO NACIÓN, sustanciación del recurso, indemnización por accidente de trabajo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6066-800isoiramus
+
+Los intereses a la tasa activa del Banco de la Nación Argentina previstos en la sentencia proceden a partir del incumplimiento de la obligación de pago, una vez firme la condena, y no durante el lapso en que la sentencia permaneció suspendida por la...
+
+---
+
+## Indemnización por accidente de trabajo, crédito laboral, liquidación definitiva, sentencia firme
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086604
+- **Caratula:** Ovelar Ernesto c/ Instituto Autárquico Provincial del Seguro (IAPSER) s/ Accidente de trabajo. Recurso de inaplicabilidad de ley
+- **Fecha:** 2026-07-28
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** indemnización por accidente de trabajo, crédito laboral, liquidación definitiva, sentencia firme
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4066-800isoiramus
+
+Cuando la sentencia que reconoció las prestaciones dinerarias fue recurrida y la condena sólo adquirió firmeza una vez agotada la vía recursiva, corresponde practicar una nueva liquidación definitiva del crédito conforme a las pautas establecidas en...
 
 ---
 
@@ -1439,38 +1439,6 @@ La responsabilidad parental tiene naturaleza eminentemente funcional. Los derech
 
 ---
 
-## Interés superior del niño, responsabilidad de los padres, vacunación obligatoria, prevención de enfermedades, Salud pública, derechos de las niñas, niños y adolescentes, derecho a la salud, medidas autosatisfactivas, medidas cautelares
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086658
-- **Caratula:** Defensora Pública en resguardo de E. M. F. c/ R., M. A. Y F., G. A. s/ Medida autosatisfactiva (con habilitación)
-- **Fecha:** 2026-07-24
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** interés superior del niño, responsabilidad de los padres, vacunación obligatoria, vacunación, prevención de enfermedades, Salud pública, derechos del niño, derecho a la salud, medidas autosatisfactivas, medidas cautelares
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8566-800isoiramus
-
-La urgencia no deriva únicamente de la existencia de un conflicto entre los progenitores y el sistema de salud, sino de la naturaleza misma del derecho comprometido y del carácter preventivo de la prestación cuya satisfacción se reclama. La tutela...
-
----
-
-## Interés superior del niño, responsabilidad de los padres, vacunación obligatoria, prevención de enfermedades, Salud pública, derechos de las niñas, niños y adolescentes, derecho a la salud
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086657
-- **Caratula:** Defensora Pública en resguardo de E. M. F. c/ R., M. A. Y F., G. A. s/ Medida autosatisfactiva (con habilitación)
-- **Fecha:** 2026-07-24
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** interés superior del niño, responsabilidad de los padres, vacunación obligatoria, vacunación, prevención de enfermedades, Salud pública, derechos del niño, derecho a la salud
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7566-800isoiramus
-
-Mantener la negativa de quienes ejercen la responsabilidad parental implicaría colocar las convicciones personales de los adultos por encima del derecho fundamental de la niña a acceder oportunamente a una prestación sanitaria obligatoria, resultado...
-
----
-
 ## Interés superior del niño, responsabilidad de los padres, vacunación obligatoria, prevención de enfermedades, Salud pública, derechos de las niñas, niños y adolescentes, derecho a la salud, medidas autosatisfactivas, medidas cautelares, Derechos humanos
 
 - **Tipo:** Jurisprudencia
@@ -1503,22 +1471,6 @@ La jurisprudencia nacional ha sostenido de manera constante que la negativa de l
 
 ---
 
-## Medios de prueba, apreciación de la prueba, interés superior del niño, responsabilidad de los padres, vacunación obligatoria, prevención de enfermedades, Salud pública, derechos de las niñas, niños y adolescentes, derecho a la salud, medidas autosatisfactivas, medidas cautelares
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086665
-- **Caratula:** Defensora Pública en resguardo de E. M. F. c/ R., M. A. Y F., G. A. s/ Medida autosatisfactiva (con habilitación)
-- **Fecha:** 2026-07-24
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** medios de prueba, valoración probatoria, interés superior del niño, responsabilidad de los padres, vacunación obligatoria, vacunación, prevención de enfermedades, Salud pública, derechos del niño, derecho a la salud, medidas autosatisfactivas, medidas cautelares
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5666-800isoiramus
-
-Este proceso presenta una situación probatoria particularmente significativa. No existe una mera confrontación entre dos opiniones médicas de similar entidad científica. Por el contrario, obran en autos tres informes técnicos independientes,...
-
----
-
 ## Interés superior del niño, responsabilidad de los padres, vacunación obligatoria, prevención de enfermedades, Salud pública, derechos de las niñas, niños y adolescentes, derecho a la salud, medidas autosatisfactivas, medidas cautelares, división de poderes, medios de prueba, apreciación de la prueba
 
 - **Tipo:** Jurisprudencia
@@ -1532,38 +1484,6 @@ Este proceso presenta una situación probatoria particularmente significativa. N
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4666-800isoiramus
 
 La discusión no consiste en determinar si dentro de la comunidad científica existen investigaciones o hipótesis acerca de factores genéticos vinculados con la respuesta inmunológica individual. Tampoco corresponde al Poder Judicial dirimir...
-
----
-
-## Interés superior del niño, responsabilidad de los padres, vacunación obligatoria, prevención de enfermedades, Salud pública, derechos de las niñas, niños y adolescentes, derecho a la salud, medidas autosatisfactivas, medidas cautelares, Derechos humanos
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086660
-- **Caratula:** Defensora Pública en resguardo de E. M. F. c/ R., M. A. Y F., G. A. s/ Medida autosatisfactiva (con habilitación)
-- **Fecha:** 2026-07-24
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-CONSTITUCIONAL-DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** interés superior del niño, responsabilidad de los padres, vacunación obligatoria, vacunación, prevención de enfermedades, Salud pública, derechos del niño, derecho a la salud, medidas autosatisfactivas, medidas cautelares, Derechos humanos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0666-800isoiramus
-
-Corresponde hacer prevalecer el derecho fundamental de la niña al disfrute del más alto nivel posible de salud, asegurando el acceso efectivo a las vacunas correspondientes al nacimiento, solución que armoniza con el interés superior de la niña, con...
-
----
-
-## Interés superior del niño, responsabilidad de los padres, vacunación obligatoria, prevención de enfermedades, Salud pública, derechos de las niñas, niños y adolescentes, derecho a la salud, medidas autosatisfactivas, medidas cautelares, Derechos humanos
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086662
-- **Caratula:** Defensora Pública en resguardo de E. M. F. c/ R., M. A. Y F., G. A. s/ Medida autosatisfactiva (con habilitación)
-- **Fecha:** 2026-07-24
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-CONSTITUCIONAL-DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** interés superior del niño, responsabilidad de los padres, vacunación obligatoria, vacunación, prevención de enfermedades, Salud pública, derechos del niño, derecho a la salud, medidas autosatisfactivas, medidas cautelares, Derechos humanos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2666-800isoiramus
-
-Los padres de la niña sostuvieron durante todo el trámite que su decisión no obedece a una postura contraria a la vacunación como política sanitaria, sino al convencimiento de que, dadas determinadas circunstancias familiares, corresponde postergar...
 
 ---
 
@@ -1583,19 +1503,83 @@ Acreditada la inexistencia de una contraindicación médica individual que justi
 
 ---
 
-## Baremo, decreto reglamentario, incapacidad laboral, determinación de la incapacidad, revocación de sentencia, procedencia del recurso, comisiones médicas, ley sobre riesgos del trabajo, ley complementaria, instancia administrativa previa, reformatio in pejus, irretroactividad de la ley, derecho de propiedad, derechos adquiridos
+## Interés superior del niño, responsabilidad de los padres, vacunación obligatoria, prevención de enfermedades, Salud pública, derechos de las niñas, niños y adolescentes, derecho a la salud, medidas autosatisfactivas, medidas cautelares
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086537
-- **Caratula:** Silvestri Luz Marina c/ Instituto Autárquico Provincial del Seguro s/ Accidente de trabajo
-- **Fecha:** 2026-06-26
+- **Numero:** I0086658
+- **Caratula:** Defensora Pública en resguardo de E. M. F. c/ R., M. A. Y F., G. A. s/ Medida autosatisfactiva (con habilitación)
+- **Fecha:** 2026-07-24
 - **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-LABORAL
-- **Descriptores:** baremo, decreto reglamentario, incapacidad laboral, determinación de la incapacidad, revocación de sentencia, procedencia del recurso, comisiones médicas, ley sobre riesgos del trabajo, ley complementaria, instancia administrativa previa, reformatio in pejus, irretroactividad de la ley, derecho de propiedad, derechos adquiridos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7356-800isoiramus
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** interés superior del niño, responsabilidad de los padres, vacunación obligatoria, vacunación, prevención de enfermedades, Salud pública, derechos del niño, derecho a la salud, medidas autosatisfactivas, medidas cautelares
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8566-800isoiramus
 
-Cabe revocar la decisión que aplicó la actualización de la tabla para evaluar incapacidades laborales dispuesta por el Decreto 549/2025 a los fines de determinar la capacidad laboral previamente establecida por el dictamen emitido por la Comisión...
+La urgencia no deriva únicamente de la existencia de un conflicto entre los progenitores y el sistema de salud, sino de la naturaleza misma del derecho comprometido y del carácter preventivo de la prestación cuya satisfacción se reclama. La tutela...
+
+---
+
+## Interés superior del niño, responsabilidad de los padres, vacunación obligatoria, prevención de enfermedades, Salud pública, derechos de las niñas, niños y adolescentes, derecho a la salud, medidas autosatisfactivas, medidas cautelares, Derechos humanos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086662
+- **Caratula:** Defensora Pública en resguardo de E. M. F. c/ R., M. A. Y F., G. A. s/ Medida autosatisfactiva (con habilitación)
+- **Fecha:** 2026-07-24
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-CONSTITUCIONAL-DERECHOS HUMANOS-PROCESAL
+- **Descriptores:** interés superior del niño, responsabilidad de los padres, vacunación obligatoria, vacunación, prevención de enfermedades, Salud pública, derechos del niño, derecho a la salud, medidas autosatisfactivas, medidas cautelares, Derechos humanos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2666-800isoiramus
+
+Los padres de la niña sostuvieron durante todo el trámite que su decisión no obedece a una postura contraria a la vacunación como política sanitaria, sino al convencimiento de que, dadas determinadas circunstancias familiares, corresponde postergar...
+
+---
+
+## Interés superior del niño, responsabilidad de los padres, vacunación obligatoria, prevención de enfermedades, Salud pública, derechos de las niñas, niños y adolescentes, derecho a la salud
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086657
+- **Caratula:** Defensora Pública en resguardo de E. M. F. c/ R., M. A. Y F., G. A. s/ Medida autosatisfactiva (con habilitación)
+- **Fecha:** 2026-07-24
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** interés superior del niño, responsabilidad de los padres, vacunación obligatoria, vacunación, prevención de enfermedades, Salud pública, derechos del niño, derecho a la salud
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7566-800isoiramus
+
+Mantener la negativa de quienes ejercen la responsabilidad parental implicaría colocar las convicciones personales de los adultos por encima del derecho fundamental de la niña a acceder oportunamente a una prestación sanitaria obligatoria, resultado...
+
+---
+
+## Medios de prueba, apreciación de la prueba, interés superior del niño, responsabilidad de los padres, vacunación obligatoria, prevención de enfermedades, Salud pública, derechos de las niñas, niños y adolescentes, derecho a la salud, medidas autosatisfactivas, medidas cautelares
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086665
+- **Caratula:** Defensora Pública en resguardo de E. M. F. c/ R., M. A. Y F., G. A. s/ Medida autosatisfactiva (con habilitación)
+- **Fecha:** 2026-07-24
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-DERECHOS HUMANOS-PROCESAL
+- **Descriptores:** medios de prueba, valoración probatoria, interés superior del niño, responsabilidad de los padres, vacunación obligatoria, vacunación, prevención de enfermedades, Salud pública, derechos del niño, derecho a la salud, medidas autosatisfactivas, medidas cautelares
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5666-800isoiramus
+
+Este proceso presenta una situación probatoria particularmente significativa. No existe una mera confrontación entre dos opiniones médicas de similar entidad científica. Por el contrario, obran en autos tres informes técnicos independientes,...
+
+---
+
+## Interés superior del niño, responsabilidad de los padres, vacunación obligatoria, prevención de enfermedades, Salud pública, derechos de las niñas, niños y adolescentes, derecho a la salud, medidas autosatisfactivas, medidas cautelares, Derechos humanos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086660
+- **Caratula:** Defensora Pública en resguardo de E. M. F. c/ R., M. A. Y F., G. A. s/ Medida autosatisfactiva (con habilitación)
+- **Fecha:** 2026-07-24
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-CONSTITUCIONAL-DERECHOS HUMANOS-PROCESAL
+- **Descriptores:** interés superior del niño, responsabilidad de los padres, vacunación obligatoria, vacunación, prevención de enfermedades, Salud pública, derechos del niño, derecho a la salud, medidas autosatisfactivas, medidas cautelares, Derechos humanos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0666-800isoiramus
+
+Corresponde hacer prevalecer el derecho fundamental de la niña al disfrute del más alto nivel posible de salud, asegurando el acceso efectivo a las vacunas correspondientes al nacimiento, solución que armoniza con el interés superior de la niña, con...
 
 ---
 
@@ -1631,35 +1615,19 @@ Acreditados indicios serios, precisos y concordantes de que el despido pudo obed
 
 ---
 
-## Recurso de inaplicabilidad de ley, tribunal de alzada, preclusión, inadmisibilidad del recurso
+## Baremo, decreto reglamentario, incapacidad laboral, determinación de la incapacidad, revocación de sentencia, procedencia del recurso, comisiones médicas, ley sobre riesgos del trabajo, ley complementaria, instancia administrativa previa, reformatio in pejus, irretroactividad de la ley, derecho de propiedad, derechos adquiridos
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086581
-- **Caratula:** Pedroza Félix c/ Super SA. s/ Acción de reinstalación. Recurso de inaplicabilidad de ley
+- **Numero:** I0086537
+- **Caratula:** Silvestri Luz Marina c/ Instituto Autárquico Provincial del Seguro s/ Accidente de trabajo
 - **Fecha:** 2026-06-26
 - **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** recurso de inaplicabilidad de ley, tribunal de alzada, preclusión, inadmisibilidad del recurso
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1856-800isoiramus
+- **Materia:** CONSTITUCIONAL-LABORAL
+- **Descriptores:** baremo, decreto reglamentario, incapacidad laboral, determinación de la incapacidad, revocación de sentencia, procedencia del recurso, comisiones médicas, ley sobre riesgos del trabajo, ley complementaria, instancia administrativa previa, reformatio in pejus, irretroactividad de la ley, derecho de propiedad, derechos adquiridos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7356-800isoiramus
 
-Son inadmisibles en la instancia extraordinaria los planteos que no integraron la materia recursiva sometida a decisión del tribunal de alzada, por aplicación del principio de preclusión que impide introducir cuestiones no oportunamente propuestas y...
-
----
-
-## Sentencia arbitraria, ley de contrato de trabajo, revocación de sentencia, medios de prueba, despido discriminatorio
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086582
-- **Caratula:** Pedroza Félix c/ Super SA. s/ Acción de reinstalación. Recurso de inaplicabilidad de ley
-- **Fecha:** 2026-06-26
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL
-- **Descriptores:** sentencia arbitraria, ley de contrato de trabajo, revocación de sentencia, medios de prueba, despido discriminatorio
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2856-800isoiramus
-
-Resulta arbitraria la sentencia que luego de considerar insuficiente la prueba producida para acreditar la causa objetiva invocada por el empleador (Art., 212 de la Ley de Contrato de Trabajo), utiliza esos mismos elementos probatorios para concluir...
+Cabe revocar la decisión que aplicó la actualización de la tabla para evaluar incapacidades laborales dispuesta por el Decreto 549/2025 a los fines de determinar la capacidad laboral previamente establecida por el dictamen emitido por la Comisión...
 
 ---
 
@@ -1679,51 +1647,19 @@ La acreditación del estado de salud del trabajador, de sus limitaciones funcion
 
 ---
 
-## CÓDIGO PROCESAL LABORAL DE ENTRE RÍOS, extinción del contrato de trabajo, certificado de trabajo
+## Sentencia arbitraria, ley de contrato de trabajo, revocación de sentencia, medios de prueba, despido discriminatorio
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086585
-- **Caratula:** Mista Mario Alberto c/ Granja Tres Arroyos SA. s/ Cobro de pesos. Recurso de inaplicabilidad de ley
-- **Fecha:** 2026-06-26
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** CÓDIGO PROCESAL LABORAL DE ENTRE RÍOS, extinción del contrato de trabajo, contrato de trabajo, certificado de trabajo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5856-800isoiramus
-
-El traslado previsto por el art. 66 del Código Procesal Laboral de Entre Ríos no impone a la parte actora la carga de impugnar el contenido de la documentación laboral acompañada con la contestación de demanda cuando esa controversia ya integra la...
-
----
-
-## Contrato de trabajo, despido discriminatorio, carga de la prueba, discriminación
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086588
-- **Caratula:** Mista Mario Alberto c/ Granja Tres Arroyos SA. s/ Cobro de pesos. Recurso de inaplicabilidad de ley
+- **Numero:** I0086582
+- **Caratula:** Pedroza Félix c/ Super SA. s/ Acción de reinstalación. Recurso de inaplicabilidad de ley
 - **Fecha:** 2026-06-26
 - **Provincia:** Entre Ríos
 - **Materia:** LABORAL-PROCESAL
-- **Descriptores:** contrato de trabajo, despido discriminatorio, carga de la prueba, discriminación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8856-800isoiramus
+- **Descriptores:** sentencia arbitraria, ley de contrato de trabajo, revocación de sentencia, medios de prueba, despido discriminatorio
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2856-800isoiramus
 
-Acreditados hechos que permitan presumir la existencia de un acto discriminatorio, corresponde a la parte demandada acreditar que la decisión extintiva obedeció a motivos ajenos a toda discriminación.
-
----
-
-## Baremo, decreto reglamentario, incapacidad laboral, determinación de la incapacidad, revocación de sentencia, procedencia del recurso, comisiones médicas, ley sobre riesgos del trabajo, ley complementaria, instancia administrativa previa, reformatio in pejus, irretroactividad de la ley, derecho de propiedad, asegurador por riesgos del trabajo, actos consentidos, aumento de la incapacidad, derechos adquiridos
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086538
-- **Caratula:** Silvestri Luz Marina c/ Instituto Autárquico Provincial del Seguro s/ Accidente de trabajo
-- **Fecha:** 2026-06-26
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-LABORAL
-- **Descriptores:** baremo, decreto reglamentario, incapacidad laboral, determinación de la incapacidad, revocación de sentencia, procedencia del recurso, comisiones médicas, ley sobre riesgos del trabajo, ley complementaria, instancia administrativa previa, reformatio in pejus, irretroactividad de la ley, derecho de propiedad, asegurador por riesgos del trabajo, actos consentidos, aumento de la incapacidad, derechos adquiridos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8356-800isoiramus
-
-La prohibición de la reformatio in pejus impide modificar en perjuicio de la trabajadora que recurre los parámetros de evaluación de la incapacidad pretendiendo se reconozca un mayor porcentaje, máxime cuando la Aseguradora de Riesgos del Trabajo...
+Resulta arbitraria la sentencia que luego de considerar insuficiente la prueba producida para acreditar la causa objetiva invocada por el empleador (Art., 212 de la Ley de Contrato de Trabajo), utiliza esos mismos elementos probatorios para concluir...
 
 ---
 
@@ -1743,6 +1679,70 @@ La exigencia de prueba directa del motivo discriminatorio desatiende el estánda
 
 ---
 
+## Contrato de trabajo, despido discriminatorio, carga de la prueba, discriminación
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086588
+- **Caratula:** Mista Mario Alberto c/ Granja Tres Arroyos SA. s/ Cobro de pesos. Recurso de inaplicabilidad de ley
+- **Fecha:** 2026-06-26
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL
+- **Descriptores:** contrato de trabajo, despido discriminatorio, carga de la prueba, discriminación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8856-800isoiramus
+
+Acreditados hechos que permitan presumir la existencia de un acto discriminatorio, corresponde a la parte demandada acreditar que la decisión extintiva obedeció a motivos ajenos a toda discriminación.
+
+---
+
+## Recurso de inaplicabilidad de ley, tribunal de alzada, preclusión, inadmisibilidad del recurso
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086581
+- **Caratula:** Pedroza Félix c/ Super SA. s/ Acción de reinstalación. Recurso de inaplicabilidad de ley
+- **Fecha:** 2026-06-26
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** recurso de inaplicabilidad de ley, tribunal de alzada, preclusión, inadmisibilidad del recurso
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1856-800isoiramus
+
+Son inadmisibles en la instancia extraordinaria los planteos que no integraron la materia recursiva sometida a decisión del tribunal de alzada, por aplicación del principio de preclusión que impide introducir cuestiones no oportunamente propuestas y...
+
+---
+
+## Baremo, decreto reglamentario, incapacidad laboral, determinación de la incapacidad, revocación de sentencia, procedencia del recurso, comisiones médicas, ley sobre riesgos del trabajo, ley complementaria, instancia administrativa previa, reformatio in pejus, irretroactividad de la ley, derecho de propiedad, asegurador por riesgos del trabajo, actos consentidos, aumento de la incapacidad, derechos adquiridos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086538
+- **Caratula:** Silvestri Luz Marina c/ Instituto Autárquico Provincial del Seguro s/ Accidente de trabajo
+- **Fecha:** 2026-06-26
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL-LABORAL
+- **Descriptores:** baremo, decreto reglamentario, incapacidad laboral, determinación de la incapacidad, revocación de sentencia, procedencia del recurso, comisiones médicas, ley sobre riesgos del trabajo, ley complementaria, instancia administrativa previa, reformatio in pejus, irretroactividad de la ley, derecho de propiedad, asegurador por riesgos del trabajo, actos consentidos, aumento de la incapacidad, derechos adquiridos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8356-800isoiramus
+
+La prohibición de la reformatio in pejus impide modificar en perjuicio de la trabajadora que recurre los parámetros de evaluación de la incapacidad pretendiendo se reconozca un mayor porcentaje, máxime cuando la Aseguradora de Riesgos del Trabajo...
+
+---
+
+## CÓDIGO PROCESAL LABORAL DE ENTRE RÍOS, extinción del contrato de trabajo, certificado de trabajo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086585
+- **Caratula:** Mista Mario Alberto c/ Granja Tres Arroyos SA. s/ Cobro de pesos. Recurso de inaplicabilidad de ley
+- **Fecha:** 2026-06-26
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** CÓDIGO PROCESAL LABORAL DE ENTRE RÍOS, extinción del contrato de trabajo, contrato de trabajo, certificado de trabajo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5856-800isoiramus
+
+El traslado previsto por el art. 66 del Código Procesal Laboral de Entre Ríos no impone a la parte actora la carga de impugnar el contenido de la documentación laboral acompañada con la contestación de demanda cuando esa controversia ya integra la...
+
+---
+
 ## Violencia familiar, medidas cautelares, protección de personas, peligro en la demora, verosimilitud del derecho invocado, daño físico, daño psíquico
 
 - **Tipo:** Jurisprudencia
@@ -1759,6 +1759,70 @@ La normativa dictada en materia de violencia familiar apunta a constituir una he
 
 ---
 
+## Responsabilidad parental, parentalidad compartida, código civil y comercial, obligación alimentaria
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086568
+- **Caratula:** G., V. N. c/ A. M. A., R. S. F. Y A. G. M. s/ Medida cautelar alimentos provisorios
+- **Fecha:** 2026-06-24
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** responsabilidad parental, cuidado personal compartido, código civil y comercial, obligación alimentaria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8656-800isoiramus
+
+El régimen de cuidado compartido no comporta una dinámica de cuidado exclusivo. En efecto, el cuidado compartido tiene dos modalidades: alternado o indistinto; en el primero el hijo pasa períodos de tiempo con cada uno de los progenitores, según la...
+
+---
+
+## Recursos, alimentos provisionales, medidas cautelares, obligación alimentaria, principio de contradicción, interés superior del niño, responsabilidad parental, cuota alimentaria, Ley Procesal de Familia de Entre Ríos, deberes del juez, procesos de familia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086570
+- **Caratula:** G., V. N. c/ A. M. A., R. S. F. Y A. G. M. s/ Medida cautelar alimentos provisorios
+- **Fecha:** 2026-06-24
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** recursos, alimentos provisionales, medidas cautelares, obligación alimentaria, principio de contradicción, interés superior del niño, responsabilidad parental, cuota alimentaria, Ley Procesal de Familia de Entre Ríos, deberes del juez, procesos de familia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0756-800isoiramus
+
+El reclamo cautelar de alimentos exige un trámite diferencial, aún más breve que el que prevé la norma de rito y también la sustancial para el proceso de alimentos, lo cual tiene su razón de ser en la urgencia que presupone el pedido para satisfacer...
+
+---
+
+## Ley de contrato de trabajo, abandono de trabajo, intimación al trabajador, obligaciones del empleador, intimación fehaciente
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086577
+- **Caratula:** Cepellotti Alberto Matías c/ Lussa Cristian Ariel s/ Cobro de pesos y entrega de certificación laboral. Recurso de inaplicabilidad de ley
+- **Fecha:** 2026-06-24
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** ley de contrato de trabajo, abandono de trabajo, intimación al trabajador, obligaciones del empleador, intimación fehaciente
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7756-800isoiramus
+
+La configuración del abandono de trabajo exige la acreditación de un incumplimiento previo del trabajador y una intimación fehaciente cursada en forma legítima. La mera remisión de una intimación patronal no satisface los recaudos del art. 244 de la...
+
+---
+
+## Procesos de familia, alimentos provisionales, medidas cautelares, obligación alimentaria, interés superior del niño, responsabilidad parental, cuota alimentaria, Ley Procesal de Familia de Entre Ríos, deberes del juez, código civil y comercial
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086571
+- **Caratula:** G., V. N. c/ A. M. A., R. S. F. Y A. G. M. s/ Medida cautelar alimentos provisorios
+- **Fecha:** 2026-06-24
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** procesos de familia, alimentos provisionales, medidas cautelares, obligación alimentaria, interés superior del niño, responsabilidad parental, cuota alimentaria, Ley Procesal de Familia de Entre Ríos, deberes del juez, código civil y comercial
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1756-800isoiramus
+
+En los procesos de familia las medidas cautelares pueden adoptarse inaudita parte -sin oír a la otra parte- siempre que se encuentre justificada la verosimilitud del derecho invocado y el peligro en la demora, por lo que la falta de traslado previo...
+
+---
+
 ## Ley de contrato de trabajo, obligaciones del empleador, abandono de trabajo, intimación fehaciente
 
 - **Tipo:** Jurisprudencia
@@ -1772,22 +1836,6 @@ La normativa dictada en materia de violencia familiar apunta a constituir una he
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8756-800isoiramus
 
 No resulta procedente la intimación prevista en el art. 244 de la Ley de Contrato de Trabajo cuando no se encuentra acreditado un incumplimiento previo del trabajador que habilite su constitución en mora, especialmente si permanecen incumplidas...
-
----
-
-## Recursos, alimentos provisionales, medidas cautelares, obligación alimentaria, principio de contradicción, interés superior del niño, responsabilidad parental, cuota alimentaria, procesos de familia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086569
-- **Caratula:** G., V. N. c/ A. M. A., R. S. F. Y A. G. M. s/ Medida cautelar alimentos provisorios
-- **Fecha:** 2026-06-24
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** recursos, alimentos provisionales, medidas cautelares, obligación alimentaria, principio de contradicción, interés superior del niño, responsabilidad parental, cuota alimentaria, procesos de familia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9656-800isoiramus
-
-El remedio recursivo es el medio procesal para garantizar la bilateralidad en el supuesto de que los alimentos provisorios hubieran sido fijados sin sustanciación. En concreto, el carácter urgente de los alimentos provisorios, importa que sean...
 
 ---
 
@@ -1823,38 +1871,6 @@ Acreditada la registración deficiente de la relación laboral y la negativa pat
 
 ---
 
-## Ley de contrato de trabajo, abandono de trabajo, intimación al trabajador, obligaciones del empleador, intimación fehaciente
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086577
-- **Caratula:** Cepellotti Alberto Matías c/ Lussa Cristian Ariel s/ Cobro de pesos y entrega de certificación laboral. Recurso de inaplicabilidad de ley
-- **Fecha:** 2026-06-24
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** ley de contrato de trabajo, abandono de trabajo, intimación al trabajador, obligaciones del empleador, intimación fehaciente
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7756-800isoiramus
-
-La configuración del abandono de trabajo exige la acreditación de un incumplimiento previo del trabajador y una intimación fehaciente cursada en forma legítima. La mera remisión de una intimación patronal no satisface los recaudos del art. 244 de la...
-
----
-
-## Recursos, alimentos provisionales, medidas cautelares, obligación alimentaria, principio de contradicción, interés superior del niño, responsabilidad parental, cuota alimentaria, Ley Procesal de Familia de Entre Ríos, deberes del juez, procesos de familia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086570
-- **Caratula:** G., V. N. c/ A. M. A., R. S. F. Y A. G. M. s/ Medida cautelar alimentos provisorios
-- **Fecha:** 2026-06-24
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** recursos, alimentos provisionales, medidas cautelares, obligación alimentaria, principio de contradicción, interés superior del niño, responsabilidad parental, cuota alimentaria, Ley Procesal de Familia de Entre Ríos, deberes del juez, procesos de familia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0756-800isoiramus
-
-El reclamo cautelar de alimentos exige un trámite diferencial, aún más breve que el que prevé la norma de rito y también la sustancial para el proceso de alimentos, lo cual tiene su razón de ser en la urgencia que presupone el pedido para satisfacer...
-
----
-
 ## Buena fe, ley de contrato de trabajo, presunciones
 
 - **Tipo:** Jurisprudencia
@@ -1871,83 +1887,19 @@ La conducta de la empleadora que mantiene una relación laboral deficientemente 
 
 ---
 
-## Responsabilidad parental, parentalidad compartida, código civil y comercial, obligación alimentaria
+## Recursos, alimentos provisionales, medidas cautelares, obligación alimentaria, principio de contradicción, interés superior del niño, responsabilidad parental, cuota alimentaria, procesos de familia
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086568
+- **Numero:** I0086569
 - **Caratula:** G., V. N. c/ A. M. A., R. S. F. Y A. G. M. s/ Medida cautelar alimentos provisorios
 - **Fecha:** 2026-06-24
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** responsabilidad parental, cuidado personal compartido, código civil y comercial, obligación alimentaria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8656-800isoiramus
+- **Materia:** PROCESAL
+- **Descriptores:** recursos, alimentos provisionales, medidas cautelares, obligación alimentaria, principio de contradicción, interés superior del niño, responsabilidad parental, cuota alimentaria, procesos de familia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9656-800isoiramus
 
-El régimen de cuidado compartido no comporta una dinámica de cuidado exclusivo. En efecto, el cuidado compartido tiene dos modalidades: alternado o indistinto; en el primero el hijo pasa períodos de tiempo con cada uno de los progenitores, según la...
-
----
-
-## Procesos de familia, alimentos provisionales, medidas cautelares, obligación alimentaria, interés superior del niño, responsabilidad parental, cuota alimentaria, Ley Procesal de Familia de Entre Ríos, deberes del juez, código civil y comercial
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086571
-- **Caratula:** G., V. N. c/ A. M. A., R. S. F. Y A. G. M. s/ Medida cautelar alimentos provisorios
-- **Fecha:** 2026-06-24
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** procesos de familia, alimentos provisionales, medidas cautelares, obligación alimentaria, interés superior del niño, responsabilidad parental, cuota alimentaria, Ley Procesal de Familia de Entre Ríos, deberes del juez, código civil y comercial
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1756-800isoiramus
-
-En los procesos de familia las medidas cautelares pueden adoptarse inaudita parte -sin oír a la otra parte- siempre que se encuentre justificada la verosimilitud del derecho invocado y el peligro en la demora, por lo que la falta de traslado previo...
-
----
-
-## Restitución de cosas, responsabilidad contractual, incumplimiento del contrato, daños y perjuicios, prescripción decenal, locación de inmuebles, monto de la indemnización, obligaciones del locatario
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086591
-- **Caratula:** Bolzan Gani Victoria Agostina y Otra c/ Superior Gobierno de la prov. Entre Ríos s/ Desalojo y cobro alquileres
-- **Fecha:** 2026-06-18
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** restitución de cosas, responsabilidad contractual, incumplimiento del contrato, daños y perjuicios, prescripción decenal, locación de inmuebles, monto de la indemnización, obligaciones del locatario
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1956-800isoiramus
-
-Lo que el locatario deba, luego de vencidos esos plazos -de restitución de la cosa- no es a titulo de "alquiler" sino de "daños", por lo que su monto se vincula más a aquella privación que efectivamente sufrió el locador, que el monto originalmente...
-
----
-
-## Factores atributivos de responsabilidad, responsabilidad objetiva, daños y perjuicios, lucro cesante, locación, derechos del locador, restitución de cosas, responsabilidad contractual, locación de inmuebles, obligaciones del locatario
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086589
-- **Caratula:** Bolzan Gani Victoria Agostina y Otra c/ Superior Gobierno de la prov. Entre Ríos s/ Desalojo y cobro alquileres
-- **Fecha:** 2026-06-18
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** factores atributivos de responsabilidad, responsabilidad objetiva, daños y perjuicios, lucro cesante, locación, derechos del locador, restitución de cosas, responsabilidad contractual, locación de inmuebles, obligaciones del locatario
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9856-800isoiramus
-
-El factor de atribución de responsabilidad es objetivo, toda vez que surge de la falta de entrega, sin que pueda eximirse invocando la falta de culpa. Son resarcibles los daños vinculados causalmente con el incumplimiento, incluyéndose tanto el daño...
-
----
-
-## Uso y goce de la cosa, código civil y comercial, restitución de cosas, responsabilidad contractual, incumplimiento del contrato, daños y perjuicios, locación de inmuebles, monto de la indemnización, obligaciones del locatario
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086592
-- **Caratula:** Bolzan Gani Victoria Agostina y Otra c/ Superior Gobierno de la prov. Entre Ríos s/ Desalojo y cobro alquileres
-- **Fecha:** 2026-06-18
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** uso y goce de la cosa, código civil y comercial, restitución de cosas, responsabilidad contractual, incumplimiento del contrato, daños y perjuicios, locación de inmuebles, monto de la indemnización, obligaciones del locatario
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2956-800isoiramus
-
-La finalidad esencial del contrato de locación es entregar el uso y goce de la cosa al locatario. Pero una vez que dicho contrato se extingue -cualquiera fuese la causa- el locatario debe restituir el bien al locador (artículos 12, 10 y 1223 del...
+El remedio recursivo es el medio procesal para garantizar la bilateralidad en el supuesto de que los alimentos provisorios hubieran sido fijados sin sustanciación. En concreto, el carácter urgente de los alimentos provisorios, importa que sean...
 
 ---
 
@@ -1967,35 +1919,51 @@ El monto indemnizatorio -por no restituir el locatario la cosa en debido tiempo-
 
 ---
 
-## Interés superior del niño, Comité de los Derechos del Niño, control de razonabilidad, control de convencionalidad, derechos de las niñas, niños y adolescentes, recomendaciones de organismos internacionales, deberes del juez, procesos de familia, medidas precautelares, tutela anticipada, peligro en la demora
+## Factores atributivos de responsabilidad, responsabilidad objetiva, daños y perjuicios, lucro cesante, locación, derechos del locador, restitución de cosas, responsabilidad contractual, locación de inmuebles, obligaciones del locatario
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086599
-- **Caratula:** P., L. c/ R. M. F. s/ Medida cautelar alimentos provisorios
-- **Fecha:** 2026-06-16
+- **Numero:** I0086589
+- **Caratula:** Bolzan Gani Victoria Agostina y Otra c/ Superior Gobierno de la prov. Entre Ríos s/ Desalojo y cobro alquileres
+- **Fecha:** 2026-06-18
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-DERECHOS HUMANOS
-- **Descriptores:** interés superior del niño, Comité de los Derechos del Niño, control de razonabilidad, control de convencionalidad, derechos de las niñas, niños y adolescentes, recomendaciones de organismos internacionales, deberes del juez, procesos de familia, medidas precautelares, tutela anticipada, peligro en la demora
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9956-800isoiramus
+- **Materia:** CIVIL
+- **Descriptores:** factores atributivos de responsabilidad, responsabilidad objetiva, daños y perjuicios, lucro cesante, locación, derechos del locador, restitución de cosas, responsabilidad contractual, locación de inmuebles, obligaciones del locatario
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9856-800isoiramus
 
-Cuando se encuentran en juego los derechos de niños y adolescentes, el interés superior del niño es una máxima que debe orientar las decisiones en todos los asuntos que los conciernen y en su triple dimensión: como derecho sustantivo que sea una...
+El factor de atribución de responsabilidad es objetivo, toda vez que surge de la falta de entrega, sin que pueda eximirse invocando la falta de culpa. Son resarcibles los daños vinculados causalmente con el incumplimiento, incluyéndose tanto el daño...
 
 ---
 
-## Facultades jurisdiccionales, obligación alimentaria, incumplimiento de la obligación alimentaria, medidas cautelares, código civil y comercial, control de razonabilidad, deberes del juez, facultades del Poder Judicial, cumplimiento de resolución judicial, medidas urgentes, medidas precautelares, tutela anticipada, alimentos
+## Restitución de cosas, responsabilidad contractual, incumplimiento del contrato, daños y perjuicios, prescripción decenal, locación de inmuebles, monto de la indemnización, obligaciones del locatario
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086593
-- **Caratula:** P., L. c/ R. M. F. s/ Medida cautelar alimentos provisorios
-- **Fecha:** 2026-06-16
+- **Numero:** I0086591
+- **Caratula:** Bolzan Gani Victoria Agostina y Otra c/ Superior Gobierno de la prov. Entre Ríos s/ Desalojo y cobro alquileres
+- **Fecha:** 2026-06-18
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** tutela judicial efectiva, obligación alimentaria, incumplimiento de la obligación alimentaria, medidas cautelares, código civil y comercial, control de razonabilidad, deberes del juez, facultades del Poder Judicial, cumplimiento de resolución judicial, medidas urgentes, medidas precautelares, tutela anticipada, alimentos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3956-800isoiramus
+- **Descriptores:** restitución de cosas, responsabilidad contractual, incumplimiento del contrato, daños y perjuicios, prescripción decenal, locación de inmuebles, monto de la indemnización, obligaciones del locatario
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1956-800isoiramus
 
-El art. 553 del Código Civil y Comercial dispone que el juez puede imponer al responsable del incumplimiento reiterado de la obligación alimentaria medidas razonables para asegurar la eficacia de la sentencia. La disposición opera a modo de reforzar...
+Lo que el locatario deba, luego de vencidos esos plazos -de restitución de la cosa- no es a titulo de "alquiler" sino de "daños", por lo que su monto se vincula más a aquella privación que efectivamente sufrió el locador, que el monto originalmente...
+
+---
+
+## Uso y goce de la cosa, código civil y comercial, restitución de cosas, responsabilidad contractual, incumplimiento del contrato, daños y perjuicios, locación de inmuebles, monto de la indemnización, obligaciones del locatario
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086592
+- **Caratula:** Bolzan Gani Victoria Agostina y Otra c/ Superior Gobierno de la prov. Entre Ríos s/ Desalojo y cobro alquileres
+- **Fecha:** 2026-06-18
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** uso y goce de la cosa, código civil y comercial, restitución de cosas, responsabilidad contractual, incumplimiento del contrato, daños y perjuicios, locación de inmuebles, monto de la indemnización, obligaciones del locatario
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2956-800isoiramus
+
+La finalidad esencial del contrato de locación es entregar el uso y goce de la cosa al locatario. Pero una vez que dicho contrato se extingue -cualquiera fuese la causa- el locatario debe restituir el bien al locador (artículos 12, 10 y 1223 del...
 
 ---
 
@@ -2015,19 +1983,19 @@ En los procesos de familia las medidas cautelares pueden adoptarse inaudita part
 
 ---
 
-## Medidas cautelares, alimentos provisionales, incumplimiento de la obligación alimentaria, apreciación de la prueba, presunciones, CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, deber de colaboración, medidas precautelares
+## Alimentos provisionales, incumplimiento de la obligación alimentaria, facultades jurisdiccionales, deberes del juez, medidas urgentes, medidas precautelares, medidas cautelares
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086594
+- **Numero:** I0086595
 - **Caratula:** P., L. c/ R. M. F. s/ Medida cautelar alimentos provisorios
 - **Fecha:** 2026-06-16
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-PROCESAL
-- **Descriptores:** medidas cautelares, alimentos provisionales, incumplimiento de la obligación alimentaria, valoración probatoria, presunciones, CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, deber de colaboración, obligación alimentaria, medidas precautelares
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4956-800isoiramus
+- **Descriptores:** alimentos provisionales, incumplimiento de la obligación alimentaria, tutela judicial efectiva, deberes del juez, medidas urgentes, medidas precautelares, medidas cautelares, alimentos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5956-800isoiramus
 
-En los procesos cautelares juega el principio de colaboración, conforme el cual los litigantes deben priorizar aquel interés que sea superior, por lo que su incumplimiento genera una presunción en contra de quien lo incumple, como especie de...
+La característica anticipatoria y de urgencia conlleva a que la determinación de la cuota de alimentos en el aludido marco deba fijarse necesariamente a partir de los elementos de prueba que se aportan al proceso. Esto no importa que deba efectuarse...
 
 ---
 
@@ -2063,6 +2031,38 @@ El reclamo cautelar de alimentos exige un trámite diferencial, aún más breve 
 
 ---
 
+## Interés superior del niño, Comité de los Derechos del Niño, control de razonabilidad, control de convencionalidad, derechos de las niñas, niños y adolescentes, recomendaciones de organismos internacionales, deberes del juez, procesos de familia, medidas precautelares, tutela anticipada, peligro en la demora
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086599
+- **Caratula:** P., L. c/ R. M. F. s/ Medida cautelar alimentos provisorios
+- **Fecha:** 2026-06-16
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-DERECHOS HUMANOS
+- **Descriptores:** interés superior del niño, Comité de los Derechos del Niño, control de razonabilidad, control de convencionalidad, derechos de las niñas, niños y adolescentes, recomendaciones de organismos internacionales, deberes del juez, procesos de familia, medidas precautelares, tutela anticipada, peligro en la demora
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9956-800isoiramus
+
+Cuando se encuentran en juego los derechos de niños y adolescentes, el interés superior del niño es una máxima que debe orientar las decisiones en todos los asuntos que los conciernen y en su triple dimensión: como derecho sustantivo que sea una...
+
+---
+
+## Medidas cautelares, alimentos provisionales, incumplimiento de la obligación alimentaria, apreciación de la prueba, presunciones, CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, deber de colaboración, medidas precautelares
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086594
+- **Caratula:** P., L. c/ R. M. F. s/ Medida cautelar alimentos provisorios
+- **Fecha:** 2026-06-16
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** medidas cautelares, alimentos provisionales, incumplimiento de la obligación alimentaria, valoración probatoria, presunciones, CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, deber de colaboración, obligación alimentaria, medidas precautelares
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4956-800isoiramus
+
+En los procesos cautelares juega el principio de colaboración, conforme el cual los litigantes deben priorizar aquel interés que sea superior, por lo que su incumplimiento genera una presunción en contra de quien lo incumple, como especie de...
+
+---
+
 ## Medidas precautelares, tutela anticipada, resolución inaudita parte, defensa en juicio, derechos y garantías constitucionales, principio de contradicción, alimentos, debido proceso
 
 - **Tipo:** Jurisprudencia
@@ -2079,51 +2079,19 @@ El remedio recursivo es el medio procesal para garantizar la bilateralidad en el
 
 ---
 
-## Alimentos provisionales, incumplimiento de la obligación alimentaria, facultades jurisdiccionales, deberes del juez, medidas urgentes, medidas precautelares, medidas cautelares
+## Facultades jurisdiccionales, obligación alimentaria, incumplimiento de la obligación alimentaria, medidas cautelares, código civil y comercial, control de razonabilidad, deberes del juez, facultades del Poder Judicial, cumplimiento de resolución judicial, medidas urgentes, medidas precautelares, tutela anticipada, alimentos
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086595
+- **Numero:** I0086593
 - **Caratula:** P., L. c/ R. M. F. s/ Medida cautelar alimentos provisorios
 - **Fecha:** 2026-06-16
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** alimentos provisionales, incumplimiento de la obligación alimentaria, tutela judicial efectiva, deberes del juez, medidas urgentes, medidas precautelares, medidas cautelares, alimentos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5956-800isoiramus
+- **Materia:** CIVIL
+- **Descriptores:** tutela judicial efectiva, obligación alimentaria, incumplimiento de la obligación alimentaria, medidas cautelares, código civil y comercial, control de razonabilidad, deberes del juez, facultades del Poder Judicial, cumplimiento de resolución judicial, medidas urgentes, medidas precautelares, tutela anticipada, alimentos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3956-800isoiramus
 
-La característica anticipatoria y de urgencia conlleva a que la determinación de la cuota de alimentos en el aludido marco deba fijarse necesariamente a partir de los elementos de prueba que se aportan al proceso. Esto no importa que deba efectuarse...
-
----
-
-## Código civil y comercial, cuestiones de competencia, Fuero de la niñez, la adolescencia y la familia, jurisprudencia aplicable, facultades jurisdiccionales, grupos vulnerables, interés superior del niño, competencia por el territorio, centro de vida de niñas, niños y adolescentes, principio de inmediación
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086574
-- **Caratula:** Reta Jessica Soledad. Perez Luciano David c/ s/ Homologación de convenio (Civil)
-- **Fecha:** 2026-06-10
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** código civil y comercial, cuestiones de competencia, Fuero de la niñez, la adolescencia y la familia, jurisprudencia aplicable, tutela judicial efectiva, grupos vulnerables, interés superior del niño, competencia por el territorio, centro de vida de niñas, niños y adolescentes, principio de inmediación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4756-800isoiramus
-
-La norma del art. 716 del Código Civil y Comercial no puede interpretarse como razón fundante para el desprendimiento de una competencia ya consentida en causas que se encuentran en pleno trámite, so pretexto de que el domicilio de la niña se...
-
----
-
-## Fuero de la niñez, la adolescencia y la familia, jurisprudencia aplicable, Ley Procesal de Familia de Entre Ríos, facultades jurisdiccionales, grupos vulnerables, deberes del juez, código civil y comercial, interés superior del niño
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086573
-- **Caratula:** Reta Jessica Soledad. Perez Luciano David c/ s/ Homologación de convenio (Civil)
-- **Fecha:** 2026-06-10
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** Fuero de la niñez, la adolescencia y la familia, jurisprudencia aplicable, Ley Procesal de Familia de Entre Ríos, tutela judicial efectiva, grupos vulnerables, deberes del juez, código civil y comercial, interés superior del niño
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3756-800isoiramus
-
-Esta sala tiende dicho que en materia de alimentos corresponde flexibilizar las reglas generales de atribución de competencia territorial, siendo factible interpretar las mismas a la luz del caso concreto y de los restantes principios procesales...
+El art. 553 del Código Civil y Comercial dispone que el juez puede imponer al responsable del incumplimiento reiterado de la obligación alimentaria medidas razonables para asegurar la eficacia de la sentencia. La disposición opera a modo de reforzar...
 
 ---
 
@@ -2159,51 +2127,51 @@ La necesidad de que sea un único juez el que tramite las causas que involucran 
 
 ---
 
-## Accidente de tránsito, responsabilidad del conductor, responsabilidad objetiva, responsabilidad del dueño o guardián de la cosa, factores atributivos de responsabilidad, presunciones, relación de causalidad
+## Fuero de la niñez, la adolescencia y la familia, jurisprudencia aplicable, Ley Procesal de Familia de Entre Ríos, facultades jurisdiccionales, grupos vulnerables, deberes del juez, código civil y comercial, interés superior del niño
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086565
-- **Caratula:** De Luca Nicolás Jeremías c/ Bertonchini Ricardo José y Otros s/ Ordinario. Accidentes de tránsito
-- **Fecha:** 2026-06-02
+- **Numero:** I0086573
+- **Caratula:** Reta Jessica Soledad. Perez Luciano David c/ s/ Homologación de convenio (Civil)
+- **Fecha:** 2026-06-10
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** accidente de tránsito, responsabilidad del conductor, responsabilidad objetiva, responsabilidad del dueño o guardián de la cosa, factores atributivos de responsabilidad, presunciones, relación de causalidad
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5656-800isoiramus
+- **Materia:** CIVIL-DERECHOS HUMANOS-PROCESAL
+- **Descriptores:** Fuero de la niñez, la adolescencia y la familia, jurisprudencia aplicable, Ley Procesal de Familia de Entre Ríos, tutela judicial efectiva, grupos vulnerables, deberes del juez, código civil y comercial, interés superior del niño
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3756-800isoiramus
 
-Frente a la colisión entre dos o más automóviles, las presunciones de responsabilidad de la ley por los recíprocos riesgos introducidos, no se compensan ni se neutralizan, sino que en atención a que el factor de atribución objetivo de...
+Esta sala tiende dicho que en materia de alimentos corresponde flexibilizar las reglas generales de atribución de competencia territorial, siendo factible interpretar las mismas a la luz del caso concreto y de los restantes principios procesales...
 
 ---
 
-## Ley de tránsito, relación de causalidad, accidente de tránsito, velocidad máxima, presunciones, apreciación de la prueba
+## Código civil y comercial, cuestiones de competencia, Fuero de la niñez, la adolescencia y la familia, jurisprudencia aplicable, facultades jurisdiccionales, grupos vulnerables, interés superior del niño, competencia por el territorio, centro de vida de niñas, niños y adolescentes, principio de inmediación
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086562
-- **Caratula:** De Luca Nicolás Jeremías c/ Bertonchini Ricardo José y Otros s/ Ordinario. Accidentes de tránsito
-- **Fecha:** 2026-06-02
+- **Numero:** I0086574
+- **Caratula:** Reta Jessica Soledad. Perez Luciano David c/ s/ Homologación de convenio (Civil)
+- **Fecha:** 2026-06-10
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** ley de tránsito, relación de causalidad, accidente de tránsito, velocidad máxima, presunciones, valoración probatoria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2656-800isoiramus
+- **Materia:** CIVIL-DERECHOS HUMANOS-PROCESAL
+- **Descriptores:** código civil y comercial, cuestiones de competencia, Fuero de la niñez, la adolescencia y la familia, jurisprudencia aplicable, tutela judicial efectiva, grupos vulnerables, interés superior del niño, competencia por el territorio, centro de vida de niñas, niños y adolescentes, principio de inmediación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4756-800isoiramus
 
-La velocidad máxima de circulación en calles es de 40 km/h, en avenidas de 60 km/h y en las encrucijadas, de 30km/h y su incumplimiento hace presumir la responsabilidad del infractor en el siniestro, sin perjuicio de resultar indispensable que medie...
+La norma del art. 716 del Código Civil y Comercial no puede interpretarse como razón fundante para el desprendimiento de una competencia ya consentida en causas que se encuentran en pleno trámite, so pretexto de que el domicilio de la niña se...
 
 ---
 
-## Ley de tránsito, relación de causalidad, accidente de tránsito, velocidad máxima, prioridad de paso, responsabilidad objetiva, responsabilidad del conductor
+## Eximentes de responsabilidad, código civil y comercial, accidente de tránsito, relación de causalidad, factores atributivos de responsabilidad, responsabilidad del dueño o guardián de la cosa
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086563
+- **Numero:** I0086567
 - **Caratula:** De Luca Nicolás Jeremías c/ Bertonchini Ricardo José y Otros s/ Ordinario. Accidentes de tránsito
 - **Fecha:** 2026-06-02
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** ley de tránsito, relación de causalidad, accidente de tránsito, velocidad máxima, prioridad de paso, responsabilidad objetiva, responsabilidad del conductor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3656-800isoiramus
+- **Descriptores:** eximentes de responsabilidad, código civil y comercial, accidente de tránsito, relación de causalidad, factores atributivos de responsabilidad, responsabilidad del dueño o guardián de la cosa
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7656-800isoiramus
 
-No resulta atendible el argumento de haber arribado primero a la encrucijada en tanto la prioridad de paso resulta absoluta con independencia del vehículo que ingresa primero a la intersección (Art. 41 Ley de Tránsito 24.449; y art. 41 del Dec....
+Cualquiera sea la forma en que se producen, los accidentes de automotores caen bajo la órbita de los arts. 1757 y 1758 del Código Civil y Comercial en los que el factor de atribución es objetivo por el riesgo creado. Basta con acreditar un nexo...
 
 ---
 
@@ -2223,19 +2191,67 @@ Si el hecho de la víctima contribuye de manera exclusiva a la producción del d
 
 ---
 
-## Eximentes de responsabilidad, código civil y comercial, accidente de tránsito, relación de causalidad, factores atributivos de responsabilidad, responsabilidad del dueño o guardián de la cosa
+## Ley de tránsito, relación de causalidad, accidente de tránsito, velocidad máxima, prioridad de paso, responsabilidad objetiva, responsabilidad del conductor
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086567
+- **Numero:** I0086563
 - **Caratula:** De Luca Nicolás Jeremías c/ Bertonchini Ricardo José y Otros s/ Ordinario. Accidentes de tránsito
 - **Fecha:** 2026-06-02
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** eximentes de responsabilidad, código civil y comercial, accidente de tránsito, relación de causalidad, factores atributivos de responsabilidad, responsabilidad del dueño o guardián de la cosa
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7656-800isoiramus
+- **Descriptores:** ley de tránsito, relación de causalidad, accidente de tránsito, velocidad máxima, prioridad de paso, responsabilidad objetiva, responsabilidad del conductor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3656-800isoiramus
 
-Cualquiera sea la forma en que se producen, los accidentes de automotores caen bajo la órbita de los arts. 1757 y 1758 del Código Civil y Comercial en los que el factor de atribución es objetivo por el riesgo creado. Basta con acreditar un nexo...
+No resulta atendible el argumento de haber arribado primero a la encrucijada en tanto la prioridad de paso resulta absoluta con independencia del vehículo que ingresa primero a la intersección (Art. 41 Ley de Tránsito 24.449; y art. 41 del Dec....
+
+---
+
+## Ley de tránsito, relación de causalidad, accidente de tránsito, velocidad máxima, presunciones, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086562
+- **Caratula:** De Luca Nicolás Jeremías c/ Bertonchini Ricardo José y Otros s/ Ordinario. Accidentes de tránsito
+- **Fecha:** 2026-06-02
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** ley de tránsito, relación de causalidad, accidente de tránsito, velocidad máxima, presunciones, valoración probatoria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2656-800isoiramus
+
+La velocidad máxima de circulación en calles es de 40 km/h, en avenidas de 60 km/h y en las encrucijadas, de 30km/h y su incumplimiento hace presumir la responsabilidad del infractor en el siniestro, sin perjuicio de resultar indispensable que medie...
+
+---
+
+## Accidente de tránsito, responsabilidad del conductor, responsabilidad objetiva, responsabilidad del dueño o guardián de la cosa, factores atributivos de responsabilidad, presunciones, relación de causalidad
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086565
+- **Caratula:** De Luca Nicolás Jeremías c/ Bertonchini Ricardo José y Otros s/ Ordinario. Accidentes de tránsito
+- **Fecha:** 2026-06-02
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** accidente de tránsito, responsabilidad del conductor, responsabilidad objetiva, responsabilidad del dueño o guardián de la cosa, factores atributivos de responsabilidad, presunciones, relación de causalidad
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5656-800isoiramus
+
+Frente a la colisión entre dos o más automóviles, las presunciones de responsabilidad de la ley por los recíprocos riesgos introducidos, no se compensan ni se neutralizan, sino que en atención a que el factor de atribución objetivo de...
+
+---
+
+## Medios de prueba, accesión de posesiones, inmuebles por accesión, prescripción adquisitiva, CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, derechos reales, dominio, catastro
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086549
+- **Caratula:** Pavón Marcelo Ramón c/ Propietario desconocido s/ Usucapión
+- **Fecha:** 2026-05-20
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** medios de prueba, accesión de posesiones, inmuebles por accesión, prescripción adquisitiva, CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, derechos reales, dominio, catastro
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9456-800isoiramus
+
+El proceso de usucapión es un proceso contencioso que tramita por la vía ordinaria y requiere del cumplimiento de los recaudos del art. 669 del Código Procesal Civil y Comercial de Entre Ríos y 24 de la Ley 14.159. En el mismo sentido: esta Sala 3...
 
 ---
 
@@ -2271,22 +2287,6 @@ El contrato de locación de un inmueble puede ser una concreta manifestación de
 
 ---
 
-## Medios de prueba, accesión de posesiones, inmuebles por accesión, prescripción adquisitiva, CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, derechos reales, dominio, catastro
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086549
-- **Caratula:** Pavón Marcelo Ramón c/ Propietario desconocido s/ Usucapión
-- **Fecha:** 2026-05-20
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** medios de prueba, accesión de posesiones, inmuebles por accesión, prescripción adquisitiva, CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, derechos reales, dominio, catastro
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9456-800isoiramus
-
-El proceso de usucapión es un proceso contencioso que tramita por la vía ordinaria y requiere del cumplimiento de los recaudos del art. 669 del Código Procesal Civil y Comercial de Entre Ríos y 24 de la Ley 14.159. En el mismo sentido: esta Sala 3...
-
----
-
 ## Código civil y comercial, medios de prueba, apreciación de la prueba, inmuebles por accesión, prescripción adquisitiva, derechos reales, dominio, posesión de buena fe
 
 - **Tipo:** Jurisprudencia
@@ -2303,70 +2303,6 @@ La usucapión como modo excepcional de adquirir el dominio se encuentra prevista
 
 ---
 
-## Interés superior del niño, deberes del juez, plan de parentalidad, derechos y obligaciones de los padres, parentalidad compartida, derechos de las niñas, niños y adolescentes, responsabilidad de los padres, relaciones de familia, ejercicio de la responsabilidad parental
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086539
-- **Caratula:** B., C. A. Y P., J. E. c/ Homologación de Convenio s/ Incidente modificación régimen de visitas
-- **Fecha:** 2026-05-19
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** interés superior del niño, deberes del juez, plan de parentalidad, derechos y obligaciones de los padres, parentalidad compartida, derechos del niño, responsabilidad de los padres, relaciones de familia, ejercicio de la responsabilidad parental
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9356-800isoiramus
-
-Ante la falta de concordia entre los adultos, es la magistratura la que debe fijar el régimen de parentalidad, teniendo en cuenta el interés superior de la niña ceñido a su derecho a ser criada por ambos padres y como contracara, el cumplimiento del...
-
----
-
-## Derecho de las niñas, niños y adolescentes a ser oídos, interés superior del niño, derechos de las niñas, niños y adolescentes, plan de parentalidad, deberes del juez, ley de protección integral de los derechos de las niñas, niños y adolescentes, equipo interdisciplinario, relaciones de familia, ejercicio de la responsabilidad parental, responsabilidad de los padres, interpretación amplia, código civil y comercial, Convención sobre los derechos del niño, parentalidad compartida
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086543
-- **Caratula:** B., C. A. Y P., J. E. c/ Homologación de Convenio s/ Incidente modificación régimen de visitas
-- **Fecha:** 2026-05-19
-- **Provincia:** Entre Ríos
-- **Materia:** DERECHOS HUMANOS
-- **Descriptores:** derecho de las niñas, niños y adolescentes a ser oídos, interés superior del niño, derechos del niño, plan de parentalidad, deberes del juez, ley de protección integral de los derechos de las niñas, niños y adolescentes, equipo interdisciplinario, relaciones de familia, ejercicio de la responsabilidad parental, responsabilidad de los padres, interpretación amplia, código civil y comercial, Convención sobre los derechos del niño, cuidado personal compartido
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3456-800isoiramus
-
-En 2005 la Ley de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes 26.061 prescribió la prevalencia del cuidado personal compartido y de la modalidad indistinta, al disponer que el padre y la madre tienen responsabilidades y...
-
----
-
-## Centro de vida de niñas, niños y adolescentes, interés superior del niño, derechos de las niñas, niños y adolescentes, plan de parentalidad, ejercicio de la responsabilidad parental, relaciones de familia, responsabilidad de los padres, parentalidad compartida, cuidado personal unilateral, principio de no discriminación
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086545
-- **Caratula:** B., C. A. Y P., J. E. c/ Homologación de Convenio s/ Incidente modificación régimen de visitas
-- **Fecha:** 2026-05-19
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-DERECHOS HUMANOS
-- **Descriptores:** centro de vida de niñas, niños y adolescentes, interés superior del niño, derechos del niño, plan de parentalidad, ejercicio de la responsabilidad parental, relaciones de familia, responsabilidad de los padres, cuidado personal compartido, cuidado personal unilateral, principio de igualdad y no discriminación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5456-800isoiramus
-
-El cuidado personal puede ser compartido o unilateral conforme las particularidades de cada familia, pero el ordenamiento establece como regla el cuidado personal compartido en el que ambos padres toman decisiones y se distribuyen responsabilidades...
-
----
-
-## Responsabilidad de los padres, derecho de las niñas, niños y adolescentes a ser oídos, interés superior del niño, derechos de las niñas, niños y adolescentes, plan de parentalidad, equipo interdisciplinario, parentalidad compartida, ejercicio de la responsabilidad parental, derecho a la integridad psíquica y moral
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086540
-- **Caratula:** B., C. A. Y P., J. E. c/ Homologación de Convenio s/ Incidente modificación régimen de visitas
-- **Fecha:** 2026-05-19
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** responsabilidad de los padres, derecho de las niñas, niños y adolescentes a ser oídos, interés superior del niño, derechos del niño, plan de parentalidad, equipo interdisciplinario, cuidado personal compartido, cuidado personal, ejercicio de la responsabilidad parental, derecho a la integridad psíquica y moral
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0456-800isoiramus
-
-Si bien no hubo escucha directa de la niña por la señora jueza, resulta suficiente en el caso la escucha indirecta por el ETI como una modalidad acorde con su interés superior. La doctrina especializada considera inadecuado el ejercicio de la...
-
----
-
 ## Interés superior del niño, derechos de las niñas, niños y adolescentes, plan de parentalidad, ejercicio de la responsabilidad parental, relaciones de familia, responsabilidad de los padres, parentalidad compartida, cuidado personal unilateral, derecho a la integridad psíquica y moral
 
 - **Tipo:** Jurisprudencia
@@ -2380,6 +2316,22 @@ Si bien no hubo escucha directa de la niña por la señora jueza, resulta sufici
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7456-800isoiramus
 
 La comunicación materno o paterno filial es ante todo, un deber de los padres, consistente en mantener contacto personal con los hijos, función familiar, que pondera la activa intervención de ambos progenitores en la vida de aquellos en beneficio de...
+
+---
+
+## Interés superior del niño, derechos de las niñas, niños y adolescentes, plan de parentalidad, ejercicio de la responsabilidad parental, equipo interdisciplinario, relaciones de familia, responsabilidad de los padres, código civil y comercial, Convención sobre los derechos del niño, parentalidad compartida, Convención sobre eliminación de todas las formas de discriminación contra la mujer, principio de no discriminación, jerarquía de los tratados internacionales de derechos humanos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086544
+- **Caratula:** B., C. A. Y P., J. E. c/ Homologación de Convenio s/ Incidente modificación régimen de visitas
+- **Fecha:** 2026-05-19
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-DERECHOS HUMANOS
+- **Descriptores:** interés superior del niño, derechos del niño, plan de parentalidad, ejercicio de la responsabilidad parental, equipo interdisciplinario, relaciones de familia, responsabilidad de los padres, código civil y comercial, Convención sobre los derechos del niño, cuidado personal compartido, Convención sobre eliminación de todas las formas de discriminación contra la mujer, principio de igualdad y no discriminación, jerarquía constitucional de los tratados de derechos humanos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4456-800isoiramus
+
+La prevalencia del cuidado personal compartido y también de la modalidad indistinta no es caprichosa, sino que responde al principio del interés superior del niño, junto con el de igualdad y de coparentalidad y corresponsabilidad, como centrales e...
 
 ---
 
@@ -2415,19 +2367,67 @@ El cuidado personal de los hijos requiere de una cercanía del progenitor en la 
 
 ---
 
-## Interés superior del niño, derechos de las niñas, niños y adolescentes, plan de parentalidad, ejercicio de la responsabilidad parental, equipo interdisciplinario, relaciones de familia, responsabilidad de los padres, código civil y comercial, Convención sobre los derechos del niño, parentalidad compartida, Convención sobre eliminación de todas las formas de discriminación contra la mujer, principio de no discriminación, jerarquía de los tratados internacionales de derechos humanos
+## Responsabilidad de los padres, derecho de las niñas, niños y adolescentes a ser oídos, interés superior del niño, derechos de las niñas, niños y adolescentes, plan de parentalidad, equipo interdisciplinario, parentalidad compartida, ejercicio de la responsabilidad parental, derecho a la integridad psíquica y moral
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086544
+- **Numero:** I0086540
+- **Caratula:** B., C. A. Y P., J. E. c/ Homologación de Convenio s/ Incidente modificación régimen de visitas
+- **Fecha:** 2026-05-19
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** responsabilidad de los padres, derecho de las niñas, niños y adolescentes a ser oídos, interés superior del niño, derechos del niño, plan de parentalidad, equipo interdisciplinario, cuidado personal compartido, cuidado personal, ejercicio de la responsabilidad parental, derecho a la integridad psíquica y moral
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0456-800isoiramus
+
+Si bien no hubo escucha directa de la niña por la señora jueza, resulta suficiente en el caso la escucha indirecta por el ETI como una modalidad acorde con su interés superior. La doctrina especializada considera inadecuado el ejercicio de la...
+
+---
+
+## Derecho de las niñas, niños y adolescentes a ser oídos, interés superior del niño, derechos de las niñas, niños y adolescentes, plan de parentalidad, deberes del juez, ley de protección integral de los derechos de las niñas, niños y adolescentes, equipo interdisciplinario, relaciones de familia, ejercicio de la responsabilidad parental, responsabilidad de los padres, interpretación amplia, código civil y comercial, Convención sobre los derechos del niño, parentalidad compartida
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086543
+- **Caratula:** B., C. A. Y P., J. E. c/ Homologación de Convenio s/ Incidente modificación régimen de visitas
+- **Fecha:** 2026-05-19
+- **Provincia:** Entre Ríos
+- **Materia:** DERECHOS HUMANOS
+- **Descriptores:** derecho de las niñas, niños y adolescentes a ser oídos, interés superior del niño, derechos del niño, plan de parentalidad, deberes del juez, ley de protección integral de los derechos de las niñas, niños y adolescentes, equipo interdisciplinario, relaciones de familia, ejercicio de la responsabilidad parental, responsabilidad de los padres, interpretación amplia, código civil y comercial, Convención sobre los derechos del niño, cuidado personal compartido
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3456-800isoiramus
+
+En 2005 la Ley de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes 26.061 prescribió la prevalencia del cuidado personal compartido y de la modalidad indistinta, al disponer que el padre y la madre tienen responsabilidades y...
+
+---
+
+## Centro de vida de niñas, niños y adolescentes, interés superior del niño, derechos de las niñas, niños y adolescentes, plan de parentalidad, ejercicio de la responsabilidad parental, relaciones de familia, responsabilidad de los padres, parentalidad compartida, cuidado personal unilateral, principio de no discriminación
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086545
 - **Caratula:** B., C. A. Y P., J. E. c/ Homologación de Convenio s/ Incidente modificación régimen de visitas
 - **Fecha:** 2026-05-19
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-DERECHOS HUMANOS
-- **Descriptores:** interés superior del niño, derechos del niño, plan de parentalidad, ejercicio de la responsabilidad parental, equipo interdisciplinario, relaciones de familia, responsabilidad de los padres, código civil y comercial, Convención sobre los derechos del niño, cuidado personal compartido, Convención sobre eliminación de todas las formas de discriminación contra la mujer, principio de igualdad y no discriminación, jerarquía constitucional de los tratados de derechos humanos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4456-800isoiramus
+- **Descriptores:** centro de vida de niñas, niños y adolescentes, interés superior del niño, derechos del niño, plan de parentalidad, ejercicio de la responsabilidad parental, relaciones de familia, responsabilidad de los padres, cuidado personal compartido, cuidado personal unilateral, principio de igualdad y no discriminación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5456-800isoiramus
 
-La prevalencia del cuidado personal compartido y también de la modalidad indistinta no es caprichosa, sino que responde al principio del interés superior del niño, junto con el de igualdad y de coparentalidad y corresponsabilidad, como centrales e...
+El cuidado personal puede ser compartido o unilateral conforme las particularidades de cada familia, pero el ordenamiento establece como regla el cuidado personal compartido en el que ambos padres toman decisiones y se distribuyen responsabilidades...
+
+---
+
+## Interés superior del niño, deberes del juez, plan de parentalidad, derechos y obligaciones de los padres, parentalidad compartida, derechos de las niñas, niños y adolescentes, responsabilidad de los padres, relaciones de familia, ejercicio de la responsabilidad parental
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086539
+- **Caratula:** B., C. A. Y P., J. E. c/ Homologación de Convenio s/ Incidente modificación régimen de visitas
+- **Fecha:** 2026-05-19
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** interés superior del niño, deberes del juez, plan de parentalidad, derechos y obligaciones de los padres, parentalidad compartida, derechos del niño, responsabilidad de los padres, relaciones de familia, ejercicio de la responsabilidad parental
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9356-800isoiramus
+
+Ante la falta de concordia entre los adultos, es la magistratura la que debe fijar el régimen de parentalidad, teniendo en cuenta el interés superior de la niña ceñido a su derecho a ser criada por ambos padres y como contracara, el cumplimiento del...
 
 ---
 
@@ -2479,22 +2479,6 @@ La omisión de registros y planillas impone la operatividad de las presunciones 
 
 ---
 
-## Apreciación de la prueba, establecimientos educacionales, discriminación por enfermedad, viajes de egresados, principio de no discriminación, grupos vulnerables, responsabilidad de los padres, acción de amparo, medios de prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086602
-- **Caratula:** C.S.M.L. y P.L. en rep. de su hija menor de edad con discapacidad L.P. c/ XXX XX s/ Acción de Amparo
-- **Fecha:** 2026-04-20
-- **Provincia:** Entre Ríos
-- **Materia:** DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** valoración de la prueba, establecimientos educacionales, discriminación por enfermedad, viajes de egresados, principio de no discriminación, discriminación, grupos vulnerables, responsabilidad de los padres, acción de amparo, medios de prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2066-800isoiramus
-
-Se encuentra sobradamente acreditada la actitud discriminatoria de la institución educativa  accionada en perjuicio de su alumna, una adolescente que por sufrir epilepsia fue excluida de participar del viaje de sexto año junto a sus compañeros...
-
----
-
 ## Establecimientos educacionales, discriminación por enfermedad, viajes de egresados, principio de no discriminación, epilepsia, grupos vulnerables
 
 - **Tipo:** Jurisprudencia
@@ -2508,6 +2492,22 @@ Se encuentra sobradamente acreditada la actitud discriminatoria de la instituci�
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1066-800isoiramus
 
 Resulta arbitraria por discriminatoria la conducta de la institución educativa demandada en tanto negó a la alumna que padece epilepsia a participar del viaje de sexto año excluyéndola sobre la base de su enfermedad a participar del evento del...
+
+---
+
+## Apreciación de la prueba, establecimientos educacionales, discriminación por enfermedad, viajes de egresados, principio de no discriminación, grupos vulnerables, responsabilidad de los padres, acción de amparo, medios de prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086602
+- **Caratula:** C.S.M.L. y P.L. en rep. de su hija menor de edad con discapacidad L.P. c/ XXX XX s/ Acción de Amparo
+- **Fecha:** 2026-04-20
+- **Provincia:** Entre Ríos
+- **Materia:** DERECHOS HUMANOS-PROCESAL
+- **Descriptores:** valoración de la prueba, establecimientos educacionales, discriminación por enfermedad, viajes de egresados, principio de no discriminación, discriminación, grupos vulnerables, responsabilidad de los padres, acción de amparo, medios de prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2066-800isoiramus
+
+Se encuentra sobradamente acreditada la actitud discriminatoria de la institución educativa  accionada en perjuicio de su alumna, una adolescente que por sufrir epilepsia fue excluida de participar del viaje de sexto año junto a sus compañeros...
 
 ---
 
@@ -2543,22 +2543,6 @@ La esencia de la culpabilidad profesional reside en la omisión en que incurre e
 
 ---
 
-## Cesación de pagos, concursos, LEY DE CONCURSOS, recursos, fallido
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086504
-- **Caratula:** Isaurralde Fabricio Gonzalo c/ s/ Quiebra
-- **Fecha:** 2026-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** cesación de pagos, concursos, LEY DE CONCURSOS, recursos, fallido
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4056-800isoiramus
-
-La legitimación recursiva del fallido respecto de la resolución que fija la fecha de cesación de pagos no se encuentra condicionada a la previa observación del informe general del síndico. La mención diferenciada del fallido en el art. 117 de la Ley...
-
----
-
 ## Apreciación de la prueba, relación de causalidad, pericia médica, revocación de sentencia, sentencia arbitraria, procedencia del recurso, mala praxis, médicos, oblito quirúrgico, inversión de la carga de la prueba
 
 - **Tipo:** Jurisprudencia
@@ -2572,6 +2556,22 @@ La legitimación recursiva del fallido respecto de la resolución que fija la fe
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8056-800isoiramus
 
 Si bien la valoración de la prueba y la determinación del nexo causal son en principio ajenas a la casación, la sentencia incurre en una arbitrariedad normativa y fáctica al segmentar indebidamente el daño. A partir de la valoración excluyente de la...
+
+---
+
+## Cesación de pagos, concursos, LEY DE CONCURSOS, recursos, fallido
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086504
+- **Caratula:** Isaurralde Fabricio Gonzalo c/ s/ Quiebra
+- **Fecha:** 2026-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** cesación de pagos, concursos, LEY DE CONCURSOS, recursos, fallido
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4056-800isoiramus
+
+La legitimación recursiva del fallido respecto de la resolución que fija la fecha de cesación de pagos no se encuentra condicionada a la previa observación del informe general del síndico. La mención diferenciada del fallido en el art. 117 de la Ley...
 
 ---
 
@@ -2607,22 +2607,6 @@ El daño moral derivado del oblito quirúrgico se presume de la naturaleza misma
 
 ---
 
-## Competencia, competencia federal, cuestiones de competencia, competencia por la persona, competencia ordinaria, juicios contra el Estado, Constitución Nacional, competencia excepcional
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086503
-- **Caratula:** Lazaro Fernández y Pablo Javier Feuillade SH c/ Banco de la Nación Argentina s/ ordinario. Daños y Perjuicios
-- **Fecha:** 2026-04-06
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** competencia, competencia federal, cuestiones de competencia, competencia por la persona, competencia ordinaria, demandas contra el Estado, Constitución Nacional, competencia excepcional
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3056-800isoiramus
-
-Corresponde recordar que, cuando la demanda se dirige contra el Estado Nacional o contra una entidad nacional -autárquica o descentralizada-, la competencia federal se funda directamente en el art. 116 de la Constitución Nacional y en los arts. 2...
-
----
-
 ## Competencia federal, competencia excepcional, Constitución Nacional, cuestiones de competencia, competencia ordinaria, juicios contra el Estado
 
 - **Tipo:** Jurisprudencia
@@ -2639,19 +2623,67 @@ La sola verificación de que el sujeto demandado es aforado (art. 116 de la Cons
 
 ---
 
-## Control de convencionalidad, derechos y garantías constitucionales, competencia consultiva de la Corte Interamericana, opinión consultiva, despido por maternidad, embarazada, empleo público, perspectiva de género, derechos de la mujer
+## Competencia, competencia federal, cuestiones de competencia, competencia por la persona, competencia ordinaria, juicios contra el Estado, Constitución Nacional, competencia excepcional
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086679
-- **Caratula:** Fabre Florencia Jacqueline c/ Consejo General de educación y Superior Gobierno de Entre Ríos s/ Acción de Amparo
+- **Numero:** I0086503
+- **Caratula:** Lazaro Fernández y Pablo Javier Feuillade SH c/ Banco de la Nación Argentina s/ ordinario. Daños y Perjuicios
+- **Fecha:** 2026-04-06
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** competencia, competencia federal, cuestiones de competencia, competencia por la persona, competencia ordinaria, demandas contra el Estado, Constitución Nacional, competencia excepcional
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3056-800isoiramus
+
+Corresponde recordar que, cuando la demanda se dirige contra el Estado Nacional o contra una entidad nacional -autárquica o descentralizada-, la competencia federal se funda directamente en el art. 116 de la Constitución Nacional y en los arts. 2...
+
+---
+
+## Prescripción adquisitiva, legitimación pasiva, quiebra, bienes inmuebles, subasta
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086467
+- **Caratula:** Peter, Marcelo Alejandro y otro c/ Celulosa Jujuy S.A. y otra s/ usucapión
 - **Fecha:** 2026-03-30
 - **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-LABORAL-INTERNACIONAL PUBLICO
-- **Descriptores:** control de convencionalidad, derechos y garantías constitucionales, competencia consultiva de la Corte Interamericana, opinión consultiva, despido por maternidad, embarazada, empleo público, perspectiva de género, derechos de la mujer
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9766-800isoiramus
+- **Materia:** CIVIL
+- **Descriptores:** prescripción adquisitiva, legitimación pasiva, quiebra, bienes inmuebles, subasta
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7646-800isoiramus
 
-Recientemente en la Opinión Consultiva relativa a los cuidados y los derechos humanos, la Corte Interamericana de Derechos Humanos reiteró que los tratados de derechos humanos son instrumentos vivos cuya interpretación tiene que acompañar la...
+Si la empresa titular registral ya no dispone del bien a usucapir como consecuencia de un proceso judicial de quiebra y liquidación judicial, y el inmueble fue adquirido por un tercero en subasta judicial, los legitimados pasivos necesarios son la...
+
+---
+
+## Sucesiones, gastos de sepelio, coeficientes de distribución, traspaso de deudas
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086469
+- **Caratula:** Iannelli, Alberto Enrique c/ s/ sucesorio ab intestato
+- **Fecha:** 2026-03-30
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** sucesiones, gastos de sepelio, coeficientes de distribución, traspaso de deudas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9646-800isoiramus
+
+Los gastos de sepelio y funerarios son a cargo de la masa hereditaria, por lo que se pagan antes de la partición y con preferencia sobre las deudas comunes del causante, y el heredero que asume el gasto tiene derecho al reembolso. Se trata de un...
+
+---
+
+## Prescripción adquisitiva, legitimación pasiva, quiebra, bienes inmuebles, subasta
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086468
+- **Caratula:** Peter, Marcelo Alejandro y otro c/ Celulosa Jujuy S.A. y otra s/ usucapión
+- **Fecha:** 2026-03-30
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** prescripción adquisitiva, legitimación pasiva, quiebra, bienes inmuebles, subasta
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8646-800isoiramus
+
+Si la empresa titular registral ya no dispone del bien a usucapir como consecuencia de un proceso judicial de quiebra y liquidación judicial, debe destacarse que el interés de los acreedores en el proceso concursal es de orden público; su exclusión...
 
 ---
 
@@ -2687,6 +2719,22 @@ El supuesto no puede ser examinado únicamente desde la óptica de la eventual i
 
 ---
 
+## Daños y perjuicios, daño material, daño psíquico, incapacidad sobreviniente, indemnización
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086459
+- **Caratula:** Barroso, Luana Lucía c/ Martínez, Roberto Gabriel y otros s/ ordinario daños y perjuicios
+- **Fecha:** 2026-03-30
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** daños y perjuicios, daño material, daño psíquico, incapacidad sobreviniente, indemnización
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9546-800isoiramus
+
+La indemnización reconocida con motivo de una incapacidad sobreviniente consiste en una deuda de valor en los términos del art. 772 CCC. En miras a su cuantificación, resulta correcto utilizar como variable del cálculo de la fórmula matemática el...
+
+---
+
 ## Fallos de la Corte Suprema, jurisprudencia aplicable, carga de la prueba, discriminación de la mujer, discriminación laboral, embarazada
 
 - **Tipo:** Jurisprudencia
@@ -2719,51 +2767,35 @@ Si se acredita el daño en la psiquis de la víctima a raíz del siniestro vial,
 
 ---
 
-## Sucesiones, gastos de sepelio, coeficientes de distribución, traspaso de deudas
+## Fallos de la Corte Suprema, jurisprudencia aplicable, acción de amparo, despido por maternidad, embarazada, empleo público, perspectiva de género, derechos de la mujer, derechos y garantías constitucionales
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086470
-- **Caratula:** Iannelli, Alberto Enrique c/ s/ sucesorio ab intestato
+- **Numero:** I0086681
+- **Caratula:** Fabre Florencia Jacqueline c/ Consejo General de educación y Superior Gobierno de Entre Ríos s/ Acción de Amparo
 - **Fecha:** 2026-03-30
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** sucesiones, gastos de sepelio, coeficientes de distribución, traspaso de deudas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0746-800isoiramus
+- **Materia:** CONSTITUCIONAL-PROCESAL
+- **Descriptores:** fallos de la Corte Suprema, jurisprudencia aplicable, acción de amparo, despido por maternidad, embarazada, empleo público, perspectiva de género, derechos de la mujer, derechos y garantías constitucionales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1866-800isoiramus
 
-Según el art. 2325 y también, lo dice el art. 2354 CCC, el administrador no puede realizar actos de disposición, y se desprende del art. 2353, cuáles son los actos conservatorios y del giro de los negocios a los que está facultado. Por ende, no...
+Cuando la denuncia sobre el comportamiento estatal incide sobre una categoría sospechosa de discriminación (como sucede en el caso), corresponde examinar con especial rigor las razones invocadas por la administración, pues en tales supuestos el...
 
 ---
 
-## Prescripción adquisitiva, legitimación pasiva, quiebra, bienes inmuebles, subasta
+## Control de convencionalidad, derechos y garantías constitucionales, competencia consultiva de la Corte Interamericana, opinión consultiva, despido por maternidad, embarazada, empleo público, perspectiva de género, derechos de la mujer
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086468
-- **Caratula:** Peter, Marcelo Alejandro y otro c/ Celulosa Jujuy S.A. y otra s/ usucapión
+- **Numero:** I0086679
+- **Caratula:** Fabre Florencia Jacqueline c/ Consejo General de educación y Superior Gobierno de Entre Ríos s/ Acción de Amparo
 - **Fecha:** 2026-03-30
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** prescripción adquisitiva, legitimación pasiva, quiebra, bienes inmuebles, subasta
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8646-800isoiramus
+- **Materia:** CONSTITUCIONAL-LABORAL-INTERNACIONAL PUBLICO
+- **Descriptores:** control de convencionalidad, derechos y garantías constitucionales, competencia consultiva de la Corte Interamericana, opinión consultiva, despido por maternidad, embarazada, empleo público, perspectiva de género, derechos de la mujer
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9766-800isoiramus
 
-Si la empresa titular registral ya no dispone del bien a usucapir como consecuencia de un proceso judicial de quiebra y liquidación judicial, debe destacarse que el interés de los acreedores en el proceso concursal es de orden público; su exclusión...
-
----
-
-## Sucesiones, gastos de sepelio, coeficientes de distribución, traspaso de deudas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086472
-- **Caratula:** Iannelli, Alberto Enrique c/ s/ sucesorio ab intestato
-- **Fecha:** 2026-03-30
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** sucesiones, gastos de sepelio, coeficientes de distribución, traspaso de deudas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2746-800isoiramus
-
-Si la cónyuge supérstite abonó una deuda contraída en vida por el causante, ésta tendría derecho al reembolso frente a la sucesión, más no como administradora de hecho dado que obró sin facultades, sino por haber cumplido la obligación del causante...
+Recientemente en la Opinión Consultiva relativa a los cuidados y los derechos humanos, la Corte Interamericana de Derechos Humanos reiteró que los tratados de derechos humanos son instrumentos vivos cuya interpretación tiene que acompañar la...
 
 ---
 
@@ -2783,35 +2815,19 @@ Si el causante en vida suscribió pagarés, el posterior reconocimiento de deuda
 
 ---
 
-## Fallos de la Corte Suprema, jurisprudencia aplicable, acción de amparo, despido por maternidad, embarazada, empleo público, perspectiva de género, derechos de la mujer, derechos y garantías constitucionales
+## Sucesiones, gastos de sepelio, coeficientes de distribución, traspaso de deudas
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086681
-- **Caratula:** Fabre Florencia Jacqueline c/ Consejo General de educación y Superior Gobierno de Entre Ríos s/ Acción de Amparo
-- **Fecha:** 2026-03-30
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-PROCESAL
-- **Descriptores:** fallos de la Corte Suprema, jurisprudencia aplicable, acción de amparo, despido por maternidad, embarazada, empleo público, perspectiva de género, derechos de la mujer, derechos y garantías constitucionales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1866-800isoiramus
-
-Cuando la denuncia sobre el comportamiento estatal incide sobre una categoría sospechosa de discriminación (como sucede en el caso), corresponde examinar con especial rigor las razones invocadas por la administración, pues en tales supuestos el...
-
----
-
-## Daños y perjuicios, daño material, daño psíquico, incapacidad sobreviniente, indemnización
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086459
-- **Caratula:** Barroso, Luana Lucía c/ Martínez, Roberto Gabriel y otros s/ ordinario daños y perjuicios
+- **Numero:** I0086470
+- **Caratula:** Iannelli, Alberto Enrique c/ s/ sucesorio ab intestato
 - **Fecha:** 2026-03-30
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** daños y perjuicios, daño material, daño psíquico, incapacidad sobreviniente, indemnización
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9546-800isoiramus
+- **Descriptores:** sucesiones, gastos de sepelio, coeficientes de distribución, traspaso de deudas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0746-800isoiramus
 
-La indemnización reconocida con motivo de una incapacidad sobreviniente consiste en una deuda de valor en los términos del art. 772 CCC. En miras a su cuantificación, resulta correcto utilizar como variable del cálculo de la fórmula matemática el...
+Según el art. 2325 y también, lo dice el art. 2354 CCC, el administrador no puede realizar actos de disposición, y se desprende del art. 2353, cuáles son los actos conservatorios y del giro de los negocios a los que está facultado. Por ende, no...
 
 ---
 
@@ -2819,31 +2835,15 @@ La indemnización reconocida con motivo de una incapacidad sobreviniente consist
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086469
+- **Numero:** I0086472
 - **Caratula:** Iannelli, Alberto Enrique c/ s/ sucesorio ab intestato
 - **Fecha:** 2026-03-30
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
 - **Descriptores:** sucesiones, gastos de sepelio, coeficientes de distribución, traspaso de deudas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9646-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2746-800isoiramus
 
-Los gastos de sepelio y funerarios son a cargo de la masa hereditaria, por lo que se pagan antes de la partición y con preferencia sobre las deudas comunes del causante, y el heredero que asume el gasto tiene derecho al reembolso. Se trata de un...
-
----
-
-## Prescripción adquisitiva, legitimación pasiva, quiebra, bienes inmuebles, subasta
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086467
-- **Caratula:** Peter, Marcelo Alejandro y otro c/ Celulosa Jujuy S.A. y otra s/ usucapión
-- **Fecha:** 2026-03-30
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** prescripción adquisitiva, legitimación pasiva, quiebra, bienes inmuebles, subasta
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7646-800isoiramus
-
-Si la empresa titular registral ya no dispone del bien a usucapir como consecuencia de un proceso judicial de quiebra y liquidación judicial, y el inmueble fue adquirido por un tercero en subasta judicial, los legitimados pasivos necesarios son la...
+Si la cónyuge supérstite abonó una deuda contraída en vida por el causante, ésta tendría derecho al reembolso frente a la sucesión, más no como administradora de hecho dado que obró sin facultades, sino por haber cumplido la obligación del causante...
 
 ---
 
@@ -2899,22 +2899,6 @@ Las medidas cautelares relativas a los bienes que autorizan los arts. 173 LPF y 
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086453
-- **Caratula:** Seguí, María Rosa c/ Toni, Pedro Damián y otros s/ ordinario daños y perjuicios
-- **Fecha:** 2026-03-20
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** accidente de tránsito, eximentes de responsabilidad, culpa de la víctima
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3546-800isoiramus
-
-Para que no responda el sindicado responsable, la contribución en la producción del daño por el hecho de la víctima debe reunir los caracteres del caso fortuito en los términos del art. 1730 CCC, es decir que se trate de un hecho imprevisible o...
-
----
-
-## Accidente de tránsito, eximentes de responsabilidad, culpa de la víctima
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0086455
 - **Caratula:** Seguí, María Rosa c/ Toni, Pedro Damián y otros s/ ordinario daños y perjuicios
 - **Fecha:** 2026-03-20
@@ -2924,6 +2908,38 @@ Para que no responda el sindicado responsable, la contribución en la producció
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5546-800isoiramus
 
 Si bien el conductor de un vehículo y el peatón deben cumplir las normas ordenadoras del tránsito, los conductores de rodados, como cosas riesgosas, tienen la obligación de estar atentos a la evolución imprevista de la circulación, ya que es un...
+
+---
+
+## Accidente de tránsito, eximentes de responsabilidad, culpa de la víctima
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086457
+- **Caratula:** Seguí, María Rosa c/ Toni, Pedro Damián y otros s/ ordinario daños y perjuicios
+- **Fecha:** 2026-03-20
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** accidente de tránsito, eximentes de responsabilidad, culpa de la víctima
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7546-800isoiramus
+
+En el curso del proceso judicial, el asegurado no puede reconocer su responsabilidad ni celebrar transacción sin anuencia del asegurador (art. 116 LS), y las consecuencias de este incumplimiento pueden liberar al asegurador de la mayor extensión de...
+
+---
+
+## Accidente de tránsito, eximentes de responsabilidad, culpa de la víctima
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086453
+- **Caratula:** Seguí, María Rosa c/ Toni, Pedro Damián y otros s/ ordinario daños y perjuicios
+- **Fecha:** 2026-03-20
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** accidente de tránsito, eximentes de responsabilidad, culpa de la víctima
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3546-800isoiramus
+
+Para que no responda el sindicado responsable, la contribución en la producción del daño por el hecho de la víctima debe reunir los caracteres del caso fortuito en los términos del art. 1730 CCC, es decir que se trate de un hecho imprevisible o...
 
 ---
 
@@ -2959,38 +2975,6 @@ Conforme a lo establecido por el art. 64 último párrafo de la Ley Nacional de 
 
 ---
 
-## Accidente de tránsito, eximentes de responsabilidad, culpa de la víctima
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086457
-- **Caratula:** Seguí, María Rosa c/ Toni, Pedro Damián y otros s/ ordinario daños y perjuicios
-- **Fecha:** 2026-03-20
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** accidente de tránsito, eximentes de responsabilidad, culpa de la víctima
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7546-800isoiramus
-
-En el curso del proceso judicial, el asegurado no puede reconocer su responsabilidad ni celebrar transacción sin anuencia del asegurador (art. 116 LS), y las consecuencias de este incumplimiento pueden liberar al asegurador de la mayor extensión de...
-
----
-
-## Herencia, obligaciones, moneda extranjera, intereses
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086448
-- **Caratula:** Sucesión De Zurdo, Raúl Gerardo c/ Zurdo, Alberto Manuel y Zurdo Estela Susana s/ ordinario acción de petición de herencia
-- **Fecha:** 2026-03-19
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** herencia, obligaciones, moneda extranjera, intereses
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8446-800isoiramus
-
-Para las deudas en dólares estadounidenses corresponde aplicar una tasa de interés puro, o rédito puro retributivo del valor del dinero y compensatorio de su privación, siendo justo y razonable un interés del 8% anual computado desde la mora.
-
----
-
 ## Obligaciones, liquidación, intereses, sentencia firme, cosa juzgada
 
 - **Tipo:** Jurisprudencia
@@ -3023,19 +3007,19 @@ Cuando la obligación judicialmente reconocida es debida en moneda extranjera -e
 
 ---
 
-## Acción reivindicatoria, código civil y comercial, derechos reales, revocación de sentencia, tenedor, poseedor, animus domini, acciones reales, legitimación pasiva
+## Herencia, obligaciones, moneda extranjera, intereses
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086495
-- **Caratula:** Agrogerencia S.A. c/ B., G. H. y/u Ocupantes s/ Ordinario Acción Reivindicatoria
-- **Fecha:** 2026-03-16
+- **Numero:** I0086448
+- **Caratula:** Sucesión De Zurdo, Raúl Gerardo c/ Zurdo, Alberto Manuel y Zurdo Estela Susana s/ ordinario acción de petición de herencia
+- **Fecha:** 2026-03-19
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** acción reivindicatoria, código civil y comercial, derechos reales, revocación de sentencia, tenedor, poseedor, animus domini, acciones reales, legitimación pasiva
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5946-800isoiramus
+- **Descriptores:** herencia, obligaciones, moneda extranjera, intereses
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8446-800isoiramus
 
-El art. 2255 del Código Civil y Comercial admite expresamente que la acción real se dirija tanto contra el poseedor como contra quien detenta la cosa a nombre de un tercero, y regula en ese contexto la denominada nominatio auctoris, al disponer que...
+Para las deudas en dólares estadounidenses corresponde aplicar una tasa de interés puro, o rédito puro retributivo del valor del dinero y compensatorio de su privación, siendo justo y razonable un interés del 8% anual computado desde la mora.
 
 ---
 
@@ -3055,22 +3039,6 @@ La acción reivindicatoria puede dirigirse no sólo contra el poseedor, sino tam
 
 ---
 
-## Revocación de sentencia, simulación, sucesiones, donación, legítima, acción de reducción, herederos, simulación lícita, simulación ilícita, error judicial, acervo sucesorio
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086527
-- **Caratula:** Bonetto Ornela Agostina y Otra c/ Aranda Analía Noemí s/ Ordinario Simulación
-- **Fecha:** 2026-03-16
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** revocación de sentencia, simulación, sucesiones, donación, legítima, acción de reducción, herederos, simulación lícita, simulación ilícita, error in iudicando, acervo sucesorio
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7256-800isoiramus
-
-El fallo confunde el presupuesto de procedencia de la acción de simulación con el carácter lícito o ilícito de la misma. La acción de simulación persigue descorrer el velo del acto ostensible para que aflore la verdad material subyacente. La...
-
----
-
 ## Revocación de sentencia, simulación, sucesiones, donación, legítima, acción de reducción, herederos, simulación lícita, simulación ilícita, error judicial, código civil y comercial, acervo sucesorio, derechos hereditarios
 
 - **Tipo:** Jurisprudencia
@@ -3084,54 +3052,6 @@ El fallo confunde el presupuesto de procedencia de la acción de simulación con
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8256-800isoiramus
 
 Lo que se designó como ausencia de "perjuicio" no constituye un defecto de legitimación de las actoras en su calidad de terceras, sino una cuestión de mérito propia del análisis de la acción de reducción. Negar la procedencia de la acción de...
-
----
-
-## Revocación de sentencia, simulación, sucesiones, donación, legítima, acción de reducción, herederos, error judicial, simulación lícita, simulación ilícita, código civil y comercial, derechos hereditarios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086526
-- **Caratula:** Bonetto Ornela Agostina y Otra c/ Aranda Analía Noemí s/ Ordinario Simulación
-- **Fecha:** 2026-03-16
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** revocación de sentencia, simulación, sucesiones, donación, legítima, acción de reducción, herederos, error in iudicando, simulación lícita, simulación ilícita, código civil y comercial, derechos hereditarios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6256-800isoiramus
-
-La alzada concluyó que el acto cuestionado fue simulado pero, como entiende que no perjudica los derechos de las accionantes a sus respectivas legítimas, asume que se trató de una simulación lícita. Esta forma de razonar constituye un error in...
-
----
-
-## Acción reivindicatoria, código civil y comercial, derechos reales, revocación de sentencia, tenedor, poseedor, animus domini, acciones reales, interpretación amplia, legitimación pasiva, apreciación de la prueba, deberes del juez
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086497
-- **Caratula:** Agrogerencia S.A. c/ B., G. H. y/u Ocupantes s/ Ordinario Acción Reivindicatoria
-- **Fecha:** 2026-03-16
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** acción reivindicatoria, código civil y comercial, derechos reales, revocación de sentencia, tenedor, poseedor, animus domini, acciones reales, interpretación amplia, legitimación pasiva, valoración probatoria, deberes del juez
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7946-800isoiramus
-
-El derecho real atribuye a su titular la facultad de hacer valer su preferencia y persecución contra cualquiera que obstaculice su ejercicio. Conforme esta inteligencia, quienes reconocieron expresamente habitar el inmueble, constituyeron domicilio...
-
----
-
-## Denegatoria del recurso, confirmación de sentencia, simulación
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086524
-- **Caratula:** Bonetto Ornela Agostina y Otra c/ Aranda Analía Noemí s/ Ordinario Simulación
-- **Fecha:** 2026-03-16
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** rechazo del recurso, confirmación de sentencia, simulación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4256-800isoiramus
-
-Los argumentos que se expresan en el escrito recursivo, resultan insuficientes para provocar la apertura de esta instancia casatoria y, en consecuencia, para lograr la revisión del pronunciamiento aquí controvertido (del voto en mayoría de la Dra....
 
 ---
 
@@ -3151,19 +3071,83 @@ La acción de nulidad por simulación promovida constituye una acción instrumen
 
 ---
 
-## Estado de familia, divorcio, vivienda familiar, uso exclusivo de la cosa común, compensación económica
+## Acción reivindicatoria, código civil y comercial, derechos reales, revocación de sentencia, tenedor, poseedor, animus domini, acciones reales, interpretación amplia, legitimación pasiva, apreciación de la prueba, deberes del juez
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086445
-- **Caratula:** M., J. A. H. c/ A., N. G. s/ divorcio (digital - uso y goce de vivienda)
-- **Fecha:** 2026-03-13
+- **Numero:** I0086497
+- **Caratula:** Agrogerencia S.A. c/ B., G. H. y/u Ocupantes s/ Ordinario Acción Reivindicatoria
+- **Fecha:** 2026-03-16
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** estado de familia, divorcio, vivienda familiar, uso exclusivo de la cosa común, compensación económica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5446-800isoiramus
+- **Descriptores:** acción reivindicatoria, código civil y comercial, derechos reales, revocación de sentencia, tenedor, poseedor, animus domini, acciones reales, interpretación amplia, legitimación pasiva, valoración probatoria, deberes del juez
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7946-800isoiramus
 
-La contundencia que debe revestir el desequilibrio económico que compensa el instituto de la compensación económica, surge de la propia redacción legal cuando habla de "manifiesto", lo cual trasluce que se debe estar ante una situación de claro...
+El derecho real atribuye a su titular la facultad de hacer valer su preferencia y persecución contra cualquiera que obstaculice su ejercicio. Conforme esta inteligencia, quienes reconocieron expresamente habitar el inmueble, constituyeron domicilio...
+
+---
+
+## Revocación de sentencia, simulación, sucesiones, donación, legítima, acción de reducción, herederos, error judicial, simulación lícita, simulación ilícita, código civil y comercial, derechos hereditarios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086526
+- **Caratula:** Bonetto Ornela Agostina y Otra c/ Aranda Analía Noemí s/ Ordinario Simulación
+- **Fecha:** 2026-03-16
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** revocación de sentencia, simulación, sucesiones, donación, legítima, acción de reducción, herederos, error in iudicando, simulación lícita, simulación ilícita, código civil y comercial, derechos hereditarios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6256-800isoiramus
+
+La alzada concluyó que el acto cuestionado fue simulado pero, como entiende que no perjudica los derechos de las accionantes a sus respectivas legítimas, asume que se trató de una simulación lícita. Esta forma de razonar constituye un error in...
+
+---
+
+## Acción reivindicatoria, código civil y comercial, derechos reales, revocación de sentencia, tenedor, poseedor, animus domini, acciones reales, legitimación pasiva
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086495
+- **Caratula:** Agrogerencia S.A. c/ B., G. H. y/u Ocupantes s/ Ordinario Acción Reivindicatoria
+- **Fecha:** 2026-03-16
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** acción reivindicatoria, código civil y comercial, derechos reales, revocación de sentencia, tenedor, poseedor, animus domini, acciones reales, legitimación pasiva
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5946-800isoiramus
+
+El art. 2255 del Código Civil y Comercial admite expresamente que la acción real se dirija tanto contra el poseedor como contra quien detenta la cosa a nombre de un tercero, y regula en ese contexto la denominada nominatio auctoris, al disponer que...
+
+---
+
+## Revocación de sentencia, simulación, sucesiones, donación, legítima, acción de reducción, herederos, simulación lícita, simulación ilícita, error judicial, acervo sucesorio
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086527
+- **Caratula:** Bonetto Ornela Agostina y Otra c/ Aranda Analía Noemí s/ Ordinario Simulación
+- **Fecha:** 2026-03-16
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** revocación de sentencia, simulación, sucesiones, donación, legítima, acción de reducción, herederos, simulación lícita, simulación ilícita, error in iudicando, acervo sucesorio
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7256-800isoiramus
+
+El fallo confunde el presupuesto de procedencia de la acción de simulación con el carácter lícito o ilícito de la misma. La acción de simulación persigue descorrer el velo del acto ostensible para que aflore la verdad material subyacente. La...
+
+---
+
+## Denegatoria del recurso, confirmación de sentencia, simulación
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086524
+- **Caratula:** Bonetto Ornela Agostina y Otra c/ Aranda Analía Noemí s/ Ordinario Simulación
+- **Fecha:** 2026-03-16
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** rechazo del recurso, confirmación de sentencia, simulación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4256-800isoiramus
+
+Los argumentos que se expresan en el escrito recursivo, resultan insuficientes para provocar la apertura de esta instancia casatoria y, en consecuencia, para lograr la revisión del pronunciamiento aquí controvertido (del voto en mayoría de la Dra....
 
 ---
 
@@ -3187,15 +3171,15 @@ En el reclamo por compensación económica, el desequilibrio debe ser causado, m
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086443
+- **Numero:** I0086445
 - **Caratula:** M., J. A. H. c/ A., N. G. s/ divorcio (digital - uso y goce de vivienda)
 - **Fecha:** 2026-03-13
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
 - **Descriptores:** estado de familia, divorcio, vivienda familiar, uso exclusivo de la cosa común, compensación económica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3446-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5446-800isoiramus
 
-La determinación de la renta compensatoria por el uso exclusivo de la vivienda familiar no es automática, sino que requiere contemplar en el marco de la discusión específica, las circunstancias concretas, la situación de cada uno de los ex cónyuges...
+La contundencia que debe revestir el desequilibrio económico que compensa el instituto de la compensación económica, surge de la propia redacción legal cuando habla de "manifiesto", lo cual trasluce que se debe estar ante una situación de claro...
 
 ---
 
@@ -3212,6 +3196,38 @@ La determinación de la renta compensatoria por el uso exclusivo de la vivienda 
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4446-800isoiramus
 
 Si el reconocimiento de la renta compensatoria por el uso exclusivo de la vivienda familiar pedida por uno de los ex cónyuges implicó una definición del tema aislado de la discusión abierta al efecto de manera incidental, siendo que exigía la...
+
+---
+
+## Estado de familia, divorcio, vivienda familiar, uso exclusivo de la cosa común, compensación económica
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086443
+- **Caratula:** M., J. A. H. c/ A., N. G. s/ divorcio (digital - uso y goce de vivienda)
+- **Fecha:** 2026-03-13
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** estado de familia, divorcio, vivienda familiar, uso exclusivo de la cosa común, compensación económica
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3446-800isoiramus
+
+La determinación de la renta compensatoria por el uso exclusivo de la vivienda familiar no es automática, sino que requiere contemplar en el marco de la discusión específica, las circunstancias concretas, la situación de cada uno de los ex cónyuges...
+
+---
+
+## Código civil y comercial, principio de integralidad, pago, pago total, depósito judicial, interés superior del niño, intereses
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086505
+- **Caratula:** H. G. N. y Otro c/ B. E. H. y otros s/ Ordinario Daños y Perjuicios
+- **Fecha:** 2026-03-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-DERECHOS HUMANOS
+- **Descriptores:** código civil y comercial, principio de integralidad, pago, pago total, depósito judicial, interés superior del niño, intereses
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5056-800isoiramus
+
+La extinción de una obligación dineraria con el ofrecimiento en pago de los importes depositados judicialmente no está fuera de la regla que establece el recaudo de integralidad; y, siendo ello así, el acreedor está compelido a aceptarlo sólo si es...
 
 ---
 
@@ -3235,6 +3251,22 @@ La noción de culpa grave en el derecho de seguros posee perfiles propios que la
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
+- **Numero:** I0086463
+- **Caratula:** Fumaneri, Marcelo Fabián c/ Sancor Cooperativa de Seguros Limitada s/ ordinario cumplimiento de contrato
+- **Fecha:** 2026-03-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** daños y perjuicios, seguros, culpa grave, asegurado
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3646-800isoiramus
+
+Las cláusulas de exclusión de cobertura, particularmente aquellas fundadas en culpa grave, deben interpretarse con criterio restrictivo, lo que obedece a múltiples razones, entre ellas que el contrato de seguro es de adhesión, y las cláusulas...
+
+---
+
+## Daños y perjuicios, seguros, culpa grave, asegurado
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
 - **Numero:** I0086462
 - **Caratula:** Fumaneri, Marcelo Fabián c/ Sancor Cooperativa de Seguros Limitada s/ ordinario cumplimiento de contrato
 - **Fecha:** 2026-03-09
@@ -3244,6 +3276,54 @@ La noción de culpa grave en el derecho de seguros posee perfiles propios que la
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2646-800isoiramus
 
 La gravedad de la culpa del asegurado debe apreciarse con criterio restrictivo y con relación a las circunstancias y particularidades de cada situación, configurándose solo cuando media una manifiesta y grave despreocupación en la que no se hubiera...
+
+---
+
+## Daños y perjuicios, seguros, culpa grave, asegurado
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086464
+- **Caratula:** Fumaneri, Marcelo Fabián c/ Sancor Cooperativa de Seguros Limitada s/ ordinario cumplimiento de contrato
+- **Fecha:** 2026-03-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** daños y perjuicios, seguros, culpa grave, asegurado
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4646-800isoiramus
+
+La doctrina de los actos propios impide a la aseguradora oponer defensas que contradigan su conducta anterior, máxime si percibió las primas por un riesgo que luego pretende declarar inexistente, y, cuando paralelamente, en el marco de un seguro...
+
+---
+
+## CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, recurso de inaplicabilidad de ley, fundamentación del recurso, interés superior del niño
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086507
+- **Caratula:** H. G. N. y Otro c/ B. E. H. y otros s/ Ordinario Daños y Perjuicios
+- **Fecha:** 2026-03-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, recurso de inaplicabilidad de ley, fundamento del recurso, interés superior del niño
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7056-800isoiramus
+
+La querella incumplió con la carga contenida en el artículo 280, segundo párrafo, del Código Procesal Civil y Comercial, lo que constituye un valladar a la habilitación de la instancia casatoria intentada. En efecto, las alegaciones muestran una...
+
+---
+
+## Código civil y comercial, principio de integralidad, intereses, grupos vulnerables, interés superior del niño, depósito judicial, derechos humanos de las personas con discapacidad
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086506
+- **Caratula:** H. G. N. y Otro c/ B. E. H. y otros s/ Ordinario Daños y Perjuicios
+- **Fecha:** 2026-03-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-DERECHOS HUMANOS
+- **Descriptores:** código civil y comercial, principio de integralidad, intereses, grupos vulnerables, interés superior del niño, depósito judicial, derechos humanos de las personas con discapacidad
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6056-800isoiramus
+
+El método de cómputo de los intereses hasta la fecha de la oferta de pago vulnera el principio de integridad y soslaya circunstancias fácticas y procesales relevantes para la definición de los derechos en juego. Esta conclusión se ve reforzada por...
 
 ---
 
@@ -3279,83 +3359,83 @@ Producida la muerte de un empleado en su lugar de trabajo, donde el empleador co
 
 ---
 
-## CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, recurso de inaplicabilidad de ley, fundamentación del recurso, interés superior del niño
+## Derecho al recurso, impugnación de la paternidad, prueba biológica
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086507
-- **Caratula:** H. G. N. y Otro c/ B. E. H. y otros s/ Ordinario Daños y Perjuicios
-- **Fecha:** 2026-03-09
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, recurso de inaplicabilidad de ley, fundamento del recurso, interés superior del niño
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7056-800isoiramus
-
-La querella incumplió con la carga contenida en el artículo 280, segundo párrafo, del Código Procesal Civil y Comercial, lo que constituye un valladar a la habilitación de la instancia casatoria intentada. En efecto, las alegaciones muestran una...
-
----
-
-## Código civil y comercial, principio de integralidad, pago, pago total, depósito judicial, interés superior del niño, intereses
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086505
-- **Caratula:** H. G. N. y Otro c/ B. E. H. y otros s/ Ordinario Daños y Perjuicios
-- **Fecha:** 2026-03-09
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-DERECHOS HUMANOS
-- **Descriptores:** código civil y comercial, principio de integralidad, pago, pago total, depósito judicial, interés superior del niño, intereses
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5056-800isoiramus
-
-La extinción de una obligación dineraria con el ofrecimiento en pago de los importes depositados judicialmente no está fuera de la regla que establece el recaudo de integralidad; y, siendo ello así, el acreedor está compelido a aceptarlo sólo si es...
-
----
-
-## Daños y perjuicios, seguros, culpa grave, asegurado
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086464
-- **Caratula:** Fumaneri, Marcelo Fabián c/ Sancor Cooperativa de Seguros Limitada s/ ordinario cumplimiento de contrato
-- **Fecha:** 2026-03-09
+- **Numero:** I0086438
+- **Caratula:** A., M. F. y otro c/ A., M. V. s/ impugnación de reconocimiento (expte. electrónico)
+- **Fecha:** 2026-03-06
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** daños y perjuicios, seguros, culpa grave, asegurado
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4646-800isoiramus
+- **Descriptores:** derecho al recurso, impugnación de la paternidad, prueba biológica
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8346-800isoiramus
 
-La doctrina de los actos propios impide a la aseguradora oponer defensas que contradigan su conducta anterior, máxime si percibió las primas por un riesgo que luego pretende declarar inexistente, y, cuando paralelamente, en el marco de un seguro...
+Para que el error invalide el acto jurídico del reconocimiento de paternidad -en el caso, invocado por el estado cognitivo del causante y el supuesto engaño urdido por la madre de la demandada-, debe tratarse de un error esencial y excusable. La...
 
 ---
 
-## Daños y perjuicios, seguros, culpa grave, asegurado
+## Derecho al recurso, impugnación de la paternidad, prueba biológica
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086463
-- **Caratula:** Fumaneri, Marcelo Fabián c/ Sancor Cooperativa de Seguros Limitada s/ ordinario cumplimiento de contrato
-- **Fecha:** 2026-03-09
+- **Numero:** I0086437
+- **Caratula:** A., M. F. y otro c/ A., M. V. s/ impugnación de reconocimiento (expte. electrónico)
+- **Fecha:** 2026-03-06
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** daños y perjuicios, seguros, culpa grave, asegurado
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3646-800isoiramus
+- **Descriptores:** derecho al recurso, impugnación de la paternidad, prueba biológica
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7346-800isoiramus
 
-Las cláusulas de exclusión de cobertura, particularmente aquellas fundadas en culpa grave, deben interpretarse con criterio restrictivo, lo que obedece a múltiples razones, entre ellas que el contrato de seguro es de adhesión, y las cláusulas...
+Frente a una prueba biológica que excluye el vínculo de sangre, la contradicción de los actores, quienes en el ámbito familiar trataron a la persona reconocida durante décadas como hermana, pero en sede judicial los derechos hereditarios de esta...
 
 ---
 
-## Código civil y comercial, principio de integralidad, intereses, grupos vulnerables, interés superior del niño, depósito judicial, derechos humanos de las personas con discapacidad
+## Derecho al recurso, impugnación de la paternidad, prueba biológica
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086506
-- **Caratula:** H. G. N. y Otro c/ B. E. H. y otros s/ Ordinario Daños y Perjuicios
-- **Fecha:** 2026-03-09
+- **Numero:** I0086435
+- **Caratula:** A., M. F. y otro c/ A., M. V. s/ impugnación de reconocimiento (expte. electrónico)
+- **Fecha:** 2026-03-06
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-DERECHOS HUMANOS
-- **Descriptores:** código civil y comercial, principio de integralidad, intereses, grupos vulnerables, interés superior del niño, depósito judicial, derechos humanos de las personas con discapacidad
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6056-800isoiramus
+- **Materia:** CIVIL
+- **Descriptores:** derecho al recurso, impugnación de la paternidad, prueba biológica
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5346-800isoiramus
 
-El método de cómputo de los intereses hasta la fecha de la oferta de pago vulnera el principio de integridad y soslaya circunstancias fácticas y procesales relevantes para la definición de los derechos en juego. Esta conclusión se ve reforzada por...
+La "identidad estática" está referida al dato biológico en su objetividad; por su parte, la "identidad dinámica" es comprensiva del conjunto de vínculos, afectos, historia personal y reconocimiento social que conforman la subjetividad de una...
+
+---
+
+## Consumidores, contratos, turismo, daño emergente, indemnización
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086452
+- **Caratula:** Caballero, Cristian Andrés y otros c/ Despegar.Com.Ar S.A. s/ sumarísimo (civil)
+- **Fecha:** 2026-03-06
+- **Provincia:** Entre Ríos
+- **Materia:** ADMINISTRATIVO
+- **Descriptores:** consumidores, contratos, turismo, daño emergente, indemnización
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2546-800isoiramus
+
+La indemnización reconocida por daño emergente constituye una deuda de valor en los términos del art. 772 CCC, en forma consonante a las posibilidades previstas en el art. 10 bis LDC. En consecuencia, la devolución debe darse a valores actualizados...
+
+---
+
+## Derecho al recurso, impugnación de la paternidad, prueba biológica
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086433
+- **Caratula:** A., M. F. y otro c/ A., M. V. s/ impugnación de reconocimiento (expte. electrónico)
+- **Fecha:** 2026-03-06
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** derecho al recurso, impugnación de la paternidad, prueba biológica
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3346-800isoiramus
+
+Frente a una prueba biológica que excluye el vínculo de sangre, ello no implica que la demanda de impugnación de reconocimiento de paternidad deba admitirse, pues el art. 579 CCC otorga a la prueba genética una posición preeminente en el sistema...
 
 ---
 
@@ -3395,70 +3475,6 @@ Cuando se está ante un contrato de intermediación de viaje que debe ser encuad
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086434
-- **Caratula:** A., M. F. y otro c/ A., M. V. s/ impugnación de reconocimiento (expte. electrónico)
-- **Fecha:** 2026-03-06
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** derecho al recurso, impugnación de la paternidad, prueba biológica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4346-800isoiramus
-
-En materia de impugnación de reconocimiento de paternidad, la interpretación de los arts. 593, 579 y 580 CCC debe realizarse en forma sistemática y a la luz de los principios que informan todo el derecho de las relaciones de familia, entre los...
-
----
-
-## Derecho al recurso, impugnación de la paternidad, prueba biológica
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086437
-- **Caratula:** A., M. F. y otro c/ A., M. V. s/ impugnación de reconocimiento (expte. electrónico)
-- **Fecha:** 2026-03-06
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** derecho al recurso, impugnación de la paternidad, prueba biológica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7346-800isoiramus
-
-Frente a una prueba biológica que excluye el vínculo de sangre, la contradicción de los actores, quienes en el ámbito familiar trataron a la persona reconocida durante décadas como hermana, pero en sede judicial los derechos hereditarios de esta...
-
----
-
-## Consumidores, contratos, turismo, daño emergente, indemnización
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086452
-- **Caratula:** Caballero, Cristian Andrés y otros c/ Despegar.Com.Ar S.A. s/ sumarísimo (civil)
-- **Fecha:** 2026-03-06
-- **Provincia:** Entre Ríos
-- **Materia:** ADMINISTRATIVO
-- **Descriptores:** consumidores, contratos, turismo, daño emergente, indemnización
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2546-800isoiramus
-
-La indemnización reconocida por daño emergente constituye una deuda de valor en los términos del art. 772 CCC, en forma consonante a las posibilidades previstas en el art. 10 bis LDC. En consecuencia, la devolución debe darse a valores actualizados...
-
----
-
-## Derecho al recurso, impugnación de la paternidad, prueba biológica
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086438
-- **Caratula:** A., M. F. y otro c/ A., M. V. s/ impugnación de reconocimiento (expte. electrónico)
-- **Fecha:** 2026-03-06
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** derecho al recurso, impugnación de la paternidad, prueba biológica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8346-800isoiramus
-
-Para que el error invalide el acto jurídico del reconocimiento de paternidad -en el caso, invocado por el estado cognitivo del causante y el supuesto engaño urdido por la madre de la demandada-, debe tratarse de un error esencial y excusable. La...
-
----
-
-## Derecho al recurso, impugnación de la paternidad, prueba biológica
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0086439
 - **Caratula:** A., M. F. y otro c/ A., M. V. s/ impugnación de reconocimiento (expte. electrónico)
 - **Fecha:** 2026-03-06
@@ -3475,47 +3491,31 @@ Si el reconocimiento de paternidad fue efectuado en sede judicial, con asistenci
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086433
+- **Numero:** I0086434
 - **Caratula:** A., M. F. y otro c/ A., M. V. s/ impugnación de reconocimiento (expte. electrónico)
 - **Fecha:** 2026-03-06
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
 - **Descriptores:** derecho al recurso, impugnación de la paternidad, prueba biológica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3346-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4346-800isoiramus
 
-Frente a una prueba biológica que excluye el vínculo de sangre, ello no implica que la demanda de impugnación de reconocimiento de paternidad deba admitirse, pues el art. 579 CCC otorga a la prueba genética una posición preeminente en el sistema...
-
----
-
-## Derecho al recurso, impugnación de la paternidad, prueba biológica
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086435
-- **Caratula:** A., M. F. y otro c/ A., M. V. s/ impugnación de reconocimiento (expte. electrónico)
-- **Fecha:** 2026-03-06
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** derecho al recurso, impugnación de la paternidad, prueba biológica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5346-800isoiramus
-
-La "identidad estática" está referida al dato biológico en su objetividad; por su parte, la "identidad dinámica" es comprensiva del conjunto de vínculos, afectos, historia personal y reconocimiento social que conforman la subjetividad de una...
+En materia de impugnación de reconocimiento de paternidad, la interpretación de los arts. 593, 579 y 580 CCC debe realizarse en forma sistemática y a la luz de los principios que informan todo el derecho de las relaciones de familia, entre los...
 
 ---
 
-## Legitimación pasiva, despojo, interdicto de recobrar, código procesal civil y comercial, sentencia no firme, turbación de la posesión
+## Despojo, interdicto de recobrar, código procesal civil y comercial, legitimación pasiva, turbación de la posesión
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086536
+- **Numero:** I0086535
 - **Caratula:** Parra Fernando Jorge y Otras c/ Clínica Uruguay SRL y Otros s/ Interdicto de Recobrar
 - **Fecha:** 2026-03-05
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-PROCESAL
-- **Descriptores:** legitimación pasiva, despojo, interdicto de recobrar, código procesal civil y comercial, sentencia no definitiva, turbación de la posesión
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6356-800isoiramus
+- **Descriptores:** despojo, interdicto de recobrar, código procesal civil y comercial, legitimación pasiva, turbación de la posesión
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5356-800isoiramus
 
-El fallo no reúne la nota de definitividad exigida por la normativa ritual como condición de impugnabilidad (arts. 276 y 277 del Código Procesal Civil y Comercial), el interdicto constituye una medida policial urgente tendiente a hacer cesar una...
+Dentro del limitado ámbito cognoscitivo que habilita el interdicto de recobrar resulta procedente no solo frente al despojo violento o clandestino, sino también en general, cuando alguien ejerza en el inmueble actos de posesión que produzcan el...
 
 ---
 
@@ -3535,6 +3535,22 @@ En principio las sentencias dictadas en los interdictos de recobrar no reúnen l
 
 ---
 
+## Legitimación pasiva, despojo, interdicto de recobrar, código procesal civil y comercial, sentencia no firme, turbación de la posesión
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086536
+- **Caratula:** Parra Fernando Jorge y Otras c/ Clínica Uruguay SRL y Otros s/ Interdicto de Recobrar
+- **Fecha:** 2026-03-05
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** legitimación pasiva, despojo, interdicto de recobrar, código procesal civil y comercial, sentencia no definitiva, turbación de la posesión
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6356-800isoiramus
+
+El fallo no reúne la nota de definitividad exigida por la normativa ritual como condición de impugnabilidad (arts. 276 y 277 del Código Procesal Civil y Comercial), el interdicto constituye una medida policial urgente tendiente a hacer cesar una...
+
+---
+
 ## Código procesal civil y comercial, legitimación pasiva, representación de la sociedad, socios, sociedades comerciales, despojo, interdicto de recobrar, turbación de la posesión
 
 - **Tipo:** Jurisprudencia
@@ -3551,19 +3567,19 @@ El art. 596 del Código Procesal Civil y Comercial define que la demanda se diri
 
 ---
 
-## Despojo, interdicto de recobrar, código procesal civil y comercial, legitimación pasiva, turbación de la posesión
+## Alimentos, derechos y obligaciones de los padres, violencia familiar
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086535
-- **Caratula:** Parra Fernando Jorge y Otras c/ Clínica Uruguay SRL y Otros s/ Interdicto de Recobrar
-- **Fecha:** 2026-03-05
+- **Numero:** I0086432
+- **Caratula:** B., E. M. c/ R., O. A. s/ violencia familiar
+- **Fecha:** 2026-03-04
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** despojo, interdicto de recobrar, código procesal civil y comercial, legitimación pasiva, turbación de la posesión
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5356-800isoiramus
+- **Materia:** CIVIL
+- **Descriptores:** alimentos, derechos y obligaciones de los padres, violencia familiar
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2346-800isoiramus
 
-Dentro del limitado ámbito cognoscitivo que habilita el interdicto de recobrar resulta procedente no solo frente al despojo violento o clandestino, sino también en general, cuando alguien ejerza en el inmueble actos de posesión que produzcan el...
+Un enfoque de género objetivo e imparcial exige proteger a las víctimas de violencia cuando ésta se acredita, pero también impone no presumir la culpabilidad o la mala fe del varón por el solo hecho de serlo. Confirmar la cuota alimentaria...
 
 ---
 
@@ -3587,79 +3603,15 @@ La moneda extranjera era un elemento esencial del contrato y la liberación del 
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086430
+- **Numero:** I0086431
 - **Caratula:** B., E. M. c/ R., O. A. s/ violencia familiar
 - **Fecha:** 2026-03-04
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
 - **Descriptores:** alimentos, derechos y obligaciones de los padres, violencia familiar
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0346-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1346-800isoiramus
 
-Frente a una cuota alimentaria provisoria fijada en el marco de una denuncia de violencia familiar, cuyo monto supera el ingreso formal declarado por el progenitor denunciado, aun cuando no se trata de imponer una carga imposible, debe recordarse...
-
----
-
-## Código civil y comercial, decreto de necesidad y urgencia, moneda de pago, interpretación de la ley, autonomía de la voluntad, buena fe contractual, aplicación supletoria de la ley, contratos, derechos del acreedor
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086530
-- **Caratula:** Marti Carla Andrea y Guidoni Fernando Martín c/ s/ Homologación de Convenio
-- **Fecha:** 2026-03-04
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** código civil y comercial, decreto de necesidad y urgencia, moneda de pago, interpretación de la ley, autonomía de la voluntad, buena fe contractual, aplicación supletoria de la ley, contratos, derechos del acreedor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0356-800isoiramus
-
-La facultad de conversión del deudor que preveía la versión originaria del art. 765 del Código Civil y Comercial era de carácter meramente supletorio de la voluntad de las partes, principio que se mantiene bajo la actual vigencia del Decreto de...
-
----
-
-## Código civil y comercial, contratos, moneda de pago, obligaciones en moneda extranjera, buena fe contractual, tipo de cambio, pago en dólares, derechos del acreedor, mercado eléctrico
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086532
-- **Caratula:** Marti Carla Andrea y Guidoni Fernando Martín c/ s/ Homologación de Convenio
-- **Fecha:** 2026-03-04
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** código civil y comercial, contratos, moneda de pago, obligaciones en moneda extranjera, moneda extranjera, buena fe contractual, tipo de cambio, pago en dólares, derechos del acreedor, mercado eléctrico, dólares
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2356-800isoiramus
-
-Las limitaciones al acceso a la cotización oficial no excluyen la posibilidad de cumplimiento cuando existen mecanismos legales alternativos para obtener la moneda debida (dólar MEP), conforme lo autoriza el art. 766 del Código Civil y Comercial. La...
-
----
-
-## Alimentos, derechos y obligaciones de los padres, violencia familiar
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086432
-- **Caratula:** B., E. M. c/ R., O. A. s/ violencia familiar
-- **Fecha:** 2026-03-04
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** alimentos, derechos y obligaciones de los padres, violencia familiar
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2346-800isoiramus
-
-Un enfoque de género objetivo e imparcial exige proteger a las víctimas de violencia cuando ésta se acredita, pero también impone no presumir la culpabilidad o la mala fe del varón por el solo hecho de serlo. Confirmar la cuota alimentaria...
-
----
-
-## Alimentos, derechos y obligaciones de los padres, violencia familiar
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086429
-- **Caratula:** B., E. M. c/ R., O. A. s/ violencia familiar
-- **Fecha:** 2026-03-04
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** alimentos, derechos y obligaciones de los padres, violencia familiar
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9246-800isoiramus
-
-La obligación alimentaria de los progenitores respecto de sus hijos es una carga que debe ser afrontada con el máximo esfuerzo personal y patrimonial. Lejos de constituir una carga injusta hacia el varón, tal interpretación es consecuencia directa...
+Las afirmaciones del progenitor sobre el abandono del hogar y la restricción del contacto con sus hijos no pueden ser desoídas, pero tampoco resultan dirimentes para la fijación de esta cuota provisoria en el marco de una denuncia de violencia...
 
 ---
 
@@ -3683,15 +3635,63 @@ No constituye un obrar conforme a la buena fe invocar una norma supletoria para 
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086431
+- **Numero:** I0086430
 - **Caratula:** B., E. M. c/ R., O. A. s/ violencia familiar
 - **Fecha:** 2026-03-04
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
 - **Descriptores:** alimentos, derechos y obligaciones de los padres, violencia familiar
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1346-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0346-800isoiramus
 
-Las afirmaciones del progenitor sobre el abandono del hogar y la restricción del contacto con sus hijos no pueden ser desoídas, pero tampoco resultan dirimentes para la fijación de esta cuota provisoria en el marco de una denuncia de violencia...
+Frente a una cuota alimentaria provisoria fijada en el marco de una denuncia de violencia familiar, cuyo monto supera el ingreso formal declarado por el progenitor denunciado, aun cuando no se trata de imponer una carga imposible, debe recordarse...
+
+---
+
+## Código civil y comercial, contratos, moneda de pago, obligaciones en moneda extranjera, buena fe contractual, tipo de cambio, pago en dólares, derechos del acreedor, mercado eléctrico
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086532
+- **Caratula:** Marti Carla Andrea y Guidoni Fernando Martín c/ s/ Homologación de Convenio
+- **Fecha:** 2026-03-04
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** código civil y comercial, contratos, moneda de pago, obligaciones en moneda extranjera, moneda extranjera, buena fe contractual, tipo de cambio, pago en dólares, derechos del acreedor, mercado eléctrico, dólares
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2356-800isoiramus
+
+Las limitaciones al acceso a la cotización oficial no excluyen la posibilidad de cumplimiento cuando existen mecanismos legales alternativos para obtener la moneda debida (dólar MEP), conforme lo autoriza el art. 766 del Código Civil y Comercial. La...
+
+---
+
+## Código civil y comercial, decreto de necesidad y urgencia, moneda de pago, interpretación de la ley, autonomía de la voluntad, buena fe contractual, aplicación supletoria de la ley, contratos, derechos del acreedor
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086530
+- **Caratula:** Marti Carla Andrea y Guidoni Fernando Martín c/ s/ Homologación de Convenio
+- **Fecha:** 2026-03-04
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** código civil y comercial, decreto de necesidad y urgencia, moneda de pago, interpretación de la ley, autonomía de la voluntad, buena fe contractual, aplicación supletoria de la ley, contratos, derechos del acreedor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0356-800isoiramus
+
+La facultad de conversión del deudor que preveía la versión originaria del art. 765 del Código Civil y Comercial era de carácter meramente supletorio de la voluntad de las partes, principio que se mantiene bajo la actual vigencia del Decreto de...
+
+---
+
+## Alimentos, derechos y obligaciones de los padres, violencia familiar
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086429
+- **Caratula:** B., E. M. c/ R., O. A. s/ violencia familiar
+- **Fecha:** 2026-03-04
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** alimentos, derechos y obligaciones de los padres, violencia familiar
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9246-800isoiramus
+
+La obligación alimentaria de los progenitores respecto de sus hijos es una carga que debe ser afrontada con el máximo esfuerzo personal y patrimonial. Lejos de constituir una carga injusta hacia el varón, tal interpretación es consecuencia directa...
 
 ---
 
@@ -3711,6 +3711,22 @@ Si está probada la existencia, naturaleza, características y extensión misma 
 
 ---
 
+## Restricciones a la capacidad, interpretación restrictiva, grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, determinación de la capacidad, control de legalidad, deberes del juez, código civil y comercial, Ley Procesal de Familia de Entre Ríos, salud mental, revocación de sentencia, principio de autonomía
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086520
+- **Caratula:** F. B. M. E. c/ s/ Restricciones a la capacidad s/Salud mental
+- **Fecha:** 2026-02-18
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL-DERECHOS HUMANOS
+- **Descriptores:** restricciones a la capacidad, interpretación restrictiva, grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, determinación de la capacidad, control de legalidad, deberes del juez, código civil y comercial, Ley Procesal de Familia de Entre Ríos, salud mental, revocación de sentencia, principio de autonomía
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0256-800isoiramus
+
+La declaración de incapacidad absoluta se encuentra condicionada a la acreditación estricta de presupuestos fácticos que demuestren la imposibilidad del sujeto de manifestar su voluntad por cualquier medio o tecnología, así como la ineficacia de los...
+
+---
+
 ## Control de convencionalidad, control de constitucionalidad, deberes del juez, elevación en consulta, interpretación de la ley, Ley Procesal de Familia de Entre Ríos, restricciones a la capacidad, grupos vulnerables, principio de no discriminación, interpretación restrictiva, principio de autonomía
 
 - **Tipo:** Jurisprudencia
@@ -3724,22 +3740,6 @@ Si está probada la existencia, naturaleza, características y extensión misma 
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4156-800isoiramus
 
 La revisión oficiosa dispuesta por el art. 186 de la Ley Procesal de Familia tiene una finalidad tuitiva, orientada a garantizar que toda limitación a la capacidad de ejercicio se encuentre debidamente fundada y ajustada al bloque de...
-
----
-
-## Cosa juzgada, derechos y garantías constitucionales, ley arancelaria, ENTRE RÍOS, título ejecutivo inhábil, sentencia firme, ejecución de honorarios, inhabilidad de título, costas en el orden causado, silencio
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086420
-- **Caratula:** Barzan Pablo Javier c/ Provincia Seguros S.A. s/ Ejecución de honorarios
-- **Fecha:** 2026-02-18
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-PROCESAL
-- **Descriptores:** cosa juzgada, derechos y garantías constitucionales, ley arancelaria, ENTRE RÍOS, título ejecutivo inhábil, sentencia firme, ejecución de honorarios, inhabilidad de título, costas por su orden, silencio, costas en el orden causado
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0246-800isoiramus
-
-La inexistencia de una condena en costas priva de idoneidad al título ejecutivo, lo que habilita la excepción de falsedad de ejecutoria en su modalidad de inhabilidad de título. En nuestro ordenamiento adjetivo no existe la condena tácita en costas;...
 
 ---
 
@@ -3759,35 +3759,19 @@ La declaración de incapacidad absoluta se encuentra condicionada a la acreditac
 
 ---
 
-## Grupos vulnerables, Convención sobre los Derechos de las Personas con Discapacidad, derechos humanos de las personas con discapacidad, principio de no discriminación, sistemas de apoyo, reforma legislativa, Ley Procesal de Familia de Entre Ríos
+## Ejecución de honorarios, costas, ley arancelaria, ENTRE RÍOS, título ejecutivo inhábil, sentencia firme, inhabilidad de título, CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, silencio
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086512
-- **Caratula:** F. B. M. E. c/ s/ Restricciones a la capacidad s/Salud mental
-- **Fecha:** 2026-02-18
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-DERECHOS HUMANOS
-- **Descriptores:** grupos vulnerables, Convención sobre los Derechos de las Personas con Discapacidad, derechos humanos de las personas con discapacidad, capacidad, principio de igualdad y no discriminación, sistemas de apoyo, reforma legislativa, Ley Procesal de Familia de Entre Ríos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2156-800isoiramus
-
-El cambio de paradigma que infundió la materia en abordaje supuso el abandono de un sistema de sustitución y subrogación de la voluntad, y su reemplazo por un modelo social de la discapacidad con el objetivo de promover a la persona y garantizar el...
-
----
-
-## Fallos de la Corte Suprema, costas, costas al vencido, silencio, costas en el orden causado, seguridad jurídica, preclusión
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086418
+- **Numero:** I0086419
 - **Caratula:** Barzan Pablo Javier c/ Provincia Seguros S.A. s/ Ejecución de honorarios
 - **Fecha:** 2026-02-18
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
-- **Descriptores:** fallos de la Corte Suprema, costas, costas al vencido, silencio, costas en el orden causado, principio de seguridad jurídica, preclusión
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8146-800isoiramus
+- **Descriptores:** ejecución de honorarios, costas, ley arancelaria, ENTRE RÍOS, título ejecutivo inhábil, sentencia firme, inhabilidad de título, CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, excepción de inhabilidad de título, silencio
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9146-800isoiramus
 
-Si bien la doctrina de la Corte Suprema de Justicia de la Nación "Las Varillas Gas S.A. c/Secretaría de Energía s/Amparo ley 16986" consagra la plena vigencia del principio de la condena en costas al vencido, salvo decisión expresa y fundada, su...
+La normativa arancelaria (art. 118 de la Ley entrerriana 7046) exige que, para ejecutar honorarios contra el condenado en costas, el título contenga no solo una regulación firme, sino también una condena expresa en tal sentido. Si la sentencia...
 
 ---
 
@@ -3807,70 +3791,6 @@ La sentencia de restricción a la capacidad no puede estructurarse sobre postula
 
 ---
 
-## Restricciones a la capacidad, interpretación restrictiva, grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, acceso a la justicia, determinación de la capacidad, incapacidad, control de legalidad, salud mental, revocación de sentencia, principio de no discriminación, principio de autonomía
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086521
-- **Caratula:** F. B. M. E. c/ s/ Restricciones a la capacidad s/Salud mental
-- **Fecha:** 2026-02-18
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-DERECHOS HUMANOS
-- **Descriptores:** restricciones a la capacidad, interpretación restrictiva, grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, derecho al acceso a la justicia, determinación de la capacidad, incapacidad, control de legalidad, salud mental, revocación de sentencia, principio de igualdad y no discriminación, principio de autonomía
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1256-800isoiramus
-
-El régimen vigente descansa en la presunción de capacidad y en la implementación de apoyos y salvaguardas proporcionados, por lo que la equiparación de la situación de una persona adulta con discapacidad a la de un niño, niña o adolescente desdibuja...
-
----
-
-## Ley Procesal de Familia de Entre Ríos, ENTRE RÍOS, elevación en consulta, restricciones a la capacidad, grupos vulnerables, derechos humanos de las personas con discapacidad, interpretación restrictiva, revocación de sentencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086513
-- **Caratula:** F. B. M. E. c/ s/ Restricciones a la capacidad s/Salud mental
-- **Fecha:** 2026-02-18
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** Ley Procesal de Familia de Entre Ríos, ENTRE RÍOS, elevación en consulta, restricciones a la capacidad, grupos vulnerables, derechos humanos de las personas con discapacidad, capacidad, interpretación restrictiva, revocación de sentencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3156-800isoiramus
-
-La apelación en consulta dispuesta por el art. 186 de la Ley Procesal de Familia de la provincia de Entre Ríos es una garantía para la persona a quien en su beneficio le ha sido restringida jurisdiccionalmente su capacidad.
-
----
-
-## Ejecución de honorarios, costas, ley arancelaria, ENTRE RÍOS, título ejecutivo inhábil, sentencia firme, inhabilidad de título, CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, silencio
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086419
-- **Caratula:** Barzan Pablo Javier c/ Provincia Seguros S.A. s/ Ejecución de honorarios
-- **Fecha:** 2026-02-18
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** ejecución de honorarios, costas, ley arancelaria, ENTRE RÍOS, título ejecutivo inhábil, sentencia firme, inhabilidad de título, CÓDIGO PROCESAL CIVIL Y COMERCIAL DE ENTRE RÍOS, excepción de inhabilidad de título, silencio
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9146-800isoiramus
-
-La normativa arancelaria (art. 118 de la Ley entrerriana 7046) exige que, para ejecutar honorarios contra el condenado en costas, el título contenga no solo una regulación firme, sino también una condena expresa en tal sentido. Si la sentencia...
-
----
-
-## Restricciones a la capacidad, interpretación restrictiva, grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, determinación de la capacidad, control de legalidad, deberes del juez, código civil y comercial, Ley Procesal de Familia de Entre Ríos, salud mental, revocación de sentencia, principio de autonomía
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086520
-- **Caratula:** F. B. M. E. c/ s/ Restricciones a la capacidad s/Salud mental
-- **Fecha:** 2026-02-18
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-DERECHOS HUMANOS
-- **Descriptores:** restricciones a la capacidad, interpretación restrictiva, grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, determinación de la capacidad, control de legalidad, deberes del juez, código civil y comercial, Ley Procesal de Familia de Entre Ríos, salud mental, revocación de sentencia, principio de autonomía
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0256-800isoiramus
-
-La declaración de incapacidad absoluta se encuentra condicionada a la acreditación estricta de presupuestos fácticos que demuestren la imposibilidad del sujeto de manifestar su voluntad por cualquier medio o tecnología, así como la ineficacia de los...
-
----
-
 ## Elevación en consulta, restricciones a la capacidad, interpretación restrictiva, grupos vulnerables, Convención sobre los Derechos de las Personas con Discapacidad, sistemas de apoyo, Ley Procesal de Familia de Entre Ríos, principio de autonomía, código civil y comercial, determinación de la capacidad, incapacidad, control de legalidad, revocación de sentencia
 
 - **Tipo:** Jurisprudencia
@@ -3887,19 +3807,35 @@ La revisión oficiosa se trata de una técnica de control dispuesta por la ley e
 
 ---
 
-## Restricciones a la capacidad, interpretación restrictiva, grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, acceso a la justicia, incapacidad, debido proceso, control de legalidad, deberes del juez, Ley Procesal de Familia de Entre Ríos
+## Grupos vulnerables, Convención sobre los Derechos de las Personas con Discapacidad, derechos humanos de las personas con discapacidad, principio de no discriminación, sistemas de apoyo, reforma legislativa, Ley Procesal de Familia de Entre Ríos
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086518
+- **Numero:** I0086512
 - **Caratula:** F. B. M. E. c/ s/ Restricciones a la capacidad s/Salud mental
 - **Fecha:** 2026-02-18
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-CONSTITUCIONAL-DERECHOS HUMANOS
-- **Descriptores:** restricciones a la capacidad, interpretación restrictiva, grupos vulnerables, derechos humanos de las personas con discapacidad, capacidad, sistemas de apoyo, derecho al acceso a la justicia, incapacidad, debido proceso, control de legalidad, deberes del juez, Ley Procesal de Familia de Entre Ríos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8156-800isoiramus
+- **Materia:** CIVIL-DERECHOS HUMANOS
+- **Descriptores:** grupos vulnerables, Convención sobre los Derechos de las Personas con Discapacidad, derechos humanos de las personas con discapacidad, capacidad, principio de igualdad y no discriminación, sistemas de apoyo, reforma legislativa, Ley Procesal de Familia de Entre Ríos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2156-800isoiramus
 
-La accesibilidad comunicacional de la sentencia integra inescindiblemente la garantía constitucional del debido proceso y del acceso a la tutela judicial efectiva de los justiciables, y adquiere especial relevancia cuando se trata de...
+El cambio de paradigma que infundió la materia en abordaje supuso el abandono de un sistema de sustitución y subrogación de la voluntad, y su reemplazo por un modelo social de la discapacidad con el objetivo de promover a la persona y garantizar el...
+
+---
+
+## Cosa juzgada, derechos y garantías constitucionales, ley arancelaria, ENTRE RÍOS, título ejecutivo inhábil, sentencia firme, ejecución de honorarios, inhabilidad de título, costas en el orden causado, silencio
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086420
+- **Caratula:** Barzan Pablo Javier c/ Provincia Seguros S.A. s/ Ejecución de honorarios
+- **Fecha:** 2026-02-18
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL-PROCESAL
+- **Descriptores:** cosa juzgada, derechos y garantías constitucionales, ley arancelaria, ENTRE RÍOS, título ejecutivo inhábil, sentencia firme, ejecución de honorarios, inhabilidad de título, costas por su orden, silencio, costas en el orden causado
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0246-800isoiramus
+
+La inexistencia de una condena en costas priva de idoneidad al título ejecutivo, lo que habilita la excepción de falsedad de ejecutoria en su modalidad de inhabilidad de título. En nuestro ordenamiento adjetivo no existe la condena tácita en costas;...
 
 ---
 
@@ -3919,19 +3855,67 @@ Cuando la sentencia acoge el pedimento subsidiario, la demanda resulta estimada 
 
 ---
 
-## Medios de prueba, padecimientos mentales, grupos vulnerables, salud mental, accidentes de trabajo, ley sobre riesgos del trabajo, prueba documental, revocación de sentencia, sentencia arbitraria, asegurador por riesgos del trabajo, personas con discapacidad mental, errónea apreciación de la prueba
+## Fallos de la Corte Suprema, costas, costas al vencido, silencio, costas en el orden causado, seguridad jurídica, preclusión
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085746
-- **Caratula:** Luna Tamara Belén y otros c/ IAPSER s/ Accidente de trabajo. Recurso de inaplicabilidad de ley
-- **Fecha:** 2025-11-25
+- **Numero:** I0086418
+- **Caratula:** Barzan Pablo Javier c/ Provincia Seguros S.A. s/ Ejecución de honorarios
+- **Fecha:** 2026-02-18
 - **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** medios de prueba, padecimientos mentales, grupos vulnerables, salud mental, accidentes de trabajo, ley sobre riesgos del trabajo, prueba documental, revocación de sentencia, sentencia arbitraria, asegurador por riesgos del trabajo, personas con discapacidad mental, absurda valoración de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6475-800isoiramus
+- **Materia:** PROCESAL
+- **Descriptores:** fallos de la Corte Suprema, costas, costas al vencido, silencio, costas en el orden causado, principio de seguridad jurídica, preclusión
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8146-800isoiramus
 
-Constituye una contingencia en los términos del art. 6 de la Ley de Riesgos del Trabajo el suicidio llevado a cabo por la empleada en el baño del nosocomio donde se desempeñaba a raíz del grave trastorno mixto ansioso depresivo suficientemente...
+Si bien la doctrina de la Corte Suprema de Justicia de la Nación "Las Varillas Gas S.A. c/Secretaría de Energía s/Amparo ley 16986" consagra la plena vigencia del principio de la condena en costas al vencido, salvo decisión expresa y fundada, su...
+
+---
+
+## Restricciones a la capacidad, interpretación restrictiva, grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, acceso a la justicia, determinación de la capacidad, incapacidad, control de legalidad, salud mental, revocación de sentencia, principio de no discriminación, principio de autonomía
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086521
+- **Caratula:** F. B. M. E. c/ s/ Restricciones a la capacidad s/Salud mental
+- **Fecha:** 2026-02-18
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL-DERECHOS HUMANOS
+- **Descriptores:** restricciones a la capacidad, interpretación restrictiva, grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, derecho al acceso a la justicia, determinación de la capacidad, incapacidad, control de legalidad, salud mental, revocación de sentencia, principio de igualdad y no discriminación, principio de autonomía
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1256-800isoiramus
+
+El régimen vigente descansa en la presunción de capacidad y en la implementación de apoyos y salvaguardas proporcionados, por lo que la equiparación de la situación de una persona adulta con discapacidad a la de un niño, niña o adolescente desdibuja...
+
+---
+
+## Restricciones a la capacidad, interpretación restrictiva, grupos vulnerables, derechos humanos de las personas con discapacidad, sistemas de apoyo, acceso a la justicia, incapacidad, debido proceso, control de legalidad, deberes del juez, Ley Procesal de Familia de Entre Ríos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086518
+- **Caratula:** F. B. M. E. c/ s/ Restricciones a la capacidad s/Salud mental
+- **Fecha:** 2026-02-18
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-CONSTITUCIONAL-DERECHOS HUMANOS
+- **Descriptores:** restricciones a la capacidad, interpretación restrictiva, grupos vulnerables, derechos humanos de las personas con discapacidad, capacidad, sistemas de apoyo, derecho al acceso a la justicia, incapacidad, debido proceso, control de legalidad, deberes del juez, Ley Procesal de Familia de Entre Ríos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8156-800isoiramus
+
+La accesibilidad comunicacional de la sentencia integra inescindiblemente la garantía constitucional del debido proceso y del acceso a la tutela judicial efectiva de los justiciables, y adquiere especial relevancia cuando se trata de...
+
+---
+
+## Ley Procesal de Familia de Entre Ríos, ENTRE RÍOS, elevación en consulta, restricciones a la capacidad, grupos vulnerables, derechos humanos de las personas con discapacidad, interpretación restrictiva, revocación de sentencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086513
+- **Caratula:** F. B. M. E. c/ s/ Restricciones a la capacidad s/Salud mental
+- **Fecha:** 2026-02-18
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-DERECHOS HUMANOS-PROCESAL
+- **Descriptores:** Ley Procesal de Familia de Entre Ríos, ENTRE RÍOS, elevación en consulta, restricciones a la capacidad, grupos vulnerables, derechos humanos de las personas con discapacidad, capacidad, interpretación restrictiva, revocación de sentencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3156-800isoiramus
+
+La apelación en consulta dispuesta por el art. 186 de la Ley Procesal de Familia de la provincia de Entre Ríos es una garantía para la persona a quien en su beneficio le ha sido restringida jurisdiccionalmente su capacidad.
 
 ---
 
@@ -3948,6 +3932,22 @@ Constituye una contingencia en los términos del art. 6 de la Ley de Riesgos del
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5475-800isoiramus
 
 Toda vez que resultó suficientemente acreditado que la trabajadora que se suicidó en su lugar de trabajo padecía un trastorno mixto ansioso depresivo con síntomas psicóticos e ideas autolíticas con alta vulnerabilidad al estrés y que su psiquiatra...
+
+---
+
+## Medios de prueba, padecimientos mentales, grupos vulnerables, salud mental, accidentes de trabajo, ley sobre riesgos del trabajo, prueba documental, revocación de sentencia, sentencia arbitraria, asegurador por riesgos del trabajo, personas con discapacidad mental, errónea apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085746
+- **Caratula:** Luna Tamara Belén y otros c/ IAPSER s/ Accidente de trabajo. Recurso de inaplicabilidad de ley
+- **Fecha:** 2025-11-25
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** medios de prueba, padecimientos mentales, grupos vulnerables, salud mental, accidentes de trabajo, ley sobre riesgos del trabajo, prueba documental, revocación de sentencia, sentencia arbitraria, asegurador por riesgos del trabajo, personas con discapacidad mental, absurda valoración de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6475-800isoiramus
+
+Constituye una contingencia en los términos del art. 6 de la Ley de Riesgos del Trabajo el suicidio llevado a cabo por la empleada en el baño del nosocomio donde se desempeñaba a raíz del grave trastorno mixto ansioso depresivo suficientemente...
 
 ---
 
@@ -3999,6 +3999,22 @@ Aceptada la efectiva ocurrencia del hecho delictual, que aconteció a partir de 
 
 ---
 
+## Phishing
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086232
+- **Caratula:** Maistegui, Héctor Ariel c/ Industrial and Commercial Bank of China (Argentina) S.A.U. s/ sumarísimo (civil)
+- **Fecha:** 2025-10-30
+- **Provincia:** Entre Ríos
+- **Materia:** INFORMATICO
+- **Descriptores:** phishing
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2326-800isoiramus
+
+Si la víctima estafa bancaria bajo la modalidad de "phishing", aun consciente de la irregularidad de la operatoria, solicita el auxilio al personal bancario, pero continúa la actividad ingresando el token que el sistema le requería sin esperar...
+
+---
+
 ## Responsabilidad del banco, phishing
 
 - **Tipo:** Jurisprudencia
@@ -4015,19 +4031,19 @@ Noticias periodísticas ilustran como otros bancos han debido denunciar penalmen
 
 ---
 
-## Phishing
+## Subasta judicial, cesión de derechos hereditarios
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086232
-- **Caratula:** Maistegui, Héctor Ariel c/ Industrial and Commercial Bank of China (Argentina) S.A.U. s/ sumarísimo (civil)
-- **Fecha:** 2025-10-30
+- **Numero:** I0086254
+- **Caratula:** Rizk, Rubio Ailin c/ Campodonico Emelda, Cristina del Carmen s/ ejecución de honorarios
+- **Fecha:** 2025-10-29
 - **Provincia:** Entre Ríos
-- **Materia:** INFORMATICO
-- **Descriptores:** phishing
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2326-800isoiramus
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** subasta judicial, cesión de derechos hereditarios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4526-800isoiramus
 
-Si la víctima estafa bancaria bajo la modalidad de "phishing", aun consciente de la irregularidad de la operatoria, solicita el auxilio al personal bancario, pero continúa la actividad ingresando el token que el sistema le requería sin esperar...
+La subasta de derechos y acciones hereditarios constituye una alternativa de ejecución directa sin que sea necesaria la previa individualización de los bienes del heredero mediante la previa adjudicación en el sucesorio, pues en ese caso la subasta...
 
 ---
 
@@ -4063,19 +4079,19 @@ Si quien ocupa el inmueble es un poseedor, la acción de desalojo articulada por
 
 ---
 
-## Subasta judicial, cesión de derechos hereditarios
+## Homologación judicial, cuota alimentaria, costas en el orden causado
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086254
-- **Caratula:** Rizk, Rubio Ailin c/ Campodonico Emelda, Cristina del Carmen s/ ejecución de honorarios
-- **Fecha:** 2025-10-29
+- **Numero:** I0086178
+- **Caratula:** B., M. B. y B., N. D. c/ s/ homologación de convenio (civil)
+- **Fecha:** 2025-10-27
 - **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** subasta judicial, cesión de derechos hereditarios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4526-800isoiramus
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** homologación judicial, cuota alimentaria, costas en el orden causado
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8716-800isoiramus
 
-La subasta de derechos y acciones hereditarios constituye una alternativa de ejecución directa sin que sea necesaria la previa individualización de los bienes del heredero mediante la previa adjudicación en el sucesorio, pues en ese caso la subasta...
+En un pedido de homologación de convenio que incluyó cuota alimentaria, régimen de comunicación y gastos extraordinarios, aun cuando las costas por su orden es un principio general en materia de transacción o conciliación, en materia alimentaria...
 
 ---
 
@@ -4111,22 +4127,6 @@ En asuntos en los que las medidas de protección excepcional referida a NNyA se 
 
 ---
 
-## Control de legalidad, restitución de menores
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086193
-- **Caratula:** M., I. Y N. c/ s/ medida de protección excepcional
-- **Fecha:** 2025-10-27
-- **Provincia:** Entre Ríos
-- **Materia:** ADMINISTRATIVO-CIVIL
-- **Descriptores:** control de legalidad, restitución de menores
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3916-800isoiramus
-
-El paralelo trámite de control de legalidad de la MPE con el de la declaración de adoptabilidad, no condice con los principios enunciados en el art. 1 incs. 4, 6, 11 y 14 LPF, ni con el plazo razonable que contiene el diseño legal para la...
-
----
-
 ## Control de legalidad, estado de adoptabilidad
 
 - **Tipo:** Jurisprudencia
@@ -4143,19 +4143,35 @@ Las audiencias vinculadas al control de legalidad de las MPE y declaración de a
 
 ---
 
-## Homologación judicial, cuota alimentaria, costas en el orden causado
+## Control de legalidad, restitución de menores
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086178
-- **Caratula:** B., M. B. y B., N. D. c/ s/ homologación de convenio (civil)
+- **Numero:** I0086193
+- **Caratula:** M., I. Y N. c/ s/ medida de protección excepcional
 - **Fecha:** 2025-10-27
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** homologación judicial, cuota alimentaria, costas en el orden causado
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8716-800isoiramus
+- **Materia:** ADMINISTRATIVO-CIVIL
+- **Descriptores:** control de legalidad, restitución de menores
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3916-800isoiramus
 
-En un pedido de homologación de convenio que incluyó cuota alimentaria, régimen de comunicación y gastos extraordinarios, aun cuando las costas por su orden es un principio general en materia de transacción o conciliación, en materia alimentaria...
+El paralelo trámite de control de legalidad de la MPE con el de la declaración de adoptabilidad, no condice con los principios enunciados en el art. 1 incs. 4, 6, 11 y 14 LPF, ni con el plazo razonable que contiene el diseño legal para la...
+
+---
+
+## Daños y perjuicios, filiación
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086192
+- **Caratula:** A., M. D. C. c/ C., J. P. A. s/ ordinario daños y perjuicios (se inicia conjuntamente beneficio de litigar sin gastos
+- **Fecha:** 2025-10-24
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** daños y perjuicios, filiación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2916-800isoiramus
+
+La acción de daños y perjuicios derivados de la filiación busca reparar el causado por la falta de reconocimiento cuyo factor de atribución es de tipo subjetivo. La conducta de la madre alegada como factor de aminoración o concausa de la...
 
 ---
 
@@ -4191,22 +4207,6 @@ En un plan de ahorro, todos los intervinientes de la cadena de comercialización
 
 ---
 
-## Daños y perjuicios, filiación
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086192
-- **Caratula:** A., M. D. C. c/ C., J. P. A. s/ ordinario daños y perjuicios (se inicia conjuntamente beneficio de litigar sin gastos
-- **Fecha:** 2025-10-24
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** daños y perjuicios, filiación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2916-800isoiramus
-
-La acción de daños y perjuicios derivados de la filiación busca reparar el causado por la falta de reconocimiento cuyo factor de atribución es de tipo subjetivo. La conducta de la madre alegada como factor de aminoración o concausa de la...
-
----
-
 ## Honorarios, excepciones procesales
 
 - **Tipo:** Jurisprudencia
@@ -4220,6 +4220,166 @@ La acción de daños y perjuicios derivados de la filiación busca reparar el ca
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2526-800isoiramus
 
 El art. 493 CPCCER da cuenta que las excepciones en los juicios de ejecución deben fundarse en hechos posteriores a la sentencia o laudo. Dicho requisito no está presente si el ejecutado, al fundar su defensa, pretende invocar documentos anteriores...
+
+---
+
+## Acumulación de acciones, costas
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086212
+- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
+- **Fecha:** 2025-10-20
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** acumulación de acciones, costas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2126-800isoiramus
+
+Frente a una acumulación objetiva de pretensiones, en el que la acción principal es la nulidad por simulación y la subsidiaria la inoponibilidad, el rechazo de la primera y la admisión de la segunda, no importa un vencimiento para el actor en lo que...
+
+---
+
+## Inoponibilidad de la personalidad jurídica
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086207
+- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
+- **Fecha:** 2025-10-20
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** inoponibilidad de la personalidad jurídica
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7026-800isoiramus
+
+En la declaración de inoponibilidad de la personalidad jurídica, no es necesario que la sociedad haya sido exclusivamente utilizada como instrumento para fines desviados, ni cuán relevante fuera esa utilización en el contexto de su actividad...
+
+---
+
+## Acumulación de acciones
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086201
+- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
+- **Fecha:** 2025-10-20
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** acumulación de acciones
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1026-800isoiramus
+
+El art. 84 CPCCER permite la acumulación objetiva de acciones contra una misma parte, siempre que no sean contrarias entre sí, de modo que por la elección de una, quede excluida la otra. Este requisito implica que las acciones no deben ser...
+
+---
+
+## Inoponibilidad de la personalidad jurídica
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086206
+- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
+- **Fecha:** 2025-10-20
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** inoponibilidad de la personalidad jurídica
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6026-800isoiramus
+
+En la declaración de inoponibilidad de la personalidad jurídica, no importa que la sociedad lleve sus libros y funcionamiento formal, pues no se trata de una sanción por cómo actúa la persona jurídica en sus negocios, sino un remedio por la...
+
+---
+
+## Legitimación procesal, acción subrogatoria
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086199
+- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
+- **Fecha:** 2025-10-20
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** legitimación procesal, acción subrogatoria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9916-800isoiramus
+
+Cuando la ley permite que una persona haga valer un derecho ajeno en nombre propio o como si fuera propio, consagra la figura de legitimación sustancial anómala llamada sustitución procesal, lo cual ocurre con la acción subrogatoria, donde quienes...
+
+---
+
+## Inoponibilidad de la personalidad jurídica
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086208
+- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
+- **Fecha:** 2025-10-20
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** inoponibilidad de la personalidad jurídica
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8026-800isoiramus
+
+La inoponibilidad de la personalidad jurídica apunta a la finalidad desviada de la actuación, que puede referirse a un acto aislado, o a una concatenación ordenada de actos. Esto se relaciona con la actual redacción del art. 10 del CCC, donde regula...
+
+---
+
+## Inoponibilidad de la personalidad jurídica
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086204
+- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
+- **Fecha:** 2025-10-20
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** inoponibilidad de la personalidad jurídica
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4026-800isoiramus
+
+La inoponibilidad de la personalidad jurídica (art. 54 último párrafo de la Ley 19550), no atenta contra la sociedad, ya que esta forma de ineficacia no provoca la nulidad de la sociedad, ni afecta sus vínculos internos, ni tampoco sus restantes...
+
+---
+
+## Simulación, prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086198
+- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
+- **Fecha:** 2025-10-20
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** simulación, prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8916-800isoiramus
+
+En las acciones de nulidad por simulación e inoponibilidad, los accionados tienen el deber de brindar las explicaciones y elementos demostrativos de la honestidad, realidad y seriedad de los actos, como el aportar los elementos positivos que...
+
+---
+
+## Simulación
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086203
+- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
+- **Fecha:** 2025-10-20
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** simulación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3026-800isoiramus
+
+Frente a la acción de nulidad por simulación e inoponibilidad, no existe incompatibilidad en el planteo si se desestima la procedencia de la primera -nulidad por simulación- y se trata favorablemente la segunda -inoponibilidad-, siendo ésta una...
+
+---
+
+## Acumulación de acciones, simulación
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086202
+- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
+- **Fecha:** 2025-10-20
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** acumulación de acciones, simulación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2026-800isoiramus
+
+La invocación de la nulidad como consecuencia de una simulación, referida a la existencia de una disconformidad intencional patentizada en el acto constitutivo de la sociedad que podría volverlo nulo, no resulta contraria a la inoponibilidad...
 
 ---
 
@@ -4255,86 +4415,6 @@ El deudor subrogado, ante su citación, entre otras alternativas, puede expresar
 
 ---
 
-## Acumulación de acciones
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086201
-- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
-- **Fecha:** 2025-10-20
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** acumulación de acciones
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1026-800isoiramus
-
-El art. 84 CPCCER permite la acumulación objetiva de acciones contra una misma parte, siempre que no sean contrarias entre sí, de modo que por la elección de una, quede excluida la otra. Este requisito implica que las acciones no deben ser...
-
----
-
-## Legitimación procesal, acción subrogatoria
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086199
-- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
-- **Fecha:** 2025-10-20
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** legitimación procesal, acción subrogatoria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9916-800isoiramus
-
-Cuando la ley permite que una persona haga valer un derecho ajeno en nombre propio o como si fuera propio, consagra la figura de legitimación sustancial anómala llamada sustitución procesal, lo cual ocurre con la acción subrogatoria, donde quienes...
-
----
-
-## Inoponibilidad de la personalidad jurídica
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086210
-- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
-- **Fecha:** 2025-10-20
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** inoponibilidad de la personalidad jurídica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0126-800isoiramus
-
-El art. 54 de la Ley 19550, al establecer la consecuencia de la inoponibilidad de la personalidad jurídica, habla de imputación directa a los socios de la actuación de la sociedad, pero ello no impide privar a los terceros de hacer efectiva la...
-
----
-
-## Inoponibilidad de la personalidad jurídica
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086208
-- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
-- **Fecha:** 2025-10-20
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** inoponibilidad de la personalidad jurídica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8026-800isoiramus
-
-La inoponibilidad de la personalidad jurídica apunta a la finalidad desviada de la actuación, que puede referirse a un acto aislado, o a una concatenación ordenada de actos. Esto se relaciona con la actual redacción del art. 10 del CCC, donde regula...
-
----
-
-## Simulación
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086203
-- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
-- **Fecha:** 2025-10-20
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** simulación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3026-800isoiramus
-
-Frente a la acción de nulidad por simulación e inoponibilidad, no existe incompatibilidad en el planteo si se desestima la procedencia de la primera -nulidad por simulación- y se trata favorablemente la segunda -inoponibilidad-, siendo ésta una...
-
----
-
 ## Inoponibilidad de la personalidad jurídica
 
 - **Tipo:** Jurisprudencia
@@ -4348,22 +4428,6 @@ Frente a la acción de nulidad por simulación e inoponibilidad, no existe incom
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1126-800isoiramus
 
 El proceso debe ser visto en el marco de sus antecedentes, y si el conflicto es de origen familiar, donde las relaciones entre todos los intervinientes son de este tipo y los hechos ocurrieron al cabo de casi cuatro décadas -en el caso, nulidad e...
-
----
-
-## Acumulación de acciones, costas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086212
-- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
-- **Fecha:** 2025-10-20
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** acumulación de acciones, costas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2126-800isoiramus
-
-Frente a una acumulación objetiva de pretensiones, en el que la acción principal es la nulidad por simulación y la subsidiaria la inoponibilidad, el rechazo de la primera y la admisión de la segunda, no importa un vencimiento para el actor en lo que...
 
 ---
 
@@ -4387,6 +4451,22 @@ En la inoponibilidad positiva, se experimenta una ineficacia funcional refleja: 
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
+- **Numero:** I0086210
+- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
+- **Fecha:** 2025-10-20
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** inoponibilidad de la personalidad jurídica
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0126-800isoiramus
+
+El art. 54 de la Ley 19550, al establecer la consecuencia de la inoponibilidad de la personalidad jurídica, habla de imputación directa a los socios de la actuación de la sociedad, pero ello no impide privar a los terceros de hacer efectiva la...
+
+---
+
+## Inoponibilidad de la personalidad jurídica
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
 - **Numero:** I0086205
 - **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
 - **Fecha:** 2025-10-20
@@ -4396,102 +4476,6 @@ En la inoponibilidad positiva, se experimenta una ineficacia funcional refleja: 
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5026-800isoiramus
 
 A diferencia de lo que ocurre con una declaración de nulidad de la sociedad, cuyo efecto es erga omnes, la declaración de inoponibilidad sólo produce efectos en favor de quien la solicitó y no aprovecha a otros sujetos.
-
----
-
-## Simulación, prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086198
-- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
-- **Fecha:** 2025-10-20
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** simulación, prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8916-800isoiramus
-
-En las acciones de nulidad por simulación e inoponibilidad, los accionados tienen el deber de brindar las explicaciones y elementos demostrativos de la honestidad, realidad y seriedad de los actos, como el aportar los elementos positivos que...
-
----
-
-## Acumulación de acciones, simulación
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086202
-- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
-- **Fecha:** 2025-10-20
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** acumulación de acciones, simulación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2026-800isoiramus
-
-La invocación de la nulidad como consecuencia de una simulación, referida a la existencia de una disconformidad intencional patentizada en el acto constitutivo de la sociedad que podría volverlo nulo, no resulta contraria a la inoponibilidad...
-
----
-
-## Inoponibilidad de la personalidad jurídica
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086206
-- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
-- **Fecha:** 2025-10-20
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** inoponibilidad de la personalidad jurídica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6026-800isoiramus
-
-En la declaración de inoponibilidad de la personalidad jurídica, no importa que la sociedad lleve sus libros y funcionamiento formal, pues no se trata de una sanción por cómo actúa la persona jurídica en sus negocios, sino un remedio por la...
-
----
-
-## Inoponibilidad de la personalidad jurídica
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086207
-- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
-- **Fecha:** 2025-10-20
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** inoponibilidad de la personalidad jurídica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7026-800isoiramus
-
-En la declaración de inoponibilidad de la personalidad jurídica, no es necesario que la sociedad haya sido exclusivamente utilizada como instrumento para fines desviados, ni cuán relevante fuera esa utilización en el contexto de su actividad...
-
----
-
-## Inoponibilidad de la personalidad jurídica
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086204
-- **Caratula:** Zurdo, Gerardo Gastón c/ Agroplaza S.A. y otros s/ ordinario acción de nulidad (conexidad con Meda María Emma s/sucesorio ab intestato; Zurdo Manuel s/sucesorio; sucesión de Zurdo Raúl Gerardo c/ Zurdo)
-- **Fecha:** 2025-10-20
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** inoponibilidad de la personalidad jurídica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4026-800isoiramus
-
-La inoponibilidad de la personalidad jurídica (art. 54 último párrafo de la Ley 19550), no atenta contra la sociedad, ya que esta forma de ineficacia no provoca la nulidad de la sociedad, ni afecta sus vínculos internos, ni tampoco sus restantes...
-
----
-
-## Crédito hipotecario, Unidad de valor adquisitivo, inflación
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086238
-- **Caratula:** Villarreal, Verónica Rita c/ Industrial and Commercial Bank of China (Argentina) S.A.U s/ sumarísimo (civil)
-- **Fecha:** 2025-10-15
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** crédito hipotecario, Unidad de valor adquisitivo, inflación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8326-800isoiramus
-
-La excesiva onerosidad en el marco de un contrato hipotecario UVA debe juzgarse desde la óptica del capital inicial que la entidad financiera (mutuante) facilitó a la deudora (mutuaria) cuya devolución mes a mes está sujeta a una variable ajustable...
 
 ---
 
@@ -4511,6 +4495,22 @@ Aun cuando en nuestro país el contexto inflacionario no es un hecho novedoso, l
 
 ---
 
+## Crédito hipotecario, Unidad de valor adquisitivo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086234
+- **Caratula:** Villarreal, Verónica Rita c/ Industrial and Commercial Bank of China (Argentina) S.A.U s/ sumarísimo (civil)
+- **Fecha:** 2025-10-15
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** crédito hipotecario, Unidad de valor adquisitivo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4326-800isoiramus
+
+Las obligaciones instrumentadas mediante UVAs -en el caso, un crédito hipotecario-, constituyen una típica obligación de valor donde el objeto de la prestación no es el dinero, sino la medida de un determinado valor, conforme lo dispone el art. 772...
+
+---
+
 ## Transporte aéreo, ley de defensa del consumidor
 
 - **Tipo:** Jurisprudencia
@@ -4527,51 +4527,35 @@ A los contratos de transporte aéreo son aplicables en forma principal las dispo
 
 ---
 
-## Transporte aéreo, ley supletoria
+## Transporte aéreo, multa civil, ley de defensa del consumidor
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086217
+- **Numero:** I0086223
 - **Caratula:** Farabello, Patricia Carolina c/ Despegar.Com.Ar y otro s/ sumarísimo (civil)
-- **Fecha:** 2025-10-15
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL
-- **Descriptores:** transporte aéreo, ley supletoria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7126-800isoiramus
-
-El art. 63 de la LDC, referido a la aplicación del Código Aeronáutico y los tratados internacionales a los contratos de transporte aéreo, debe interpretarse en el sentido de que aprehende el caso de responsabilidad que las compañías aéreas tienen...
-
----
-
-## Transporte aéreo, incumplimiento del contrato, ley vigente
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086221
-- **Caratula:** Farabello, Patricia Carolina c/ Despegar.Com.Ar y otro s/ sumarísimo (civil)
-- **Fecha:** 2025-10-15
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** transporte aéreo, incumplimiento del contrato, ley vigente
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1226-800isoiramus
-
-En el incumplimiento de un contrato de transporte aéreo con motivo de las restricciones de la Pandemia por Covid-19, si la pretensión actoral consiste en la reprogramación del viaje contratado, al reclamar el valor equivalente, muestra su invocación...
-
----
-
-## Teoría de la imprevisión, Unidad de valor adquisitivo, crédito hipotecario, inflación
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086237
-- **Caratula:** Villarreal, Verónica Rita c/ Industrial and Commercial Bank of China (Argentina) S.A.U s/ sumarísimo (civil)
 - **Fecha:** 2025-10-15
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-COMERCIAL
-- **Descriptores:** teoría de la imprevisión, Unidad de valor adquisitivo, crédito hipotecario, inflación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7326-800isoiramus
+- **Descriptores:** transporte aéreo, multa civil, ley de defensa del consumidor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3226-800isoiramus
 
-A los fines de juzgar la excesiva onerosidad en el cumplimiento de la prestación del deudor en un contrato hipotecario UVA, resulta relevante el reconocimiento del propio Estado Nacional acerca del efecto distorsivo propio del aumento inflacionario...
+En el marco de contrato de transporte aéreo, a los fines de fijar la multa civil del art. 53 LDC, no interfiere en la cuestión el Convenio de Montreal, en cuanto no se encuentran estrictamente comprometidos en el caso principios relacionados con la...
+
+---
+
+## Derecho a la información, crédito hipotecario
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086233
+- **Caratula:** Villarreal, Verónica Rita c/ Industrial and Commercial Bank of China (Argentina) S.A.U s/ sumarísimo (civil)
+- **Fecha:** 2025-10-15
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL-COMERCIAL
+- **Descriptores:** derecho a la información, crédito hipotecario
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3326-800isoiramus
+
+Si bien el derecho de información surge infringido por la entrega tardía de la documentación relacionada con el crédito hipotecario suscripto por el consumidor, entre ellas la copia del contrato de mutuo, la solución no pasa por aplicar lo normado...
 
 ---
 
@@ -4607,6 +4591,102 @@ El transporte aéreo no está completamente excluido de la aplicación del régi
 
 ---
 
+## Teoría de la imprevisión, Unidad de valor adquisitivo, crédito hipotecario, inflación
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086237
+- **Caratula:** Villarreal, Verónica Rita c/ Industrial and Commercial Bank of China (Argentina) S.A.U s/ sumarísimo (civil)
+- **Fecha:** 2025-10-15
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-COMERCIAL
+- **Descriptores:** teoría de la imprevisión, Unidad de valor adquisitivo, crédito hipotecario, inflación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7326-800isoiramus
+
+A los fines de juzgar la excesiva onerosidad en el cumplimiento de la prestación del deudor en un contrato hipotecario UVA, resulta relevante el reconocimiento del propio Estado Nacional acerca del efecto distorsivo propio del aumento inflacionario...
+
+---
+
+## Teoría de la imprevisión
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086236
+- **Caratula:** Villarreal, Verónica Rita c/ Industrial and Commercial Bank of China (Argentina) S.A.U s/ sumarísimo (civil)
+- **Fecha:** 2025-10-15
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** teoría de la imprevisión
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6326-800isoiramus
+
+En la teoría de la imprevisión, la excesiva onerosidad en el cumplimiento de la prestación debe juzgarse en relación al desequilibrio en la equivalencia de aquellas, y no solamente desde la situación patrimonial o capacidad económica del deudor...
+
+---
+
+## Transporte aéreo, incumplimiento del contrato
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086222
+- **Caratula:** Farabello, Patricia Carolina c/ Despegar.Com.Ar y otro s/ sumarísimo (civil)
+- **Fecha:** 2025-10-15
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** transporte aéreo, incumplimiento del contrato
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2226-800isoiramus
+
+En el incumplimiento de un contrato de transporte aéreo con motivo de las restricciones de la Pandemia por Covid-19, si la pretensión consiste en la reprogramación del viaje contratado, no corresponde tomar valores vigentes a la fecha del pago, ya...
+
+---
+
+## Competencia, interpretación de la ley
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086226
+- **Caratula:** Farabello, Patricia Carolina c/ Despegar.Com.Ar y otro s/ sumarísimo (civil)
+- **Fecha:** 2025-10-15
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** competencia, interpretación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6226-800isoiramus
+
+Una interpretación de los arts. 197 y 198 del Código Aeronáutico permite concluir que solo corresponde la intervención del fuero federal en las causas que involucren la aplicación de las normas de la legislación aeronáutica nacional, excluyéndose...
+
+---
+
+## Juicio sumarísimo, competencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086225
+- **Caratula:** Farabello, Patricia Carolina c/ Despegar.Com.Ar y otro s/ sumarísimo (civil)
+- **Fecha:** 2025-10-15
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** juicio sumarísimo, competencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5226-800isoiramus
+
+De un análisis armónico de las disposiciones relativas a la competencia, puede extraerse que en el juicio sumarísimo las definiciones al respecto deben darse en la primera oportunidad que la cuestión se plantea (arts. 4, 338 y 329 CPCCER).
+
+---
+
+## Crédito hipotecario, Unidad de valor adquisitivo, inflación
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086238
+- **Caratula:** Villarreal, Verónica Rita c/ Industrial and Commercial Bank of China (Argentina) S.A.U s/ sumarísimo (civil)
+- **Fecha:** 2025-10-15
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** crédito hipotecario, Unidad de valor adquisitivo, inflación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8326-800isoiramus
+
+La excesiva onerosidad en el marco de un contrato hipotecario UVA debe juzgarse desde la óptica del capital inicial que la entidad financiera (mutuante) facilitó a la deudora (mutuaria) cuya devolución mes a mes está sujeta a una variable ajustable...
+
+---
+
 ## Juicio sumarísimo, excepciones procesales, principios procesales
 
 - **Tipo:** Jurisprudencia
@@ -4639,147 +4719,51 @@ En el incumplimiento del contrato de transporte aéreo con motivo de las restric
 
 ---
 
-## Teoría de la imprevisión
+## Transporte aéreo, incumplimiento del contrato, ley vigente
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086236
-- **Caratula:** Villarreal, Verónica Rita c/ Industrial and Commercial Bank of China (Argentina) S.A.U s/ sumarísimo (civil)
+- **Numero:** I0086221
+- **Caratula:** Farabello, Patricia Carolina c/ Despegar.Com.Ar y otro s/ sumarísimo (civil)
 - **Fecha:** 2025-10-15
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** teoría de la imprevisión
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6326-800isoiramus
+- **Descriptores:** transporte aéreo, incumplimiento del contrato, ley vigente
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1226-800isoiramus
 
-En la teoría de la imprevisión, la excesiva onerosidad en el cumplimiento de la prestación debe juzgarse en relación al desequilibrio en la equivalencia de aquellas, y no solamente desde la situación patrimonial o capacidad económica del deudor...
+En el incumplimiento de un contrato de transporte aéreo con motivo de las restricciones de la Pandemia por Covid-19, si la pretensión actoral consiste en la reprogramación del viaje contratado, al reclamar el valor equivalente, muestra su invocación...
 
 ---
 
-## Transporte aéreo, multa civil, ley de defensa del consumidor
+## Transporte aéreo, ley supletoria
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086223
+- **Numero:** I0086217
 - **Caratula:** Farabello, Patricia Carolina c/ Despegar.Com.Ar y otro s/ sumarísimo (civil)
 - **Fecha:** 2025-10-15
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-COMERCIAL
-- **Descriptores:** transporte aéreo, multa civil, ley de defensa del consumidor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3226-800isoiramus
+- **Materia:** CONSTITUCIONAL
+- **Descriptores:** transporte aéreo, ley supletoria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7126-800isoiramus
 
-En el marco de contrato de transporte aéreo, a los fines de fijar la multa civil del art. 53 LDC, no interfiere en la cuestión el Convenio de Montreal, en cuanto no se encuentran estrictamente comprometidos en el caso principios relacionados con la...
-
----
-
-## Juicio sumarísimo, competencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086225
-- **Caratula:** Farabello, Patricia Carolina c/ Despegar.Com.Ar y otro s/ sumarísimo (civil)
-- **Fecha:** 2025-10-15
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** juicio sumarísimo, competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5226-800isoiramus
-
-De un análisis armónico de las disposiciones relativas a la competencia, puede extraerse que en el juicio sumarísimo las definiciones al respecto deben darse en la primera oportunidad que la cuestión se plantea (arts. 4, 338 y 329 CPCCER).
+El art. 63 de la LDC, referido a la aplicación del Código Aeronáutico y los tratados internacionales a los contratos de transporte aéreo, debe interpretarse en el sentido de que aprehende el caso de responsabilidad que las compañías aéreas tienen...
 
 ---
 
-## Derecho a la información, crédito hipotecario
+## Derecho a la información, asamblea de accionistas
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086233
-- **Caratula:** Villarreal, Verónica Rita c/ Industrial and Commercial Bank of China (Argentina) S.A.U s/ sumarísimo (civil)
-- **Fecha:** 2025-10-15
+- **Numero:** I0086247
+- **Caratula:** Benvenuto, Omar Emiliano Silvio c/ INPROCIL S.A. s/ ordinario (civil)
+- **Fecha:** 2025-10-14
 - **Provincia:** Entre Ríos
 - **Materia:** CONSTITUCIONAL-COMERCIAL
-- **Descriptores:** derecho a la información, crédito hipotecario
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3326-800isoiramus
+- **Descriptores:** derecho a la información, asamblea de accionistas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7426-800isoiramus
 
-Si bien el derecho de información surge infringido por la entrega tardía de la documentación relacionada con el crédito hipotecario suscripto por el consumidor, entre ellas la copia del contrato de mutuo, la solución no pasa por aplicar lo normado...
-
----
-
-## Competencia, interpretación de la ley
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086226
-- **Caratula:** Farabello, Patricia Carolina c/ Despegar.Com.Ar y otro s/ sumarísimo (civil)
-- **Fecha:** 2025-10-15
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** competencia, interpretación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6226-800isoiramus
-
-Una interpretación de los arts. 197 y 198 del Código Aeronáutico permite concluir que solo corresponde la intervención del fuero federal en las causas que involucren la aplicación de las normas de la legislación aeronáutica nacional, excluyéndose...
-
----
-
-## Crédito hipotecario, Unidad de valor adquisitivo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086234
-- **Caratula:** Villarreal, Verónica Rita c/ Industrial and Commercial Bank of China (Argentina) S.A.U s/ sumarísimo (civil)
-- **Fecha:** 2025-10-15
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** crédito hipotecario, Unidad de valor adquisitivo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4326-800isoiramus
-
-Las obligaciones instrumentadas mediante UVAs -en el caso, un crédito hipotecario-, constituyen una típica obligación de valor donde el objeto de la prestación no es el dinero, sino la medida de un determinado valor, conforme lo dispone el art. 772...
-
----
-
-## Transporte aéreo, incumplimiento del contrato
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086222
-- **Caratula:** Farabello, Patricia Carolina c/ Despegar.Com.Ar y otro s/ sumarísimo (civil)
-- **Fecha:** 2025-10-15
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** transporte aéreo, incumplimiento del contrato
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2226-800isoiramus
-
-En el incumplimiento de un contrato de transporte aéreo con motivo de las restricciones de la Pandemia por Covid-19, si la pretensión consiste en la reprogramación del viaje contratado, no corresponde tomar valores vigentes a la fecha del pago, ya...
-
----
-
-## Compraventa inmobiliaria, efecto retroactivo, restitución de sumas de dinero
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086242
-- **Caratula:** Reverdito, Miguel Alberto c/ Gamarra, Lisandro Luis s/ ordinario cumplimiento de contrato
-- **Fecha:** 2025-10-14
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** compraventa inmobiliaria, efecto retroactivo, restitución de sumas de dinero
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2426-800isoiramus
-
-Por derivación del efecto ex tunc propio del escenario contractual resolutorio, retroactividad que conlleva la restitución de las prestaciones (arts. 1079 inc. b), 1080, 1081 inc. a) CCC), el precio abonado históricamente por el comprador con motivo...
-
----
-
-## Multa civil, ley de defensa del consumidor
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086243
-- **Caratula:** Reverdito, Miguel Alberto c/ Gamarra, Lisandro Luis s/ ordinario cumplimiento de contrato
-- **Fecha:** 2025-10-14
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** multa civil, ley de defensa del consumidor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3426-800isoiramus
-
-Una vez solicitada la aplicación de la multa civil con arreglo a las previsiones contenidas en el art. 52 bis Ley 24240, la judicatura es quien en definitiva posee la potestad de establecer su graduación en base a la gravedad del incumplimiento del...
+El art. 67 LSC establece una obligación de resultado para la sociedad: la documentación debe estar a disposición durante los 15 días previos. El incumplimiento es sí mismo un vicio sustancial que afecta el derecho de información y no queda subsanado...
 
 ---
 
@@ -4803,31 +4787,15 @@ Si se advierte una forma de posesión de estado dada por la actitud de quien per
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086248
+- **Numero:** I0086246
 - **Caratula:** Benvenuto, Omar Emiliano Silvio c/ INPROCIL S.A. s/ ordinario (civil)
 - **Fecha:** 2025-10-14
 - **Provincia:** Entre Ríos
 - **Materia:** CONSTITUCIONAL-COMERCIAL
 - **Descriptores:** derecho a la información, asamblea de accionistas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8426-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6426-800isoiramus
 
-Invocada una infracción al derecho de información previsto en el art. 67 LSC, no es necesario acreditar un "perjuicio real", pues éste es inherente al vicio: el accionista se vio privado de la posibilidad de analizar la documentación en el plazo...
-
----
-
-## Compraventa inmobiliaria, contratos de consumo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086241
-- **Caratula:** Reverdito, Miguel Alberto c/ Gamarra, Lisandro Luis s/ ordinario cumplimiento de contrato
-- **Fecha:** 2025-10-14
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** compraventa inmobiliaria, contratos de consumo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1426-800isoiramus
-
-Si el contrato de compraventa tiene por objeto la compra onerosa de un terreno inscripto en un desarrollo inmobiliario, con destino habitacional, y el vendedor es el desarrollador de su propio proyecto inmobiliario ofrecido lucrativamente al...
+El derecho de información previa consagrado en el art. 67 LSC no es una mera formalidad, sino una garantía sustancial e instrumental para el ejercicio de otros derechos fundamentales del accionista, como el derecho de voto y el de impugnación. Su...
 
 ---
 
@@ -4851,15 +4819,79 @@ El art. 67 LSC, que establece de manera clara e imperativa la obligación de la 
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086247
+- **Numero:** I0086248
 - **Caratula:** Benvenuto, Omar Emiliano Silvio c/ INPROCIL S.A. s/ ordinario (civil)
 - **Fecha:** 2025-10-14
 - **Provincia:** Entre Ríos
 - **Materia:** CONSTITUCIONAL-COMERCIAL
 - **Descriptores:** derecho a la información, asamblea de accionistas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7426-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8426-800isoiramus
 
-El art. 67 LSC establece una obligación de resultado para la sociedad: la documentación debe estar a disposición durante los 15 días previos. El incumplimiento es sí mismo un vicio sustancial que afecta el derecho de información y no queda subsanado...
+Invocada una infracción al derecho de información previsto en el art. 67 LSC, no es necesario acreditar un "perjuicio real", pues éste es inherente al vicio: el accionista se vio privado de la posibilidad de analizar la documentación en el plazo...
+
+---
+
+## Multa civil, ley de defensa del consumidor
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086243
+- **Caratula:** Reverdito, Miguel Alberto c/ Gamarra, Lisandro Luis s/ ordinario cumplimiento de contrato
+- **Fecha:** 2025-10-14
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** multa civil, ley de defensa del consumidor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3426-800isoiramus
+
+Una vez solicitada la aplicación de la multa civil con arreglo a las previsiones contenidas en el art. 52 bis Ley 24240, la judicatura es quien en definitiva posee la potestad de establecer su graduación en base a la gravedad del incumplimiento del...
+
+---
+
+## Compraventa inmobiliaria, efecto retroactivo, restitución de sumas de dinero
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086242
+- **Caratula:** Reverdito, Miguel Alberto c/ Gamarra, Lisandro Luis s/ ordinario cumplimiento de contrato
+- **Fecha:** 2025-10-14
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** compraventa inmobiliaria, efecto retroactivo, restitución de sumas de dinero
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2426-800isoiramus
+
+Por derivación del efecto ex tunc propio del escenario contractual resolutorio, retroactividad que conlleva la restitución de las prestaciones (arts. 1079 inc. b), 1080, 1081 inc. a) CCC), el precio abonado históricamente por el comprador con motivo...
+
+---
+
+## Compraventa inmobiliaria, escrituración, prescripción
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086240
+- **Caratula:** Reverdito, Miguel Alberto c/ Gamarra, Lisandro Luis s/ ordinario cumplimiento de contrato
+- **Fecha:** 2025-10-14
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** compraventa inmobiliaria, escrituración, prescripción
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0426-800isoiramus
+
+Si obligación de escrituración se encontraba claramente condicionada suspensivamente al cumplimiento previo de la regularización catastral de la parcela comprometida en la venta, y ello resultaba exclusivamente a cargo del demandado, tal situación...
+
+---
+
+## Compraventa inmobiliaria, contratos de consumo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086241
+- **Caratula:** Reverdito, Miguel Alberto c/ Gamarra, Lisandro Luis s/ ordinario cumplimiento de contrato
+- **Fecha:** 2025-10-14
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** compraventa inmobiliaria, contratos de consumo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1426-800isoiramus
+
+Si el contrato de compraventa tiene por objeto la compra onerosa de un terreno inscripto en un desarrollo inmobiliario, con destino habitacional, y el vendedor es el desarrollador de su propio proyecto inmobiliario ofrecido lucrativamente al...
 
 ---
 
@@ -4879,35 +4911,147 @@ Si en el boleto de compraventa las partes no acordaron la escrituración inmedia
 
 ---
 
-## Derecho a la información, asamblea de accionistas
+## Designación de tutor
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086246
-- **Caratula:** Benvenuto, Omar Emiliano Silvio c/ INPROCIL S.A. s/ ordinario (civil)
-- **Fecha:** 2025-10-14
+- **Numero:** I0086189
+- **Caratula:** Z. A., I. E. c/ s/ tutela
+- **Fecha:** 2025-10-13
 - **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-COMERCIAL
-- **Descriptores:** derecho a la información, asamblea de accionistas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6426-800isoiramus
+- **Materia:** CIVIL
+- **Descriptores:** designación de tutor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9816-800isoiramus
 
-El derecho de información previa consagrado en el art. 67 LSC no es una mera formalidad, sino una garantía sustancial e instrumental para el ejercicio de otros derechos fundamentales del accionista, como el derecho de voto y el de impugnación. Su...
+La interdisciplina resulta indispensable en el análisis de la idoneidad del tutor para el desempeño de la tutela (art. 107 CCC), en los que el derecho solo se muestra insuficiente y debe integrarse con otros saberes, pero las evaluaciones que...
 
 ---
 
-## Compraventa inmobiliaria, escrituración, prescripción
+## Designación de tutor
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086240
-- **Caratula:** Reverdito, Miguel Alberto c/ Gamarra, Lisandro Luis s/ ordinario cumplimiento de contrato
-- **Fecha:** 2025-10-14
+- **Numero:** I0086186
+- **Caratula:** Z. A., I. E. c/ s/ tutela
+- **Fecha:** 2025-10-13
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** compraventa inmobiliaria, escrituración, prescripción
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0426-800isoiramus
+- **Descriptores:** designación de tutor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6816-800isoiramus
 
-Si obligación de escrituración se encontraba claramente condicionada suspensivamente al cumplimiento previo de la regularización catastral de la parcela comprometida en la venta, y ello resultaba exclusivamente a cargo del demandado, tal situación...
+La idoneidad exigida por el art. 107 CCC se refiere a la aptitud "para brindar protección al niño, niña o adolescente", la cual debe valorarse en el caso concreto, y no en abstracto, esto es, ponderando la idoneidad específica respecto del niño...
+
+---
+
+## Designación de tutor
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086188
+- **Caratula:** Z. A., I. E. c/ s/ tutela
+- **Fecha:** 2025-10-13
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** designación de tutor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8816-800isoiramus
+
+Hace a la idoneidad del tutor para el desempeño de la tutela (art. 107 CCC), la presentación de un plan de tutela análogo al plan de parentalidad de los progenitores para el cuidado del hijo, y que el fin del instituto es evitar que el niño, niña o...
+
+---
+
+## Designación de tutor, familia de origen
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086190
+- **Caratula:** Z. A., I. E. c/ s/ tutela
+- **Fecha:** 2025-10-13
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** designación de tutor, familia de origen
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0916-800isoiramus
+
+No puede invocarse una preeminencia en la calidad de progenitora afín respecto del parentesco de la tía materna, y no porque no se encuentre definido legalmente la conservación de aquélla condición (a diferencia del pariente afín en caso de...
+
+---
+
+## Designación de tutor
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086182
+- **Caratula:** Z. A., I. E. c/ s/ tutela
+- **Fecha:** 2025-10-13
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** designación de tutor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2816-800isoiramus
+
+Para determinar la designación como tutora del menor, cuyas postulantes giran en torno a su tía materna o progenitora afín, resulta crucial considerar el vínculo con la pareja del padre (progenitora afín), ya que el menor ha continuado conviviendo...
+
+---
+
+## Designación de tutor
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086180
+- **Caratula:** Z. A., I. E. c/ s/ tutela
+- **Fecha:** 2025-10-13
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** designación de tutor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0816-800isoiramus
+
+La designación de un tutor que no convive actualmente con el menor -en el caso, tía materna- podría implicar la pérdida de contacto con una figura relevante en su vida reciente, como la pareja del padre fallecido (progenitora afín), con quien ha...
+
+---
+
+## Designación de tutor
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086187
+- **Caratula:** Z. A., I. E. c/ s/ tutela
+- **Fecha:** 2025-10-13
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** designación de tutor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7816-800isoiramus
+
+El análisis de la idoneidad del tutor exigida por el art. 107 CCC, requiere contar con información sobre el vínculo entre el niño y la persona que ejercerá la tutela, como su inserción en el grupo conformado con el resto de las personas con las que...
+
+---
+
+## Designación de tutor
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086191
+- **Caratula:** Z. A., I. E. c/ s/ tutela
+- **Fecha:** 2025-10-13
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** designación de tutor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1916-800isoiramus
+
+En la designación como tutora del menor, cuyas postulantes giran en torno a su tía materna o progenitora afín, la decisión que se inclinó por la primera encuentra respaldo en los datos significativos procesados desde la interdisciplina, en aportes...
+
+---
+
+## Designación de tutor
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086185
+- **Caratula:** Z. A., I. E. c/ s/ tutela
+- **Fecha:** 2025-10-13
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** designación de tutor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5816-800isoiramus
+
+El código unificado derogó la tutela legal centrada en el parentesco, con lo cual ya no rige un condicionamiento de ese tipo para valorar qué es lo más beneficioso para el niño o adolescente en cada situación concreta, aunque esto no impide que se...
 
 ---
 
@@ -4959,150 +5103,6 @@ El art. 107 CCC otorga al juez amplias facultades para la elección del tutor, s
 
 ---
 
-## Designación de tutor
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086187
-- **Caratula:** Z. A., I. E. c/ s/ tutela
-- **Fecha:** 2025-10-13
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** designación de tutor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7816-800isoiramus
-
-El análisis de la idoneidad del tutor exigida por el art. 107 CCC, requiere contar con información sobre el vínculo entre el niño y la persona que ejercerá la tutela, como su inserción en el grupo conformado con el resto de las personas con las que...
-
----
-
-## Designación de tutor
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086191
-- **Caratula:** Z. A., I. E. c/ s/ tutela
-- **Fecha:** 2025-10-13
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** designación de tutor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1916-800isoiramus
-
-En la designación como tutora del menor, cuyas postulantes giran en torno a su tía materna o progenitora afín, la decisión que se inclinó por la primera encuentra respaldo en los datos significativos procesados desde la interdisciplina, en aportes...
-
----
-
-## Designación de tutor, familia de origen
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086190
-- **Caratula:** Z. A., I. E. c/ s/ tutela
-- **Fecha:** 2025-10-13
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** designación de tutor, familia de origen
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0916-800isoiramus
-
-No puede invocarse una preeminencia en la calidad de progenitora afín respecto del parentesco de la tía materna, y no porque no se encuentre definido legalmente la conservación de aquélla condición (a diferencia del pariente afín en caso de...
-
----
-
-## Designación de tutor
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086180
-- **Caratula:** Z. A., I. E. c/ s/ tutela
-- **Fecha:** 2025-10-13
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** designación de tutor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0816-800isoiramus
-
-La designación de un tutor que no convive actualmente con el menor -en el caso, tía materna- podría implicar la pérdida de contacto con una figura relevante en su vida reciente, como la pareja del padre fallecido (progenitora afín), con quien ha...
-
----
-
-## Designación de tutor
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086189
-- **Caratula:** Z. A., I. E. c/ s/ tutela
-- **Fecha:** 2025-10-13
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** designación de tutor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9816-800isoiramus
-
-La interdisciplina resulta indispensable en el análisis de la idoneidad del tutor para el desempeño de la tutela (art. 107 CCC), en los que el derecho solo se muestra insuficiente y debe integrarse con otros saberes, pero las evaluaciones que...
-
----
-
-## Designación de tutor
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086182
-- **Caratula:** Z. A., I. E. c/ s/ tutela
-- **Fecha:** 2025-10-13
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** designación de tutor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2816-800isoiramus
-
-Para determinar la designación como tutora del menor, cuyas postulantes giran en torno a su tía materna o progenitora afín, resulta crucial considerar el vínculo con la pareja del padre (progenitora afín), ya que el menor ha continuado conviviendo...
-
----
-
-## Designación de tutor
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086188
-- **Caratula:** Z. A., I. E. c/ s/ tutela
-- **Fecha:** 2025-10-13
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** designación de tutor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8816-800isoiramus
-
-Hace a la idoneidad del tutor para el desempeño de la tutela (art. 107 CCC), la presentación de un plan de tutela análogo al plan de parentalidad de los progenitores para el cuidado del hijo, y que el fin del instituto es evitar que el niño, niña o...
-
----
-
-## Designación de tutor
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086186
-- **Caratula:** Z. A., I. E. c/ s/ tutela
-- **Fecha:** 2025-10-13
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** designación de tutor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6816-800isoiramus
-
-La idoneidad exigida por el art. 107 CCC se refiere a la aptitud "para brindar protección al niño, niña o adolescente", la cual debe valorarse en el caso concreto, y no en abstracto, esto es, ponderando la idoneidad específica respecto del niño...
-
----
-
-## Designación de tutor
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086185
-- **Caratula:** Z. A., I. E. c/ s/ tutela
-- **Fecha:** 2025-10-13
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** designación de tutor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5816-800isoiramus
-
-El código unificado derogó la tutela legal centrada en el parentesco, con lo cual ya no rige un condicionamiento de ese tipo para valorar qué es lo más beneficioso para el niño o adolescente en cada situación concreta, aunque esto no impide que se...
-
----
-
 ## Servidumbre de paso, acción confesoria
 
 - **Tipo:** Jurisprudencia
@@ -5132,22 +5132,6 @@ A partir del interés público involucrado en la existencia de la servidumbre fo
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9426-800isoiramus
 
 Si la servidumbre de tránsito es entre fundos linderos y éstos se encuentran emplazados dentro del éjido urbano de la ciudad, no cabe duda alguna que el acceso de los mismos deviene naturalmente terrestre, y no fluvial a través del río. Esta última...
-
----
-
-## Ley de defensa del consumidor, empresa
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086213
-- **Caratula:** Lazaro Fernández y Pablo Javier Feuillade SH c/ Banco de la Nación Argentina s/ ordinario daños y perjuicios
-- **Fecha:** 2025-10-01
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** ley de defensa del consumidor, empresa
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3126-800isoiramus
-
-Cuando se constate una situación de vulnerabilidad, las empresas pequeñas puedan ser beneficiadas por la Ley de Defensa del Consumidor. Esa amplia interpretación presupone una relación contractual entre partes estructuralmente desiguales, en el que...
 
 ---
 
@@ -5183,83 +5167,19 @@ En un reclamo con motivo de una estafa bancaria bajo la modalidad "phishing" ded
 
 ---
 
-## Prescripción adquisitiva, carga procesal
+## Ley de defensa del consumidor, empresa
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086299
-- **Caratula:** López, José Jorge y otra c/ Naveiro, Alvaro Antonio y otras s/ usucapión
-- **Fecha:** 2025-09-30
+- **Numero:** I0086213
+- **Caratula:** Lazaro Fernández y Pablo Javier Feuillade SH c/ Banco de la Nación Argentina s/ ordinario daños y perjuicios
+- **Fecha:** 2025-10-01
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** prescripción adquisitiva, carga procesal
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9926-800isoiramus
+- **Materia:** COMERCIAL
+- **Descriptores:** ley de defensa del consumidor, empresa
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3126-800isoiramus
 
-La falta de acreditación del diligenciamiento del oficio ordenado al Registro de la Propiedad Inmueble destinado a la inscripción definitiva de la medida ordenada de anotación de litis, constituye un incumplimiento grave de las cargas impuestas para...
-
----
-
-## Facultades del juez
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086312
-- **Caratula:** Valiente, Viviana Haydee c/ Centro Médico San Lucas S.A. y otro s/ ordinario daños y perjuicios
-- **Fecha:** 2025-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** facultades del juez
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2136-800isoiramus
-
-El tribunal de apelación tiene la potestad de decidir sobre los intereses y otras cuestiones posteriores a la sentencia, tal como expresamente prevé el art. 269 CPCCER, facultades que se conservan aun cuando exista liquidación aprobada pues lo son...
-
----
-
-## Admisibilidad del recurso, cesación de cuota alimentaria, costas en el orden causado
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086263
-- **Caratula:** J., H. R. c/ C., A. M. G. s/ incidente reducción cuota alimentaria
-- **Fecha:** 2025-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** admisibilidad del recurso, cesación de cuota alimentaria, costas en el orden causado
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3626-800isoiramus
-
-Si en la audiencia se homologa el convenio sobre el cese de la cuota alimentaria y, en el mismo acto, se imponen las costas por su orden, lo que motivó la apelación de una de las partes, conforme al principio de flexibilidad y en favor del recurso...
-
----
-
-## Cesación de cuota alimentaria, costas en el orden causado
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086264
-- **Caratula:** J., H. R. c/ C., A. M. G. s/ incidente reducción cuota alimentaria
-- **Fecha:** 2025-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** cesación de cuota alimentaria, costas en el orden causado
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4626-800isoiramus
-
-Si en la audiencia se homologa el convenio sobre el cese de la cuota alimentaria y, en el mismo acto, se imponen las costas por su orden, tal decisión lo es conforme al principio que rige cuando el juicio termina por transacción o conciliación, y si...
-
----
-
-## Debido proceso, publicación de edictos
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086300
-- **Caratula:** López, José Jorge y otra c/ Naveiro, Alvaro Antonio y otras s/ usucapión
-- **Fecha:** 2025-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL-PROCESAL
-- **Descriptores:** debido proceso, publicación de edictos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0036-800isoiramus
-
-La falta de acreditación de la publicación de edictos compromete seriamente el debido proceso y la publicidad que debe revestir este tipo de acción, cuyo objetivo es la adquisición excepcional del dominio.
+Cuando se constate una situación de vulnerabilidad, las empresas pequeñas puedan ser beneficiadas por la Ley de Defensa del Consumidor. Esa amplia interpretación presupone una relación contractual entre partes estructuralmente desiguales, en el que...
 
 ---
 
@@ -5279,6 +5199,22 @@ Si el progenitor promovió un incidente de reducción de cuota alimentaria y el 
 
 ---
 
+## Debido proceso, publicación de edictos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086300
+- **Caratula:** López, José Jorge y otra c/ Naveiro, Alvaro Antonio y otras s/ usucapión
+- **Fecha:** 2025-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL-PROCESAL
+- **Descriptores:** debido proceso, publicación de edictos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0036-800isoiramus
+
+La falta de acreditación de la publicación de edictos compromete seriamente el debido proceso y la publicidad que debe revestir este tipo de acción, cuyo objetivo es la adquisición excepcional del dominio.
+
+---
+
 ## Derecho de habitación, obligación alimentaria
 
 - **Tipo:** Jurisprudencia
@@ -5295,19 +5231,67 @@ El derecho de habitación, expresamente contenido en la obligación alimentaria 
 
 ---
 
-## Alimentos provisionales, facultades del juez, defensa en juicio
+## Cesación de cuota alimentaria, costas en el orden causado
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086266
-- **Caratula:** D., S. M. c/ E., J. C. s/ medida cautelar alimentos provisorios
-- **Fecha:** 2025-09-25
+- **Numero:** I0086264
+- **Caratula:** J., H. R. c/ C., A. M. G. s/ incidente reducción cuota alimentaria
+- **Fecha:** 2025-09-30
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-PROCESAL
-- **Descriptores:** alimentos provisionales, facultades del juez, defensa en juicio
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6626-800isoiramus
+- **Descriptores:** cesación de cuota alimentaria, costas en el orden causado
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4626-800isoiramus
 
-La decisión de disponer una cuota alimentaria provisoria en el primer proveído y luego ordenar una cautelar para su concreción, sin disponer previa sustanciación del pedido cautelar, constituye una potestad judicial que le otorga el art. 44 LPF,...
+Si en la audiencia se homologa el convenio sobre el cese de la cuota alimentaria y, en el mismo acto, se imponen las costas por su orden, tal decisión lo es conforme al principio que rige cuando el juicio termina por transacción o conciliación, y si...
+
+---
+
+## Prescripción adquisitiva, carga procesal
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086299
+- **Caratula:** López, José Jorge y otra c/ Naveiro, Alvaro Antonio y otras s/ usucapión
+- **Fecha:** 2025-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** prescripción adquisitiva, carga procesal
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9926-800isoiramus
+
+La falta de acreditación del diligenciamiento del oficio ordenado al Registro de la Propiedad Inmueble destinado a la inscripción definitiva de la medida ordenada de anotación de litis, constituye un incumplimiento grave de las cargas impuestas para...
+
+---
+
+## Admisibilidad del recurso, cesación de cuota alimentaria, costas en el orden causado
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086263
+- **Caratula:** J., H. R. c/ C., A. M. G. s/ incidente reducción cuota alimentaria
+- **Fecha:** 2025-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** admisibilidad del recurso, cesación de cuota alimentaria, costas en el orden causado
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3626-800isoiramus
+
+Si en la audiencia se homologa el convenio sobre el cese de la cuota alimentaria y, en el mismo acto, se imponen las costas por su orden, lo que motivó la apelación de una de las partes, conforme al principio de flexibilidad y en favor del recurso...
+
+---
+
+## Facultades del juez
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086312
+- **Caratula:** Valiente, Viviana Haydee c/ Centro Médico San Lucas S.A. y otro s/ ordinario daños y perjuicios
+- **Fecha:** 2025-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** facultades del juez
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2136-800isoiramus
+
+El tribunal de apelación tiene la potestad de decidir sobre los intereses y otras cuestiones posteriores a la sentencia, tal como expresamente prevé el art. 269 CPCCER, facultades que se conservan aun cuando exista liquidación aprobada pues lo son...
 
 ---
 
@@ -5375,19 +5359,19 @@ La demandada arribó a un acuerdo de pago con el trabajador, que fue judicialmen
 
 ---
 
-## Prescripción adquisitiva, citación por edictos
+## Alimentos provisionales, facultades del juez, defensa en juicio
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086304
-- **Caratula:** Alle María Elena c/ Barata y Morgado Agapita Ambrosia y/o sus herederos y/o quien o quienes se consideren con derechos s/ usucapión
-- **Fecha:** 2025-09-22
+- **Numero:** I0086266
+- **Caratula:** D., S. M. c/ E., J. C. s/ medida cautelar alimentos provisorios
+- **Fecha:** 2025-09-25
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-PROCESAL
-- **Descriptores:** prescripción adquisitiva, citación por edictos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4036-800isoiramus
+- **Descriptores:** alimentos provisionales, facultades del juez, defensa en juicio
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6626-800isoiramus
 
-Si en el juicio de usucapión el titular dominial no ha sido citado al proceso de modo efectivo en los edictos ordenados y publicados, se debe tener por deficiente a la integración de la litis, lo cual condice con el carácter contencioso asignado al...
+La decisión de disponer una cuota alimentaria provisoria en el primer proveído y luego ordenar una cautelar para su concreción, sin disponer previa sustanciación del pedido cautelar, constituye una potestad judicial que le otorga el art. 44 LPF,...
 
 ---
 
@@ -5404,6 +5388,38 @@ Si en el juicio de usucapión el titular dominial no ha sido citado al proceso d
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2036-800isoiramus
 
 Si el inmueble a usucapir cuenta con propietario conocido, ello no implica relevar al pretendiente de los presupuestos que el código de fondo establece para el dictado de una sentencia declarativa de prescripción adquisitiva de dominio de un bien...
+
+---
+
+## Internación psiquiátrica
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086289
+- **Caratula:** F., G. c/ s/ internación
+- **Fecha:** 2025-09-22
+- **Provincia:** Entre Ríos
+- **Materia:** SALUD PUBLICA
+- **Descriptores:** internación psiquiátrica
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9826-800isoiramus
+
+Aun cuando la persona sujeta a una internación involuntaria manifieste la preferencia de no continuar un tratamiento alejado de su centro de vida, y que en el lugar elegido para su internación -Rosario del Tala- no se garantiza mayor apoyo y...
+
+---
+
+## Prescripción adquisitiva, concurso preventivo, fuero de atracción
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086308
+- **Caratula:** Ramírez, Iván Ramón Exequiel c/ Poloni, Carlos Horacio s/ usucapión
+- **Fecha:** 2025-09-22
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-COMERCIAL-PROCESAL
+- **Descriptores:** prescripción adquisitiva, concurso preventivo, fuero de atracción
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8036-800isoiramus
+
+La Ley de Concursos y Quiebras, en su art. 132, establece una norma relacionada con el fuero de atracción que refiere a acciones patrimoniales, con excepción de los créditos que ostentan garantías reales. No hay una norma similar en materia de...
 
 ---
 
@@ -5439,51 +5455,19 @@ La internación involuntaria implica una restricción a un derecho humano fundam
 
 ---
 
-## Internación psiquiátrica
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086289
-- **Caratula:** F., G. c/ s/ internación
-- **Fecha:** 2025-09-22
-- **Provincia:** Entre Ríos
-- **Materia:** SALUD PUBLICA
-- **Descriptores:** internación psiquiátrica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9826-800isoiramus
-
-Aun cuando la persona sujeta a una internación involuntaria manifieste la preferencia de no continuar un tratamiento alejado de su centro de vida, y que en el lugar elegido para su internación -Rosario del Tala- no se garantiza mayor apoyo y...
-
----
-
 ## Prescripción adquisitiva, citación por edictos
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086303
+- **Numero:** I0086304
 - **Caratula:** Alle María Elena c/ Barata y Morgado Agapita Ambrosia y/o sus herederos y/o quien o quienes se consideren con derechos s/ usucapión
 - **Fecha:** 2025-09-22
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-PROCESAL
 - **Descriptores:** prescripción adquisitiva, citación por edictos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3036-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4036-800isoiramus
 
-En el juicio de usucapión, la citación supletoria realizada por medio edictal debe cumplimentarse con las mismas enunciaciones que corresponden a las cédulas, y transcripción sumaria de la resolución conforme lo indica el art. 144 y 329 CPCCER, pues...
-
----
-
-## Prescripción adquisitiva, concurso preventivo, fuero de atracción
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086308
-- **Caratula:** Ramírez, Iván Ramón Exequiel c/ Poloni, Carlos Horacio s/ usucapión
-- **Fecha:** 2025-09-22
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-COMERCIAL-PROCESAL
-- **Descriptores:** prescripción adquisitiva, concurso preventivo, fuero de atracción
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8036-800isoiramus
-
-La Ley de Concursos y Quiebras, en su art. 132, establece una norma relacionada con el fuero de atracción que refiere a acciones patrimoniales, con excepción de los créditos que ostentan garantías reales. No hay una norma similar en materia de...
+Si en el juicio de usucapión el titular dominial no ha sido citado al proceso de modo efectivo en los edictos ordenados y publicados, se debe tener por deficiente a la integración de la litis, lo cual condice con el carácter contencioso asignado al...
 
 ---
 
@@ -5503,19 +5487,19 @@ El mejor modo de juzgar una acción real es en cercanía del lugar donde se encu
 
 ---
 
-## Prescripción adquisitiva, apreciación de la prueba
+## Prescripción adquisitiva, citación por edictos
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086301
+- **Numero:** I0086303
 - **Caratula:** Alle María Elena c/ Barata y Morgado Agapita Ambrosia y/o sus herederos y/o quien o quienes se consideren con derechos s/ usucapión
 - **Fecha:** 2025-09-22
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-PROCESAL
-- **Descriptores:** prescripción adquisitiva, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1036-800isoiramus
+- **Descriptores:** prescripción adquisitiva, citación por edictos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3036-800isoiramus
 
-Si el inmueble a usucapir cuenta con propietario conocido, tal particularidad revela que la acción está destinada a un bien con inscripción registral, presupuesto que autoriza a valorar la actitud de quienes pueden controvertir el derecho invocado...
+En el juicio de usucapión, la citación supletoria realizada por medio edictal debe cumplimentarse con las mismas enunciaciones que corresponden a las cédulas, y transcripción sumaria de la resolución conforme lo indica el art. 144 y 329 CPCCER, pues...
 
 ---
 
@@ -5535,6 +5519,22 @@ En materia familiar la cosa juzgada goza de cierta flexibilidad, ya que las deci
 
 ---
 
+## Prescripción adquisitiva, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086301
+- **Caratula:** Alle María Elena c/ Barata y Morgado Agapita Ambrosia y/o sus herederos y/o quien o quienes se consideren con derechos s/ usucapión
+- **Fecha:** 2025-09-22
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** prescripción adquisitiva, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1036-800isoiramus
+
+Si el inmueble a usucapir cuenta con propietario conocido, tal particularidad revela que la acción está destinada a un bien con inscripción registral, presupuesto que autoriza a valorar la actitud de quienes pueden controvertir el derecho invocado...
+
+---
+
 ## Acción de amparo, restitución de sumas de dinero
 
 - **Tipo:** Jurisprudencia
@@ -5548,6 +5548,22 @@ En materia familiar la cosa juzgada goza de cierta flexibilidad, ya que las deci
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3136-800isoiramus
 
 Si la acción de amparo persigue el reintegro de una suma de dinero abonadas por terapias autorizadas por la obra social al hijo discapacitado, la valoración de la idoneidad de la vía escogida exige determinar cuál es la incidencia que tiene la falta...
+
+---
+
+## Permuta, obligación de escriturar, honorarios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086315
+- **Caratula:** Raffo, Carolina Andrea c/ Raffo, Eduardo Omar y otros s/ ordinario cumplimiento de contrato
+- **Fecha:** 2025-09-18
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** permuta, obligación de escriturar, honorarios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5136-800isoiramus
+
+Si la demanda admitida tuvo como objeto el cumplimiento del deber de escriturar de un contrato de permuta, resulta aplicable la pauta arancelaria del art. 38 LA, y como el valor del contrato está dado por el de un inmueble también rige el actual...
 
 ---
 
@@ -5631,22 +5647,6 @@ El límite temporal que contenía el anterior art. 39 LA, esto es que la disconf
 
 ---
 
-## Permuta, obligación de escriturar, honorarios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086315
-- **Caratula:** Raffo, Carolina Andrea c/ Raffo, Eduardo Omar y otros s/ ordinario cumplimiento de contrato
-- **Fecha:** 2025-09-18
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** permuta, obligación de escriturar, honorarios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5136-800isoiramus
-
-Si la demanda admitida tuvo como objeto el cumplimiento del deber de escriturar de un contrato de permuta, resulta aplicable la pauta arancelaria del art. 38 LA, y como el valor del contrato está dado por el de un inmueble también rige el actual...
-
----
-
 ## Mandato
 
 - **Tipo:** Jurisprudencia
@@ -5663,22 +5663,6 @@ En nuestra provincia, el ejercicio de la postulación procesal (ius postulandi) 
 
 ---
 
-## Falta de presentación del poder, mandato
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086307
-- **Caratula:** Roldan, Mónica Beatriz c/ Contreras, Lucas y otro s/ ordinario daños y perjuicios
-- **Fecha:** 2025-09-16
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** falta de presentación del poder, mandato
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7036-800isoiramus
-
-La omisión de la justificación de la personería es una exigencia de índole formal, ante la cual, corresponde que el órgano judicial en uso de la potestad prevista en el artículo 31.5.b) CPCCER, exija de oficio el cumplimiento de ese requisito, bajo...
-
----
-
 ## Mandato
 
 - **Tipo:** Jurisprudencia
@@ -5692,6 +5676,22 @@ La omisión de la justificación de la personería es una exigencia de índole f
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6036-800isoiramus
 
 La representación voluntaria requiere como presupuestos no solo a la capacidad sustancial del otorgante sino también a una capacidad especial del representante -el llamado ius postulandi-. En este sentido, la regla es que toda persona para actuar o...
+
+---
+
+## Falta de presentación del poder, mandato
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086307
+- **Caratula:** Roldan, Mónica Beatriz c/ Contreras, Lucas y otro s/ ordinario daños y perjuicios
+- **Fecha:** 2025-09-16
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** falta de presentación del poder, mandato
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7036-800isoiramus
+
+La omisión de la justificación de la personería es una exigencia de índole formal, ante la cual, corresponde que el órgano judicial en uso de la potestad prevista en el artículo 31.5.b) CPCCER, exija de oficio el cumplimiento de ese requisito, bajo...
 
 ---
 
@@ -5743,22 +5743,6 @@ Si no se verifican ingresos por parte de la víctima, y en la medida en que se e
 
 ---
 
-## Responsabilidad solidaria, alimentos
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086272
-- **Caratula:** B., M. G. c/ Guay Meet S.A. s/ incidente
-- **Fecha:** 2025-09-09
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** responsabilidad solidaria, alimentos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2726-800isoiramus
-
-La responsabilidad solidaria del empleador legislada en el art. 551 CCC ha sido introducida como una de las medidas para hacer viables y efectivos los derechos alimentarios, buscando evitar que un derecho humano esencial, como es el de percibir...
-
----
-
 ## Indemnización por despido
 
 - **Tipo:** Jurisprudencia
@@ -5772,6 +5756,22 @@ La responsabilidad solidaria del empleador legislada en el art. 551 CCC ha sido 
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3726-800isoiramus
 
 La retención del empleador abarca y comprende no solo el salario mensual sino, incluso, la indemnización por antigüedad correspondiente en caso de despido porque no puede ignorar que la situación de desvinculación y su consecuente cese de...
+
+---
+
+## Responsabilidad solidaria, alimentos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086272
+- **Caratula:** B., M. G. c/ Guay Meet S.A. s/ incidente
+- **Fecha:** 2025-09-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** responsabilidad solidaria, alimentos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2726-800isoiramus
+
+La responsabilidad solidaria del empleador legislada en el art. 551 CCC ha sido introducida como una de las medidas para hacer viables y efectivos los derechos alimentarios, buscando evitar que un derecho humano esencial, como es el de percibir...
 
 ---
 
@@ -5795,15 +5795,31 @@ La conducta despreocupada de la empleadora, máxime cuando se trata de una empre
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086260
+- **Numero:** I0086256
 - **Caratula:** R., M. D. L. A. c/ s/ beneficio de litigar sin gastos (digital)
 - **Fecha:** 2025-09-08
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
 - **Descriptores:** beneficio de litigar sin gastos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0626-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6526-800isoiramus
 
-A los fines de analizar la observancia de lo establecido por el art. 2 LPF, esto es que los costos del proceso no comprometan el sostenimiento de vida digna de la peticionante y su grupo familiar, resulta válido recurrir a la información estadística...
+Aun cuando la regulación del beneficio de litigar sin gastos del CPCCER sea aplicable por analogía y expresa remisión del art. 325 LPF, sus disposiciones deben ser compatibilizada para una jurisdicción de protección y acompañamiento como es la...
+
+---
+
+## Beneficio de litigar sin gastos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086258
+- **Caratula:** R., M. D. L. A. c/ s/ beneficio de litigar sin gastos (digital)
+- **Fecha:** 2025-09-08
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** beneficio de litigar sin gastos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8526-800isoiramus
+
+El hecho de no denunciar la cuantía del juicio principal que motivó el pedido de la franquicia, o cuanto menos aludir a cuál es su trascendencia económica, impide valorar uno de los extremos, esto es, el costo de los procesos que, de no concederse...
 
 ---
 
@@ -5827,15 +5843,15 @@ En el marco de una acción reivindicatoria, si la parte actora requiere la citac
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086258
+- **Numero:** I0086257
 - **Caratula:** R., M. D. L. A. c/ s/ beneficio de litigar sin gastos (digital)
 - **Fecha:** 2025-09-08
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
 - **Descriptores:** beneficio de litigar sin gastos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8526-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7526-800isoiramus
 
-El hecho de no denunciar la cuantía del juicio principal que motivó el pedido de la franquicia, o cuanto menos aludir a cuál es su trascendencia económica, impide valorar uno de los extremos, esto es, el costo de los procesos que, de no concederse...
+La importancia económica del pleito, cuestión que indudablemente importa a la valoración judicial de la pobreza, constituye un hecho que debe quedar explicado en la demanda incidental conforme lo impone el inc. 1 del art. 76 CPCCER. La exigencia de...
 
 ---
 
@@ -5843,31 +5859,15 @@ El hecho de no denunciar la cuantía del juicio principal que motivó el pedido 
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086256
+- **Numero:** I0086260
 - **Caratula:** R., M. D. L. A. c/ s/ beneficio de litigar sin gastos (digital)
 - **Fecha:** 2025-09-08
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
 - **Descriptores:** beneficio de litigar sin gastos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6526-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0626-800isoiramus
 
-Aun cuando la regulación del beneficio de litigar sin gastos del CPCCER sea aplicable por analogía y expresa remisión del art. 325 LPF, sus disposiciones deben ser compatibilizada para una jurisdicción de protección y acompañamiento como es la...
-
----
-
-## Beneficio de litigar sin gastos
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086259
-- **Caratula:** R., M. D. L. A. c/ s/ beneficio de litigar sin gastos (digital)
-- **Fecha:** 2025-09-08
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** beneficio de litigar sin gastos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9526-800isoiramus
-
-Por conducto del saneamiento previsto por los arts. 1, inc. 7) y 13 inc. 12) LPF, aun de manera previa al dictado de la sentencia, el juez puede requerir el cumplimiento de que se denuncie la cuantía del juicio principal que motivó el pedido de la...
+A los fines de analizar la observancia de lo establecido por el art. 2 LPF, esto es que los costos del proceso no comprometan el sostenimiento de vida digna de la peticionante y su grupo familiar, resulta válido recurrir a la información estadística...
 
 ---
 
@@ -5891,15 +5891,15 @@ No puede pasar por desapercibido que el reclamo de la compensación económica t
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086257
+- **Numero:** I0086259
 - **Caratula:** R., M. D. L. A. c/ s/ beneficio de litigar sin gastos (digital)
 - **Fecha:** 2025-09-08
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
 - **Descriptores:** beneficio de litigar sin gastos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7526-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9526-800isoiramus
 
-La importancia económica del pleito, cuestión que indudablemente importa a la valoración judicial de la pobreza, constituye un hecho que debe quedar explicado en la demanda incidental conforme lo impone el inc. 1 del art. 76 CPCCER. La exigencia de...
+Por conducto del saneamiento previsto por los arts. 1, inc. 7) y 13 inc. 12) LPF, aun de manera previa al dictado de la sentencia, el juez puede requerir el cumplimiento de que se denuncie la cuantía del juicio principal que motivó el pedido de la...
 
 ---
 
@@ -5935,51 +5935,19 @@ En cuanto a los costos que demande el coordinador parental, siendo la proporcion
 
 ---
 
-## Sanciones conminatorias, cuota alimentaria
+## Alimentos, abuelos
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086287
-- **Caratula:** L., E. B. c/ G., J. G. s/ violencia de género
-- **Fecha:** 2025-09-02
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** sanciones conminatorias, cuota alimentaria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7826-800isoiramus
-
-La continuación de las medidas conminatorias no pecuniarias -en el caso, inhabilitación de licencia de conducir, suspensión de telefonía y prohibición de salida del país-, en el caso de que se verifique la regularidad de los pagos o la ausencia de...
-
----
-
-## Incumplimiento de la obligación alimentaria, abuelos
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086276
+- **Numero:** I0086277
 - **Caratula:** U., G. c/ V., R. O. s/ alimentos
 - **Fecha:** 2025-09-02
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** incumplimiento de la obligación alimentaria, abuelos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6726-800isoiramus
+- **Descriptores:** alimentos, abuelos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7726-800isoiramus
 
-Si los parientes son obligados al pago sólo en forma subsidiaria, ello implica, lisa y llanamente, que los abuelos no son legalmente los "garantes" de la responsabilidad de sus propios hijos o hijas. Ante el incumplimiento de uno de los...
-
----
-
-## Violencia de género, defensa en juicio
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086284
-- **Caratula:** L., E. B. c/ G., J. G. s/ violencia de género
-- **Fecha:** 2025-09-02
-- **Provincia:** Entre Ríos
-- **Materia:** DERECHOS HUMANOS-CONSTITUCIONAL
-- **Descriptores:** violencia de género, defensa en juicio
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4826-800isoiramus
-
-En el marco de una violencia de género, el art. 26 de la Ley 10.956 establece la obligación de fijar una audiencia para escuchar a las partes por separado dentro de las 48 horas de recibida la denuncia o dispuestas las primeras medidas protectorias....
+Un "fallo" en una demanda por alimentos subsidiaria a los ascendientes, implica una decisión judicial que se pronuncia sobre la procedencia de reclamar alimentos a los abuelos o ascendientes, pero solo cuando los padres (progenitores) no pueden o no...
 
 ---
 
@@ -5996,6 +5964,38 @@ En el marco de una violencia de género, el art. 26 de la Ley 10.956 establece l
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6826-800isoiramus
 
 Si los pagos de la cuota alimentaria se han regularizado o si la deuda no es tan grave como para justificar las medidas conminatorias no pecuniarias -en el caso, inhabilitación de licencia de conducir, suspensión de telefonía y prohibición de salida...
+
+---
+
+## Sanciones conminatorias, cuota alimentaria
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086287
+- **Caratula:** L., E. B. c/ G., J. G. s/ violencia de género
+- **Fecha:** 2025-09-02
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** sanciones conminatorias, cuota alimentaria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7826-800isoiramus
+
+La continuación de las medidas conminatorias no pecuniarias -en el caso, inhabilitación de licencia de conducir, suspensión de telefonía y prohibición de salida del país-, en el caso de que se verifique la regularidad de los pagos o la ausencia de...
+
+---
+
+## Violencia de género, defensa en juicio
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086284
+- **Caratula:** L., E. B. c/ G., J. G. s/ violencia de género
+- **Fecha:** 2025-09-02
+- **Provincia:** Entre Ríos
+- **Materia:** DERECHOS HUMANOS-CONSTITUCIONAL
+- **Descriptores:** violencia de género, defensa en juicio
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4826-800isoiramus
+
+En el marco de una violencia de género, el art. 26 de la Ley 10.956 establece la obligación de fijar una audiencia para escuchar a las partes por separado dentro de las 48 horas de recibida la denuncia o dispuestas las primeras medidas protectorias....
 
 ---
 
@@ -6019,22 +6019,6 @@ En el marco de una violencia de género, si bien los informes del ETI son herram
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086277
-- **Caratula:** U., G. c/ V., R. O. s/ alimentos
-- **Fecha:** 2025-09-02
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** alimentos, abuelos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7726-800isoiramus
-
-Un "fallo" en una demanda por alimentos subsidiaria a los ascendientes, implica una decisión judicial que se pronuncia sobre la procedencia de reclamar alimentos a los abuelos o ascendientes, pero solo cuando los padres (progenitores) no pueden o no...
-
----
-
-## Alimentos, abuelos
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0086275
 - **Caratula:** U., G. c/ V., R. O. s/ alimentos
 - **Fecha:** 2025-09-02
@@ -6047,51 +6031,19 @@ Si bien el art. 668 del CCC admite que se demande directamente a los abuelos en 
 
 ---
 
-## Seguros
+## Incumplimiento de la obligación alimentaria, abuelos
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086296
-- **Caratula:** Miranda, María Agustina c/ Zurich Santander Seguros Argentina S.A. s/ sumarísimo (civil)
-- **Fecha:** 2025-09-01
+- **Numero:** I0086276
+- **Caratula:** U., G. c/ V., R. O. s/ alimentos
+- **Fecha:** 2025-09-02
 - **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** seguros
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6926-800isoiramus
+- **Materia:** CIVIL
+- **Descriptores:** incumplimiento de la obligación alimentaria, abuelos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6726-800isoiramus
 
-Si la aseguradora no entregó el contrato respectivo debe entenderse que no existió información fehaciente y correcta a la actora respecto de qué inmueble se sostenía se había asegurado. Sucedido el evento dañoso, la interpretación al respecto no...
-
----
-
-## Seguros, prueba documental, incendio
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086297
-- **Caratula:** Miranda, María Agustina c/ Zurich Santander Seguros Argentina S.A. s/ sumarísimo (civil)
-- **Fecha:** 2025-09-01
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL-PROCESAL
-- **Descriptores:** seguros, prueba documental, incendio
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7926-800isoiramus
-
-Si la vivienda objeto del seguro sufrió un incendio, la prueba documental de los bienes que realmente hay en un lugar denunciado no puede ser determinada sí y solo sí con la presentación de los recibos de compra. La existencia de presupuestos que...
-
----
-
-## Seguros, póliza
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086295
-- **Caratula:** Miranda, María Agustina c/ Zurich Santander Seguros Argentina S.A. s/ sumarísimo (civil)
-- **Fecha:** 2025-09-01
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** seguros, póliza
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5926-800isoiramus
-
-No se puede, en forma paralela, no haber entregado la póliza del seguro y luego suponer que esa ausencia puede reemplazarse con constancias unilaterales de la contabilidad de la aseguradora o documental que emana de la misma.
+Si los parientes son obligados al pago sólo en forma subsidiaria, ello implica, lisa y llanamente, que los abuelos no son legalmente los "garantes" de la responsabilidad de sus propios hijos o hijas. Ante el incumplimiento de uno de los...
 
 ---
 
@@ -6108,6 +6060,22 @@ No se puede, en forma paralela, no haber entregado la póliza del seguro y luego
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4926-800isoiramus
 
 La existencia de un ejemplar escrito del contrato en manos de la persona que contrata el seguro es indispensable, porque las normas determinan a partir de sus cláusulas la intención común de las partes e incluso de allí surge el análisis del...
+
+---
+
+## Seguros
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086296
+- **Caratula:** Miranda, María Agustina c/ Zurich Santander Seguros Argentina S.A. s/ sumarísimo (civil)
+- **Fecha:** 2025-09-01
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** seguros
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6926-800isoiramus
+
+Si la aseguradora no entregó el contrato respectivo debe entenderse que no existió información fehaciente y correcta a la actora respecto de qué inmueble se sostenía se había asegurado. Sucedido el evento dañoso, la interpretación al respecto no...
 
 ---
 
@@ -6143,6 +6111,38 @@ Quienes contratan seguros son consumidores, y puede que ciertos aspectos especí
 
 ---
 
+## Seguros, póliza
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086295
+- **Caratula:** Miranda, María Agustina c/ Zurich Santander Seguros Argentina S.A. s/ sumarísimo (civil)
+- **Fecha:** 2025-09-01
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** seguros, póliza
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5926-800isoiramus
+
+No se puede, en forma paralela, no haber entregado la póliza del seguro y luego suponer que esa ausencia puede reemplazarse con constancias unilaterales de la contabilidad de la aseguradora o documental que emana de la misma.
+
+---
+
+## Seguros, prueba documental, incendio
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086297
+- **Caratula:** Miranda, María Agustina c/ Zurich Santander Seguros Argentina S.A. s/ sumarísimo (civil)
+- **Fecha:** 2025-09-01
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL-PROCESAL
+- **Descriptores:** seguros, prueba documental, incendio
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7926-800isoiramus
+
+Si la vivienda objeto del seguro sufrió un incendio, la prueba documental de los bienes que realmente hay en un lugar denunciado no puede ser determinada sí y solo sí con la presentación de los recibos de compra. La existencia de presupuestos que...
+
+---
+
 ## Relaciones de familia, honorarios, impugnación de la paternidad, filiación extramatrimonial
 
 - **Tipo:** Jurisprudencia
@@ -6172,6 +6172,54 @@ Si las acciones de impugnación de paternidad y filiación extramatrimonial tram
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5706-800isoiramus
 
 El derecho real de habitación del cónyuge supérstite obsta, en principio, y salvo las excepciones contenidas en la propia norma, tanto la partición cuanto la subasta del inmueble, pues se trata de una de las hipótesis que prolongan la indivisión...
+
+---
+
+## Relaciones de familia, alimentos, cuota alimentaria
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086057
+- **Caratula:** I., D. A. c/ A., N. N. s/ alimentos
+- **Fecha:** 2025-08-20
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** relaciones de familia, alimentos, cuota alimentaria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7506-800isoiramus
+
+La cuota suplementaria prevista en el art. 153 LPF, exige analizar la cuantía de la deuda conjuntamente con la capacidad económica del alimentante. A su vez, el pago en cuotas, según norma del art. 154 LPF, puede ser solicitado por el alimentante...
+
+---
+
+## Derecho procesal, presentación electrónica, patrocinio letrado
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086069
+- **Caratula:** L., R. E. c/ B., C. A. s/ violencia de género
+- **Fecha:** 2025-08-20
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** Derecho procesal, presentación electrónica, patrocinio letrado
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9606-800isoiramus
+
+El requerimiento impuesto por el art. 11 del Reglamento de Presentaciones Electrónicas, reforzado por el punto 1. c) de la Guía de Buenas Prácticas N.° 1 "ampliada", en cuanto a que los letrados patrocinantes deben manifestar en cada escrito el...
+
+---
+
+## Derecho civil, costas, alimentos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086063
+- **Caratula:** L., G. S. c/ C., L. M. y otros s/ incidente aumento cuota alimentaria (digital)
+- **Fecha:** 2025-08-20
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** Derecho civil, costas, alimentos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3606-800isoiramus
+
+Si la obligación alimentaria ha sido expresamente declarada solidaria entre el progenitor y abuelos paternos, las costas también lo son, de modo que éstas debieron imponerse a los alimentantes, sin distinción.
 
 ---
 
@@ -6207,51 +6255,19 @@ Si para el pago de las cuotas alimentarias devengadas durante el proceso se dete
 
 ---
 
-## Derecho procesal, presentación electrónica, patrocinio letrado
+## Relaciones de familia, competencia, medidas de seguridad y protección
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086069
-- **Caratula:** L., R. E. c/ B., C. A. s/ violencia de género
-- **Fecha:** 2025-08-20
+- **Numero:** I0086060
+- **Caratula:** D., D. R. c/ T., A. M. s/ régimen de comunicación (digital)
+- **Fecha:** 2025-08-19
 - **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** Derecho procesal, presentación electrónica, patrocinio letrado
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9606-800isoiramus
+- **Materia:** CIVIL-PROCESAL-LABORAL
+- **Descriptores:** relaciones de familia, competencia, medidas de seguridad y protección
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0606-800isoiramus
 
-El requerimiento impuesto por el art. 11 del Reglamento de Presentaciones Electrónicas, reforzado por el punto 1. c) de la Guía de Buenas Prácticas N.° 1 "ampliada", en cuanto a que los letrados patrocinantes deben manifestar en cada escrito el...
-
----
-
-## Relaciones de familia, alimentos, cuota alimentaria
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086057
-- **Caratula:** I., D. A. c/ A., N. N. s/ alimentos
-- **Fecha:** 2025-08-20
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** relaciones de familia, alimentos, cuota alimentaria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7506-800isoiramus
-
-La cuota suplementaria prevista en el art. 153 LPF, exige analizar la cuantía de la deuda conjuntamente con la capacidad económica del alimentante. A su vez, el pago en cuotas, según norma del art. 154 LPF, puede ser solicitado por el alimentante...
-
----
-
-## Derecho civil, costas, alimentos
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086063
-- **Caratula:** L., G. S. c/ C., L. M. y otros s/ incidente aumento cuota alimentaria (digital)
-- **Fecha:** 2025-08-20
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** Derecho civil, costas, alimentos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3606-800isoiramus
-
-Si la obligación alimentaria ha sido expresamente declarada solidaria entre el progenitor y abuelos paternos, las costas también lo son, de modo que éstas debieron imponerse a los alimentantes, sin distinción.
+La jurisdicción de protección y acompañamiento autoriza en ciertos casos en función de la flexibilidad que impera, que la judicatura sostenga su intervención o la asuma de modo provisional, para recabar mayores elementos que le permitan pronunciarse...
 
 ---
 
@@ -6271,19 +6287,19 @@ Si en el proceso sucesorio no existe una representación unificada de los herede
 
 ---
 
-## Relaciones de familia, competencia
+## Relaciones de familia, costas, cumplimiento de la obligación
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086061
-- **Caratula:** D., D. R. c/ T., A. M. s/ régimen de comunicación (digital)
+- **Numero:** I0086065
+- **Caratula:** V., V. E. c/ C., A. J. s/ ordinario divorcio
 - **Fecha:** 2025-08-19
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-PROCESAL
-- **Descriptores:** relaciones de familia, competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1606-800isoiramus
+- **Descriptores:** relaciones de familia, costas, cumplimiento de la obligación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5606-800isoiramus
 
-El sostenimiento de la intervención ante la incompetencia planteada por la progenitora, no implica tomar posición acerca de si la justicia de familia sigue siendo o no competente para intervenir en la conflictiva familiar de esta causa, ni si ha...
+Si en el acuerdo ambos progenitores convinieron una comunicación respetuosa entre ambos, la decisión que insta a uno de ellos a cumplir con lo acordado, constituye una iniciativa jurisdiccional referida a solicitar buenas pautas de conducta y...
 
 ---
 
@@ -6307,6 +6323,22 @@ El cambio de domicilio concretado por uno de los progenitores resulta unilateral
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
+- **Numero:** I0086061
+- **Caratula:** D., D. R. c/ T., A. M. s/ régimen de comunicación (digital)
+- **Fecha:** 2025-08-19
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** relaciones de familia, competencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1606-800isoiramus
+
+El sostenimiento de la intervención ante la incompetencia planteada por la progenitora, no implica tomar posición acerca de si la justicia de familia sigue siendo o no competente para intervenir en la conflictiva familiar de esta causa, ni si ha...
+
+---
+
+## Relaciones de familia, competencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
 - **Numero:** I0086062
 - **Caratula:** D., D. R. c/ T., A. M. s/ régimen de comunicación (digital)
 - **Fecha:** 2025-08-19
@@ -6319,35 +6351,35 @@ Es claro que la pauta atributiva de competencia del art. 716 CCC contiene un car
 
 ---
 
-## Relaciones de familia, costas, cumplimiento de la obligación
+## Derecho procesal, beneficio de litigar sin gastos, caducidad de instancia
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086065
-- **Caratula:** V., V. E. c/ C., A. J. s/ ordinario divorcio
-- **Fecha:** 2025-08-19
+- **Numero:** I0086072
+- **Caratula:** Cevey, María Raquel y Cevey, Rosana Marisa c/ s/ beneficio de litigar sin gastos
+- **Fecha:** 2025-08-12
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** relaciones de familia, costas, cumplimiento de la obligación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5606-800isoiramus
+- **Materia:** PROCESAL
+- **Descriptores:** Derecho procesal, beneficio de litigar sin gastos, caducidad de instancia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2706-800isoiramus
 
-Si en el acuerdo ambos progenitores convinieron una comunicación respetuosa entre ambos, la decisión que insta a uno de ellos a cumplir con lo acordado, constituye una iniciativa jurisdiccional referida a solicitar buenas pautas de conducta y...
+La caducidad de instancia de un beneficio anterior, producida luego de celebrarse la audiencia preliminar en el juicio principal, es asimilable al supuesto de "circunstancias sobrevinientes" contemplado en el art. 75 CPCCER, a los fines de ampliar...
 
 ---
 
-## Relaciones de familia, competencia, medidas de seguridad y protección
+## Derecho procesal, beneficio de litigar sin gastos, caducidad de instancia, circunstancias sobrevinientes
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086060
-- **Caratula:** D., D. R. c/ T., A. M. s/ régimen de comunicación (digital)
-- **Fecha:** 2025-08-19
+- **Numero:** I0086074
+- **Caratula:** Cevey, María Raquel y Cevey, Rosana Marisa c/ s/ beneficio de litigar sin gastos
+- **Fecha:** 2025-08-12
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL-LABORAL
-- **Descriptores:** relaciones de familia, competencia, medidas de seguridad y protección
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0606-800isoiramus
+- **Materia:** PROCESAL
+- **Descriptores:** Derecho procesal, beneficio de litigar sin gastos, caducidad de instancia, circunstancias sobrevinientes
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4706-800isoiramus
 
-La jurisdicción de protección y acompañamiento autoriza en ciertos casos en función de la flexibilidad que impera, que la judicatura sostenga su intervención o la asuma de modo provisional, para recabar mayores elementos que le permitan pronunciarse...
+Aun cuando la caducidad de instancia de un beneficio anterior, producida luego de celebrarse la audiencia preliminar en el juicio principal, es asimilable al supuesto de "circunstancias sobrevinientes" contemplado en el art. 75 CPCCER, a los fines...
 
 ---
 
@@ -6383,54 +6415,6 @@ Aun cuando la caducidad de instancia de un beneficio anterior, producida luego d
 
 ---
 
-## Derecho procesal, beneficio de litigar sin gastos, caducidad de instancia, circunstancias sobrevinientes
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086074
-- **Caratula:** Cevey, María Raquel y Cevey, Rosana Marisa c/ s/ beneficio de litigar sin gastos
-- **Fecha:** 2025-08-12
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** Derecho procesal, beneficio de litigar sin gastos, caducidad de instancia, circunstancias sobrevinientes
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4706-800isoiramus
-
-Aun cuando la caducidad de instancia de un beneficio anterior, producida luego de celebrarse la audiencia preliminar en el juicio principal, es asimilable al supuesto de "circunstancias sobrevinientes" contemplado en el art. 75 CPCCER, a los fines...
-
----
-
-## Derecho procesal, beneficio de litigar sin gastos, caducidad de instancia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086072
-- **Caratula:** Cevey, María Raquel y Cevey, Rosana Marisa c/ s/ beneficio de litigar sin gastos
-- **Fecha:** 2025-08-12
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** Derecho procesal, beneficio de litigar sin gastos, caducidad de instancia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2706-800isoiramus
-
-La caducidad de instancia de un beneficio anterior, producida luego de celebrarse la audiencia preliminar en el juicio principal, es asimilable al supuesto de "circunstancias sobrevinientes" contemplado en el art. 75 CPCCER, a los fines de ampliar...
-
----
-
-## Daños y perjuicios, accidente de tránsito, licencia de conducir
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086067
-- **Caratula:** Molina, Marianela Maribel c/ Sabalza, Francisco José y Productores de Frutas Argentinas Cooperativa de Seguros Limitada s/ ordinario accidentes de tránsito
-- **Fecha:** 2025-08-11
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** daños y perjuicios, accidente de tránsito, licencia de conducir
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7606-800isoiramus
-
-No parece razonable analizar cómo sucedió el accidente y quién fue responsable si, antes de eso, una de las personas presentes en el evento no podía conducir vehículo alguno por no estar habilitada. Se trata de una costumbre tomada como normal: que...
-
----
-
 ## Daños y perjuicios, accidente de tránsito, licencia de conducir
 
 - **Tipo:** Jurisprudencia
@@ -6463,6 +6447,22 @@ En el marco del sistema jurídico del país, las personas sin habilitación no p
 
 ---
 
+## Daños y perjuicios, accidente de tránsito, licencia de conducir
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086067
+- **Caratula:** Molina, Marianela Maribel c/ Sabalza, Francisco José y Productores de Frutas Argentinas Cooperativa de Seguros Limitada s/ ordinario accidentes de tránsito
+- **Fecha:** 2025-08-11
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** daños y perjuicios, accidente de tránsito, licencia de conducir
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7606-800isoiramus
+
+No parece razonable analizar cómo sucedió el accidente y quién fue responsable si, antes de eso, una de las personas presentes en el evento no podía conducir vehículo alguno por no estar habilitada. Se trata de una costumbre tomada como normal: que...
+
+---
+
 ## Facultades conminatorias, sanciones conminatorias, astreintes
 
 - **Tipo:** Jurisprudencia
@@ -6479,22 +6479,6 @@ Las sanciones conminatorias reguladas en el art. 384 CPCCER no tienen naturaleza
 
 ---
 
-## Derecho civil, honorarios, modificación de la tasa de interés
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086077
-- **Caratula:** D., L. I. c/ N., I. M. y otra s/ alimentos (digital - homologación de convenio)
-- **Fecha:** 2025-08-07
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** Derecho civil, honorarios, modificación de la tasa de interés
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7706-800isoiramus
-
-La posibilidad de perforar los mínimos previstos por la ley arancelaria local en base a las pautas del art. 1255 CCC, se verifica cuando la suma objeto del juicio es inferior a esa cantidad de juristas.
-
----
-
 ## Facultades conminatorias, sanciones conminatorias, astreintes
 
 - **Tipo:** Jurisprudencia
@@ -6508,6 +6492,22 @@ La posibilidad de perforar los mínimos previstos por la ley arancelaria local e
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8706-800isoiramus
 
 Si la cuestión trata de una incidencia de liquidación dentro de un incidente de pedido de homologación de un acuerdo sobre la forma en que se abonarían los alimentos extraordinarios, no es aplicable ni el mínimo previsto en el art. 58 último párrafo...
+
+---
+
+## Derecho civil, honorarios, modificación de la tasa de interés
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086077
+- **Caratula:** D., L. I. c/ N., I. M. y otra s/ alimentos (digital - homologación de convenio)
+- **Fecha:** 2025-08-07
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** Derecho civil, honorarios, modificación de la tasa de interés
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7706-800isoiramus
+
+La posibilidad de perforar los mínimos previstos por la ley arancelaria local en base a las pautas del art. 1255 CCC, se verifica cuando la suma objeto del juicio es inferior a esa cantidad de juristas.
 
 ---
 
@@ -6531,22 +6531,6 @@ El art. 19 de la Ley 26529 sobre los Derechos del Paciente en su relación con l
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086082
-- **Caratula:** S., S. A. c/ M., J. P. s/ incidente liquidación régimen de comunidad
-- **Fecha:** 2025-08-05
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** régimen de comunidad de bienes, honorarios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2806-800isoiramus
-
-La regulación de los honorarios del perito, como la que surja por aplicación de cualquier otra normativa arancelaria especial, exige su adaptación a lo previsto en el art. 21 de la Ley 7046 LA, que establece como límite que los honorarios no pueden...
-
----
-
-## Régimen de comunidad de bienes, honorarios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0086083
 - **Caratula:** S., S. A. c/ M., J. P. s/ incidente liquidación régimen de comunidad
 - **Fecha:** 2025-08-05
@@ -6559,19 +6543,19 @@ La regla art. 21 de la Ley 7046 puede no resultar un límite estricto para la re
 
 ---
 
-## Relaciones de familia, alimentos, legitimación activa, alimentos provisionales
+## Régimen de comunidad de bienes, honorarios
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086055
-- **Caratula:** A., L. A. c/ H., V. E. s/ consignación de alimentos
-- **Fecha:** 2025-08-04
+- **Numero:** I0086082
+- **Caratula:** S., S. A. c/ M., J. P. s/ incidente liquidación régimen de comunidad
+- **Fecha:** 2025-08-05
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-PROCESAL
-- **Descriptores:** relaciones de familia, alimentos, legitimación activa, alimentos provisionales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5506-800isoiramus
+- **Descriptores:** régimen de comunidad de bienes, honorarios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2806-800isoiramus
 
-Ocasionalmente la acción alimentos comunes o definitivos (como se los denomina aunque no exista tal definitividad), puede ser iniciada por la persona alimentante a fin de que se determine la suma que debe abonar, mediante un procedimiento que suele...
+La regulación de los honorarios del perito, como la que surja por aplicación de cualquier otra normativa arancelaria especial, exige su adaptación a lo previsto en el art. 21 de la Ley 7046 LA, que establece como límite que los honorarios no pueden...
 
 ---
 
@@ -6588,6 +6572,22 @@ Ocasionalmente la acción alimentos comunes o definitivos (como se los denomina 
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6506-800isoiramus
 
 Si el propio alimentante deduce la acción para la fijación de los alimentos comunes o definitivos con anterioridad a que transcurrieran los seis meses desde la determinación de los alimentos establecidos como provisionales, ello conlleva la...
+
+---
+
+## Relaciones de familia, alimentos, legitimación activa, alimentos provisionales
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086055
+- **Caratula:** A., L. A. c/ H., V. E. s/ consignación de alimentos
+- **Fecha:** 2025-08-04
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** relaciones de familia, alimentos, legitimación activa, alimentos provisionales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5506-800isoiramus
+
+Ocasionalmente la acción alimentos comunes o definitivos (como se los denomina aunque no exista tal definitividad), puede ser iniciada por la persona alimentante a fin de que se determine la suma que debe abonar, mediante un procedimiento que suele...
 
 ---
 
@@ -6611,38 +6611,6 @@ En el trámite judicial de homologación de un acuerdo arribado en mediación, l
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086086
-- **Caratula:** M., M. S. Y H., M. N. c/ s/ incidente aumento cuota alimentaria
-- **Fecha:** 2025-06-26
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** competencia de familia, alimentos, aumento de cuota, parentalidad compartida
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6806-800isoiramus
-
-La norma del art. 666 CCC que rige el cuidado personal compartido prevé que si ambos progenitores cuentan con recursos equivalentes, cada uno debe hacerse cargo de la manutención cuando el hijo permanece bajo su cuidado; caso contrario el que cuenta...
-
----
-
-## Daños y perjuicios, daño resarcible, costas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086132
-- **Caratula:** Escobar, Norberto Guillermo c/ Ramirez, Adolfo Francisco Juan y/o quien resulte responsable s/ ordinario daños y perjuicios
-- **Fecha:** 2025-06-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** daños y perjuicios, daño resarcible, costas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2316-800isoiramus
-
-En materia de reclamos por daños y perjuicios, la condena en costas en la primera instancia, por integrar el resarcimiento y aun cuando la acción no prospera totalmente en su entidad cuantitativa o se rechazara algún rubro, debe ser soportadas...
-
----
-
-## Competencia de familia, alimentos, aumento de cuota, parentalidad compartida
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0086089
 - **Caratula:** M., M. S. Y H., M. N. c/ s/ incidente aumento cuota alimentaria
 - **Fecha:** 2025-06-26
@@ -6659,54 +6627,6 @@ Si bien fiesta por el cumpleaños de 15 de la hija en común resulta un aconteci
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086088
-- **Caratula:** M., M. S. Y H., M. N. c/ s/ incidente aumento cuota alimentaria
-- **Fecha:** 2025-06-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** competencia de familia, alimentos, aumento de cuota, parentalidad compartida
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8806-800isoiramus
-
-La fiesta por el cumpleaños de 15 de la hija en común podría subsumirse en el concepto de alimentos extraordinarios a los que los progenitores, con causa en la responsabilidad parental, debieran contribuir; concepto que teniendo en cuenta que el...
-
----
-
-## Competencia de familia, alimentos, aumento de cuota, parentalidad compartida
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086090
-- **Caratula:** M., M. S. Y H., M. N. c/ s/ incidente aumento cuota alimentaria
-- **Fecha:** 2025-06-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** competencia de familia, alimentos, aumento de cuota, parentalidad compartida
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0906-800isoiramus
-
-Si el progenitor no estuvo de acuerdo con la celebración de la fiesta por el cumpleaños de 15 de la hija en común porque el gasto le parecía excesivo y no era necesario, surge que en el caso operó la excepción a la presunción contenida en el art....
-
----
-
-## Daños y perjuicios, honorarios, medidas cautelares
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086133
-- **Caratula:** Escobar, Norberto Guillermo c/ Ramirez, Adolfo Francisco Juan y/o quien resulte responsable s/ ordinario daños y perjuicios
-- **Fecha:** 2025-06-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** daños y perjuicios, honorarios, medidas cautelares
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3316-800isoiramus
-
-El art. 67 LA dispone que en materia de medidas cautelares, salvo que se trate de un proceso de ejecución o alimentos, la cuantificación del 30%, se refiere a lo "que pudiera corresponder por la actuación en todo proceso que se procura asegurar". En...
-
----
-
-## Competencia de familia, alimentos, aumento de cuota, parentalidad compartida
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0086087
 - **Caratula:** M., M. S. Y H., M. N. c/ s/ incidente aumento cuota alimentaria
 - **Fecha:** 2025-06-26
@@ -6716,22 +6636,6 @@ El art. 67 LA dispone que en materia de medidas cautelares, salvo que se trate d
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7806-800isoiramus
 
 Frente a un cuidado personal compartido de dos hijos, no contando con elementos para comparar los ingresos de los progenitores pero sí que el cuidado no es equivalente en cantidad de días al mes, a los fines de determinar una cuota alimentaria,...
-
----
-
-## Competencia de familia, alimentos, hijos a cargo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086091
-- **Caratula:** S., J. A. c/ V., O. H. s/ alimentos
-- **Fecha:** 2025-06-26
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** competencia de familia, alimentos, hijos a cargo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1906-800isoiramus
-
-El espíritu de la norma del art. 663 CCC -alimentos al hijo mayor que se capacita- fue el de poner en igualdad de condiciones a los hijos que conviven con ambos padres y, por lo tanto cuentan con su apoyo, y a quienes no están en esa situación pues...
 
 ---
 
@@ -6767,6 +6671,102 @@ Por aplicación del nuevo art. 29 de la LA -modificado por la Ley 11.141- en con
 
 ---
 
+## Competencia de familia, alimentos, aumento de cuota, parentalidad compartida
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086086
+- **Caratula:** M., M. S. Y H., M. N. c/ s/ incidente aumento cuota alimentaria
+- **Fecha:** 2025-06-26
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** competencia de familia, alimentos, aumento de cuota, parentalidad compartida
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6806-800isoiramus
+
+La norma del art. 666 CCC que rige el cuidado personal compartido prevé que si ambos progenitores cuentan con recursos equivalentes, cada uno debe hacerse cargo de la manutención cuando el hijo permanece bajo su cuidado; caso contrario el que cuenta...
+
+---
+
+## Daños y perjuicios, daño resarcible, costas
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086132
+- **Caratula:** Escobar, Norberto Guillermo c/ Ramirez, Adolfo Francisco Juan y/o quien resulte responsable s/ ordinario daños y perjuicios
+- **Fecha:** 2025-06-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** daños y perjuicios, daño resarcible, costas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2316-800isoiramus
+
+En materia de reclamos por daños y perjuicios, la condena en costas en la primera instancia, por integrar el resarcimiento y aun cuando la acción no prospera totalmente en su entidad cuantitativa o se rechazara algún rubro, debe ser soportadas...
+
+---
+
+## Competencia de familia, alimentos, hijos a cargo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086091
+- **Caratula:** S., J. A. c/ V., O. H. s/ alimentos
+- **Fecha:** 2025-06-26
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** competencia de familia, alimentos, hijos a cargo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1906-800isoiramus
+
+El espíritu de la norma del art. 663 CCC -alimentos al hijo mayor que se capacita- fue el de poner en igualdad de condiciones a los hijos que conviven con ambos padres y, por lo tanto cuentan con su apoyo, y a quienes no están en esa situación pues...
+
+---
+
+## Competencia de familia, alimentos, aumento de cuota, parentalidad compartida
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086090
+- **Caratula:** M., M. S. Y H., M. N. c/ s/ incidente aumento cuota alimentaria
+- **Fecha:** 2025-06-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** competencia de familia, alimentos, aumento de cuota, parentalidad compartida
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0906-800isoiramus
+
+Si el progenitor no estuvo de acuerdo con la celebración de la fiesta por el cumpleaños de 15 de la hija en común porque el gasto le parecía excesivo y no era necesario, surge que en el caso operó la excepción a la presunción contenida en el art....
+
+---
+
+## Competencia de familia, alimentos, aumento de cuota, parentalidad compartida
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086088
+- **Caratula:** M., M. S. Y H., M. N. c/ s/ incidente aumento cuota alimentaria
+- **Fecha:** 2025-06-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** competencia de familia, alimentos, aumento de cuota, parentalidad compartida
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8806-800isoiramus
+
+La fiesta por el cumpleaños de 15 de la hija en común podría subsumirse en el concepto de alimentos extraordinarios a los que los progenitores, con causa en la responsabilidad parental, debieran contribuir; concepto que teniendo en cuenta que el...
+
+---
+
+## Daños y perjuicios, honorarios, medidas cautelares
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086133
+- **Caratula:** Escobar, Norberto Guillermo c/ Ramirez, Adolfo Francisco Juan y/o quien resulte responsable s/ ordinario daños y perjuicios
+- **Fecha:** 2025-06-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** daños y perjuicios, honorarios, medidas cautelares
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3316-800isoiramus
+
+El art. 67 LA dispone que en materia de medidas cautelares, salvo que se trate de un proceso de ejecución o alimentos, la cuantificación del 30%, se refiere a lo "que pudiera corresponder por la actuación en todo proceso que se procura asegurar". En...
+
+---
+
 ## Competencia de familia, alimentos, hijos a cargo
 
 - **Tipo:** Jurisprudencia
@@ -6780,38 +6780,6 @@ Por aplicación del nuevo art. 29 de la LA -modificado por la Ley 11.141- en con
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2906-800isoiramus
 
 En el marco de un reclamo de alimentos a favor del hijo mayor que se capacita -art. 663 CCC-, si bien la prueba en principio no cumplen con la carga impuesta por aquella norma más, autorizan a presumir la necesidad de contar con el aporte paterno...
-
----
-
-## Estupefacientes, código penal, sentencia absolutoria, violencia de género, perspectiva de género, grupos vulnerables, comercialización ilegal de estupefacientes, control de convencionalidad, deberes del juez, obligaciones internacionales, derechos de la mujer, revocación de sentencia, eximentes de responsabilidad penal
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086625
-- **Caratula:** A. M. c/ s/ Comercio de Estupefacientes s/Impugnación extraordinaria
-- **Fecha:** 2025-06-25
-- **Provincia:** Entre Ríos
-- **Materia:** DERECHOS HUMANOS-PENAL
-- **Descriptores:** estupefacientes, código penal, sentencia absolutoria, violencia de género, perspectiva de género, grupos vulnerables, comercialización ilegal de estupefacientes, control de convencionalidad, deberes del juez, obligaciones internacionales, derechos humanos de la mujer, revocación de sentencia, eximentes de responsabilidad penal
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5266-800isoiramus
-
-La imputada había sido acusada como autora del delito de comercialización de estupefacientes en dosis fraccionadas al consumidor (art. 5 inc. c del Régimen Penal de estupefacientes regulado por la 23.737) y que el Tribunal de Juicio dispuso su...
-
----
-
-## Estupefacientes, código penal, sentencia absolutoria, violencia de género, perspectiva de género, grupos vulnerables, comercialización ilegal de estupefacientes, deberes del juez, derechos de la mujer, revocación de sentencia, eximentes de responsabilidad penal, estado de necesidad, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086627
-- **Caratula:** A. M. c/ s/ Comercio de Estupefacientes s/Impugnación extraordinaria
-- **Fecha:** 2025-06-25
-- **Provincia:** Entre Ríos
-- **Materia:** PENAL
-- **Descriptores:** estupefacientes, código penal, sentencia absolutoria, violencia de género, perspectiva de género, grupos vulnerables, comercialización ilegal de estupefacientes, deberes del juez, derechos humanos de la mujer, revocación de sentencia, eximentes de responsabilidad penal, estado de necesidad, valoración probatoria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7266-800isoiramus
-
-Resulta ajustada a derecho la sentencia del tribunal de juicio que absolvió a la imputada al considerar configurada la causal prevista en el art. 34 inc. 2 del Código Penal, cuando de la prueba producida en el debate surge que su accionar se...
 
 ---
 
@@ -6831,19 +6799,19 @@ El plazo de perención de instancia tiene su inicio desde el día siguiente -há
 
 ---
 
-## Derecho civil, caducidad de instancia, cómputo del plazo
+## Derecho civil, caducidad de instancia, cómputo del plazo, impulso de parte
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086128
+- **Numero:** I0086126
 - **Caratula:** Etchebest, Marisol Evangelina c/ Bbva Banco Frances S.A. y otro s/ ordinario daños y perjuicios
 - **Fecha:** 2025-06-25
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** Derecho civil, caducidad de instancia, cómputo del plazo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8216-800isoiramus
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** Derecho civil, caducidad de instancia, cómputo del plazo, impulso de parte
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6216-800isoiramus
 
-En materia de caducidad de instancia, no consentir un acto de una de las partes, a contrario sensu no conlleva que se consienta una actuación de otra parte -litisconsorte o no- o del tribunal, pues la falta de consentimiento lo es a que la instancia...
+Sin desconocer que las notas de la oficiosidad se encuentran acentuadas en las disposiciones del "Reglamento de Gestión de la Prueba - Proceso por Audiencias Fuero Civil y Comercial" -Ac. Gral. N° 18/18 del 19/06/2018-, tal como por ejemplo lo...
 
 ---
 
@@ -6863,19 +6831,19 @@ La locución utilizada por el art. 346 CPCCER al decir que "el juez deberá señ
 
 ---
 
-## Estupefacientes, código penal, sentencia absolutoria, violencia de género, perspectiva de género, grupos vulnerables, comercialización ilegal de estupefacientes, deberes del juez, derechos de la mujer, revocación de sentencia, eximentes de responsabilidad penal, estado de necesidad, procedencia del recurso, apreciación de la prueba, sentencia arbitraria
+## Derecho civil, caducidad de instancia, cómputo del plazo
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086628
-- **Caratula:** A. M. c/ s/ Comercio de Estupefacientes s/Impugnación extraordinaria
+- **Numero:** I0086128
+- **Caratula:** Etchebest, Marisol Evangelina c/ Bbva Banco Frances S.A. y otro s/ ordinario daños y perjuicios
 - **Fecha:** 2025-06-25
 - **Provincia:** Entre Ríos
-- **Materia:** PENAL
-- **Descriptores:** estupefacientes, código penal, sentencia absolutoria, violencia de género, perspectiva de género, grupos vulnerables, comercialización ilegal de estupefacientes, deberes del juez, derechos humanos de la mujer, revocación de sentencia, eximentes de responsabilidad penal, estado de necesidad, procedencia del recurso, valoración probatoria, sentencia arbitraria, derechos de la mujer
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8266-800isoiramus
+- **Materia:** CIVIL
+- **Descriptores:** Derecho civil, caducidad de instancia, cómputo del plazo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8216-800isoiramus
 
-Corresponde hacer lugar al recurso de impugnación extraordinaria interpuesto por la defensa cuando la sentencia de la Cámara de Casación que revocó la absolución dictada por el tribunal de juicio prescinde de efectuar una crítica concreta, completa...
+En materia de caducidad de instancia, no consentir un acto de una de las partes, a contrario sensu no conlleva que se consienta una actuación de otra parte -litisconsorte o no- o del tribunal, pues la falta de consentimiento lo es a que la instancia...
 
 ---
 
@@ -6895,19 +6863,51 @@ La sentencia de la Cámara de Casación que revoca una absolución resulta arbit
 
 ---
 
-## Derecho civil, caducidad de instancia, cómputo del plazo, impulso de parte
+## Estupefacientes, código penal, sentencia absolutoria, violencia de género, perspectiva de género, grupos vulnerables, comercialización ilegal de estupefacientes, deberes del juez, derechos de la mujer, revocación de sentencia, eximentes de responsabilidad penal, estado de necesidad, apreciación de la prueba
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086126
-- **Caratula:** Etchebest, Marisol Evangelina c/ Bbva Banco Frances S.A. y otro s/ ordinario daños y perjuicios
+- **Numero:** I0086627
+- **Caratula:** A. M. c/ s/ Comercio de Estupefacientes s/Impugnación extraordinaria
 - **Fecha:** 2025-06-25
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** Derecho civil, caducidad de instancia, cómputo del plazo, impulso de parte
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6216-800isoiramus
+- **Materia:** PENAL
+- **Descriptores:** estupefacientes, código penal, sentencia absolutoria, violencia de género, perspectiva de género, grupos vulnerables, comercialización ilegal de estupefacientes, deberes del juez, derechos humanos de la mujer, revocación de sentencia, eximentes de responsabilidad penal, estado de necesidad, valoración probatoria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7266-800isoiramus
 
-Sin desconocer que las notas de la oficiosidad se encuentran acentuadas en las disposiciones del "Reglamento de Gestión de la Prueba - Proceso por Audiencias Fuero Civil y Comercial" -Ac. Gral. N° 18/18 del 19/06/2018-, tal como por ejemplo lo...
+Resulta ajustada a derecho la sentencia del tribunal de juicio que absolvió a la imputada al considerar configurada la causal prevista en el art. 34 inc. 2 del Código Penal, cuando de la prueba producida en el debate surge que su accionar se...
+
+---
+
+## Estupefacientes, código penal, sentencia absolutoria, violencia de género, perspectiva de género, grupos vulnerables, comercialización ilegal de estupefacientes, deberes del juez, derechos de la mujer, revocación de sentencia, eximentes de responsabilidad penal, estado de necesidad, procedencia del recurso, apreciación de la prueba, sentencia arbitraria
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086628
+- **Caratula:** A. M. c/ s/ Comercio de Estupefacientes s/Impugnación extraordinaria
+- **Fecha:** 2025-06-25
+- **Provincia:** Entre Ríos
+- **Materia:** PENAL
+- **Descriptores:** estupefacientes, código penal, sentencia absolutoria, violencia de género, perspectiva de género, grupos vulnerables, comercialización ilegal de estupefacientes, deberes del juez, derechos humanos de la mujer, revocación de sentencia, eximentes de responsabilidad penal, estado de necesidad, procedencia del recurso, valoración probatoria, sentencia arbitraria, derechos de la mujer
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8266-800isoiramus
+
+Corresponde hacer lugar al recurso de impugnación extraordinaria interpuesto por la defensa cuando la sentencia de la Cámara de Casación que revocó la absolución dictada por el tribunal de juicio prescinde de efectuar una crítica concreta, completa...
+
+---
+
+## Estupefacientes, código penal, sentencia absolutoria, violencia de género, perspectiva de género, grupos vulnerables, comercialización ilegal de estupefacientes, control de convencionalidad, deberes del juez, obligaciones internacionales, derechos de la mujer, revocación de sentencia, eximentes de responsabilidad penal
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086625
+- **Caratula:** A. M. c/ s/ Comercio de Estupefacientes s/Impugnación extraordinaria
+- **Fecha:** 2025-06-25
+- **Provincia:** Entre Ríos
+- **Materia:** DERECHOS HUMANOS-PENAL
+- **Descriptores:** estupefacientes, código penal, sentencia absolutoria, violencia de género, perspectiva de género, grupos vulnerables, comercialización ilegal de estupefacientes, control de convencionalidad, deberes del juez, obligaciones internacionales, derechos humanos de la mujer, revocación de sentencia, eximentes de responsabilidad penal
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5266-800isoiramus
+
+La imputada había sido acusada como autora del delito de comercialización de estupefacientes en dosis fraccionadas al consumidor (art. 5 inc. c del Régimen Penal de estupefacientes regulado por la 23.737) y que el Tribunal de Juicio dispuso su...
 
 ---
 
@@ -6924,22 +6924,6 @@ Sin desconocer que las notas de la oficiosidad se encuentran acentuadas en las d
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0216-800isoiramus
 
 El análisis sobre la concurrencia de los presupuestos habilitantes para la concesión de toda medida cautelar, debe ser desarrollado y fundado a fin de evitar incurrir en arbitrariedad, resguardando en todo momento el debido proceso adjetivo y en...
-
----
-
-## Medidas cautelares, fundamentación de la resolución, efecto devolutivo, medida de no innovar
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086121
-- **Caratula:** Cardozo, Teresita María Fabiana c/ Chevrolet Sociedad Anónima de ahorro para fines determinados s. sumarisimo (Civil) s/ incidente legajo apelación efecto devolutivo
-- **Fecha:** 2025-06-24
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** medidas cautelares, fundamentación de la resolución, efecto devolutivo, medida de no innovar
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1216-800isoiramus
-
-La prohibición de innovar resulta inadmisible cuando tiende a suspender el trámite de otro proceso o a impedir el cumplimiento de una resolución dictada en este. Tal cautelar no puede interferir en otro proceso distinto a aquel en que se la solicitó...
 
 ---
 
@@ -6991,6 +6975,22 @@ En el marco de un proceso en el que la discusión involucra un contrato de plan 
 
 ---
 
+## Medidas cautelares, fundamentación de la resolución, efecto devolutivo, medida de no innovar
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086121
+- **Caratula:** Cardozo, Teresita María Fabiana c/ Chevrolet Sociedad Anónima de ahorro para fines determinados s. sumarisimo (Civil) s/ incidente legajo apelación efecto devolutivo
+- **Fecha:** 2025-06-24
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** medidas cautelares, fundamentación de la resolución, efecto devolutivo, medida de no innovar
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1216-800isoiramus
+
+La prohibición de innovar resulta inadmisible cuando tiende a suspender el trámite de otro proceso o a impedir el cumplimiento de una resolución dictada en este. Tal cautelar no puede interferir en otro proceso distinto a aquel en que se la solicitó...
+
+---
+
 ## Derecho procesal, demanda, rechazo in límine, procedencia del recurso
 
 - **Tipo:** Jurisprudencia
@@ -7011,22 +7011,6 @@ La posibilidad judicial de disponer el rechazo "in limine" de la demanda no pued
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086118
-- **Caratula:** Z., D. J. c/ Sucesores de E., M. A. y otros s/ ordinario separación de bienes (conexidad: z., d. j. s/ beneficio de litigar sin gastos
-- **Fecha:** 2025-06-19
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** Derecho procesal, demanda, rechazo in límine, procedencia del recurso
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8116-800isoiramus
-
-A raíz de lo normado por los arts. 1, 2, 3 y 706 del CCC, y arts. 1, 3 y 13 inc.3 de la LPF, no resultan admisibles respuestas jurisdiccionales que impliquen un "acertijo" para quien pretende instar un proceso judicial, tal como lo trasluce la...
-
----
-
-## Derecho procesal, demanda, rechazo in límine, procedencia del recurso
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0086116
 - **Caratula:** Z., D. J. c/ Sucesores de E., M. A. y otros s/ ordinario separación de bienes (conexidad: z., d. j. s/ beneficio de litigar sin gastos
 - **Fecha:** 2025-06-19
@@ -7036,6 +7020,22 @@ A raíz de lo normado por los arts. 1, 2, 3 y 706 del CCC, y arts. 1, 3 y 13 inc
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6116-800isoiramus
 
 El rechazo "in limine" de la demanda es una alternativa reservada para casos extremos, que debe ser precedida del previo fracaso del intento de reencausamiento efectuado por el juez frente a los defectos en la proposición advertidos en esa etapa...
+
+---
+
+## Derecho procesal, demanda, rechazo in límine, procedencia del recurso
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086118
+- **Caratula:** Z., D. J. c/ Sucesores de E., M. A. y otros s/ ordinario separación de bienes (conexidad: z., d. j. s/ beneficio de litigar sin gastos
+- **Fecha:** 2025-06-19
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** Derecho procesal, demanda, rechazo in límine, procedencia del recurso
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8116-800isoiramus
+
+A raíz de lo normado por los arts. 1, 2, 3 y 706 del CCC, y arts. 1, 3 y 13 inc.3 de la LPF, no resultan admisibles respuestas jurisdiccionales que impliquen un "acertijo" para quien pretende instar un proceso judicial, tal como lo trasluce la...
 
 ---
 
@@ -7071,22 +7071,6 @@ En materia de alimentos a los hijos, las implicaciones que derivan de la respons
 
 ---
 
-## Competencia de familia, estado de adoptabilidad, familia de origen
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086094
-- **Caratula:** M., B. R. c/ s/ declaración judicial de situación de adoptabilidad
-- **Fecha:** 2025-06-13
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** competencia de familia, estado de adoptabilidad, familia de origen
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4906-800isoiramus
-
-Si la sentencia que declara la situación de adoptabilidad del niño, a la par, dispone medidas para preservar los vínculos fraternos del niño con sus hermanos, ordenando al RUAER la remisión de legajos de personas aspirantes a adopción que se...
-
----
-
 ## Daños y perjuicios, responsabilidad civil, conducta de las partes
 
 - **Tipo:** Jurisprudencia
@@ -7119,19 +7103,19 @@ Si el demandado omite probar simplemente porque no quiere y en cambio desea ocul
 
 ---
 
-## Daños y perjuicios, accidente de tránsito, daño moral
+## Competencia de familia, estado de adoptabilidad, familia de origen
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086104
-- **Caratula:** Caminos, Pedro Marciano c/ Romero, Gustavo Alberto y otros s/ ordinario daños y perjuicios
-- **Fecha:** 2025-06-12
+- **Numero:** I0086094
+- **Caratula:** M., B. R. c/ s/ declaración judicial de situación de adoptabilidad
+- **Fecha:** 2025-06-13
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** daños y perjuicios, accidente de tránsito, daño moral
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4016-800isoiramus
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** competencia de familia, estado de adoptabilidad, familia de origen
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4906-800isoiramus
 
-La exclusiva existencia de un daño material ocasionado al vehículo, utilizado como medio de movilidad cotidiana para el desempeño laboral del accionante y que generó su indisponibilidad a los fines de su reparación, las incomodidades y malestar...
+Si la sentencia que declara la situación de adoptabilidad del niño, a la par, dispone medidas para preservar los vínculos fraternos del niño con sus hermanos, ordenando al RUAER la remisión de legajos de personas aspirantes a adopción que se...
 
 ---
 
@@ -7167,6 +7151,22 @@ Aun cuando el accidente de tránsito no arroje lesiones de índole psicofísicas
 
 ---
 
+## Daños y perjuicios, accidente de tránsito, daño moral
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086104
+- **Caratula:** Caminos, Pedro Marciano c/ Romero, Gustavo Alberto y otros s/ ordinario daños y perjuicios
+- **Fecha:** 2025-06-12
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** daños y perjuicios, accidente de tránsito, daño moral
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4016-800isoiramus
+
+La exclusiva existencia de un daño material ocasionado al vehículo, utilizado como medio de movilidad cotidiana para el desempeño laboral del accionante y que generó su indisponibilidad a los fines de su reparación, las incomodidades y malestar...
+
+---
+
 ## Honorarios, homologación del acuerdo
 
 - **Tipo:** Jurisprudencia
@@ -7180,6 +7180,22 @@ Aun cuando el accidente de tránsito no arroje lesiones de índole psicofísicas
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5316-800isoiramus
 
 La reducción prevista en el art. 90 LA solo es de aplicación cuando el proceso tramitó íntegramente como de homologación de convenio.
+
+---
+
+## Daños y perjuicios, accidente de tránsito, acumulación de acciones, responsabilidad contractual, responsabilidad extracontractual
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086108
+- **Caratula:** Hornus y Cía S.A c/ Otero, Martín Román y otros s/ ordinario daños y perjuicios
+- **Fecha:** 2025-06-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** daños y perjuicios, accidente de tránsito, acumulación de acciones, responsabilidad contractual, responsabilidad extracontractual
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8016-800isoiramus
+
+Si con motivo del accidente de tránsito se acumularon pretensiones de modo condicional contra las aseguradoras, una por destrucción total contra la aseguradora del vehículo embestido y la otra en base a la responsabilidad extracontractual contra la...
 
 ---
 
@@ -7212,22 +7228,6 @@ En el proceso civil no se investiga, sino que se efectúan afirmaciones de postu
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9016-800isoiramus
 
 Cuando la demanda parece diferenciar al conductor del rodado al que se imputó la responsabilidad civil por el hecho dañoso y a sus titulares registrales, respecto de la tercera citada en garantía por el seguro obligatorio de daños contra terceros...
-
----
-
-## Daños y perjuicios, accidente de tránsito, acumulación de acciones, responsabilidad contractual, responsabilidad extracontractual
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086108
-- **Caratula:** Hornus y Cía S.A c/ Otero, Martín Román y otros s/ ordinario daños y perjuicios
-- **Fecha:** 2025-06-09
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** daños y perjuicios, accidente de tránsito, acumulación de acciones, responsabilidad contractual, responsabilidad extracontractual
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8016-800isoiramus
-
-Si con motivo del accidente de tránsito se acumularon pretensiones de modo condicional contra las aseguradoras, una por destrucción total contra la aseguradora del vehículo embestido y la otra en base a la responsabilidad extracontractual contra la...
 
 ---
 
@@ -7279,6 +7279,22 @@ Lo decidido de manera oral por el Juez impone que la apelación se dedujese bajo
 
 ---
 
+## Derecho procesal, resoluciones inapelables, cuestiones de hecho y prueba, excepciones procesales
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086130
+- **Caratula:** Bara, Fabio Gabriel c/ Cooperativa Agricola Mixta La Protectora Limitada s/ ordinario daños y perjuicios
+- **Fecha:** 2025-06-04
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** Derecho procesal, resoluciones inapelables, cuestiones de hecho y prueba, excepciones procesales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0316-800isoiramus
+
+Si bien el art. 365 del CPCCER prevé como regla la inapelabilidad sobre las cuestiones relativas a la producción, denegación y sustanciación de las pruebas, dicha limitación no es absoluta, pues escapan a dicha prohibición los recursos que pongan en...
+
+---
+
 ## Prueba testimonial, ausencias justificadas, solicitud de audiencia
 
 - **Tipo:** Jurisprudencia
@@ -7295,19 +7311,115 @@ Si durante los primeros minutos de la audiencia de vista de la causa se alegó l
 
 ---
 
-## Derecho procesal, resoluciones inapelables, cuestiones de hecho y prueba, excepciones procesales
+## Derechos del consumidor, defensa del consumidor, prestación de servicios
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086130
-- **Caratula:** Bara, Fabio Gabriel c/ Cooperativa Agricola Mixta La Protectora Limitada s/ ordinario daños y perjuicios
-- **Fecha:** 2025-06-04
+- **Numero:** I0086097
+- **Caratula:** Sciutto, Paula c/ Amx Argentina S.A. (Claro) s/ sumarisimo
+- **Fecha:** 2025-06-02
 - **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** Derecho procesal, resoluciones inapelables, cuestiones de hecho y prueba, excepciones procesales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0316-800isoiramus
+- **Materia:** COMERCIAL-LABORAL
+- **Descriptores:** derechos del consumidor, defensa del consumidor, prestación de servicios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7906-800isoiramus
 
-Si bien el art. 365 del CPCCER prevé como regla la inapelabilidad sobre las cuestiones relativas a la producción, denegación y sustanciación de las pruebas, dicha limitación no es absoluta, pues escapan a dicha prohibición los recursos que pongan en...
+Según el art. 19 de la LDC, quienes presten servicios de cualquier naturaleza están obligados a respetar los términos, plazos, condiciones, modalidades, reservas y demás circunstancias conforme a las cuales hayan sido ofrecidos, publicitados o...
+
+---
+
+## Derechos del consumidor, defensa del consumidor, prestación de servicios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086101
+- **Caratula:** Sciutto, Paula c/ Amx Argentina S.A. (Claro) s/ sumarisimo
+- **Fecha:** 2025-06-02
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL-LABORAL
+- **Descriptores:** derechos del consumidor, defensa del consumidor, prestación de servicios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1016-800isoiramus
+
+Quien asume la comercialización de productos y servicios, debe al mismo tiempo garantizar al comprador que podrá acceder a un servicio técnico adecuado durante un lapso acorde con la duración previsible de uso del bien. Esta obligación alcanza no...
+
+---
+
+## Derechos del consumidor, defensa del consumidor, prestación de servicios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086102
+- **Caratula:** Sciutto, Paula c/ Amx Argentina S.A. (Claro) s/ sumarisimo
+- **Fecha:** 2025-06-02
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL-LABORAL
+- **Descriptores:** derechos del consumidor, defensa del consumidor, prestación de servicios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2016-800isoiramus
+
+Acreditada la demora en la reparación del producto adquirido -en el caso, un equipo de telefonía celular- se encuentra justificado el reconocimiento del daño no patrimonial, pues es acertado inferir que el reclamante debió haber visto alterado...
+
+---
+
+## Derecho civil, prescripción adquisitiva, herederos forzosos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086114
+- **Caratula:** Seliman, María del Carmen c/ Seliman, Alberto y/o sus herederos y sucesores y/o quien o quienes se consideren con derecho sobre el inmueble s/ usucapion
+- **Fecha:** 2025-06-02
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** Derecho civil, prescripción adquisitiva, herederos forzosos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4116-800isoiramus
+
+En los juicios de usucapión, es insuficiente como medio de prueba el domiciliarse en el inmueble que se pretende usucapir, ya que una cosa es "estar" en el inmueble, y otra es sentirse y comportarse como dueño sin reconocer en otro la propiedad,...
+
+---
+
+## Derechos del consumidor, defensa del consumidor, prestación de servicios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086100
+- **Caratula:** Sciutto, Paula c/ Amx Argentina S.A. (Claro) s/ sumarisimo
+- **Fecha:** 2025-06-02
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL-LABORAL
+- **Descriptores:** derechos del consumidor, defensa del consumidor, prestación de servicios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0016-800isoiramus
+
+Según indica el art. 12 de la LDC, fabricantes, vendedores e importadores de cosas muebles no consumibles "deben asegurar un servicio técnico adecuado y el suministro de partes y repuestos". De acuerdo a ello, el proveedor debe proporcionar los...
+
+---
+
+## Derechos del consumidor, defensa del consumidor, prestación de servicios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086098
+- **Caratula:** Sciutto, Paula c/ Amx Argentina S.A. (Claro) s/ sumarisimo
+- **Fecha:** 2025-06-02
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL-LABORAL
+- **Descriptores:** derechos del consumidor, defensa del consumidor, prestación de servicios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8906-800isoiramus
+
+El deber de información previsto en el art. 4 de la LDC se orienta fundamentalmente al discernimiento del consumidor o usuario, y tiene incidencia en la confección del presupuesto del prestador de servicios que efectuará la reparación, cuyo...
+
+---
+
+## Derecho civil, prescripción adquisitiva, herederos forzosos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086113
+- **Caratula:** Seliman, María del Carmen c/ Seliman, Alberto y/o sus herederos y sucesores y/o quien o quienes se consideren con derecho sobre el inmueble s/ usucapion
+- **Fecha:** 2025-06-02
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** Derecho civil, prescripción adquisitiva, herederos forzosos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3116-800isoiramus
+
+Si el usucapiente es heredero forzoso del poseedor, resulta relevante el dato del momento en que el accionante comenzó a poseer a título de dueño, y exhibió su sublevación ante los restantes coherederos, y así invocar si se cumplió el plazo de...
 
 ---
 
@@ -7331,38 +7443,6 @@ Para que pueda considerarse que uno de los comuneros ha comenzado a poseer en no
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086097
-- **Caratula:** Sciutto, Paula c/ Amx Argentina S.A. (Claro) s/ sumarisimo
-- **Fecha:** 2025-06-02
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL-LABORAL
-- **Descriptores:** derechos del consumidor, defensa del consumidor, prestación de servicios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7906-800isoiramus
-
-Según el art. 19 de la LDC, quienes presten servicios de cualquier naturaleza están obligados a respetar los términos, plazos, condiciones, modalidades, reservas y demás circunstancias conforme a las cuales hayan sido ofrecidos, publicitados o...
-
----
-
-## Derecho civil, prescripción adquisitiva, herederos forzosos
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086113
-- **Caratula:** Seliman, María del Carmen c/ Seliman, Alberto y/o sus herederos y sucesores y/o quien o quienes se consideren con derecho sobre el inmueble s/ usucapion
-- **Fecha:** 2025-06-02
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** Derecho civil, prescripción adquisitiva, herederos forzosos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3116-800isoiramus
-
-Si el usucapiente es heredero forzoso del poseedor, resulta relevante el dato del momento en que el accionante comenzó a poseer a título de dueño, y exhibió su sublevación ante los restantes coherederos, y así invocar si se cumplió el plazo de...
-
----
-
-## Derechos del consumidor, defensa del consumidor, prestación de servicios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0086099
 - **Caratula:** Sciutto, Paula c/ Amx Argentina S.A. (Claro) s/ sumarisimo
 - **Fecha:** 2025-06-02
@@ -7372,38 +7452,6 @@ Si el usucapiente es heredero forzoso del poseedor, resulta relevante el dato de
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9906-800isoiramus
 
 Si la accionada no cumplió con el deber previsto en el art. 21 inc. e) de la LDC, esto es "el tiempo en que se realizará el trabajo", un parámetro comparativo a tener en consideración es el establecido por la Ley N.° 5672, llamada "Ley de Servicio...
-
----
-
-## Derechos del consumidor, defensa del consumidor, prestación de servicios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086102
-- **Caratula:** Sciutto, Paula c/ Amx Argentina S.A. (Claro) s/ sumarisimo
-- **Fecha:** 2025-06-02
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL-LABORAL
-- **Descriptores:** derechos del consumidor, defensa del consumidor, prestación de servicios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2016-800isoiramus
-
-Acreditada la demora en la reparación del producto adquirido -en el caso, un equipo de telefonía celular- se encuentra justificado el reconocimiento del daño no patrimonial, pues es acertado inferir que el reclamante debió haber visto alterado...
-
----
-
-## Derechos del consumidor, defensa del consumidor, prestación de servicios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086100
-- **Caratula:** Sciutto, Paula c/ Amx Argentina S.A. (Claro) s/ sumarisimo
-- **Fecha:** 2025-06-02
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL-LABORAL
-- **Descriptores:** derechos del consumidor, defensa del consumidor, prestación de servicios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0016-800isoiramus
-
-Según indica el art. 12 de la LDC, fabricantes, vendedores e importadores de cosas muebles no consumibles "deben asegurar un servicio técnico adecuado y el suministro de partes y repuestos". De acuerdo a ello, el proveedor debe proporcionar los...
 
 ---
 
@@ -7423,54 +7471,6 @@ Todo lo que el causante poseía, sea a título de dueño o de mero poseedor, se 
 
 ---
 
-## Derechos del consumidor, defensa del consumidor, prestación de servicios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086098
-- **Caratula:** Sciutto, Paula c/ Amx Argentina S.A. (Claro) s/ sumarisimo
-- **Fecha:** 2025-06-02
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL-LABORAL
-- **Descriptores:** derechos del consumidor, defensa del consumidor, prestación de servicios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8906-800isoiramus
-
-El deber de información previsto en el art. 4 de la LDC se orienta fundamentalmente al discernimiento del consumidor o usuario, y tiene incidencia en la confección del presupuesto del prestador de servicios que efectuará la reparación, cuyo...
-
----
-
-## Derechos del consumidor, defensa del consumidor, prestación de servicios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086101
-- **Caratula:** Sciutto, Paula c/ Amx Argentina S.A. (Claro) s/ sumarisimo
-- **Fecha:** 2025-06-02
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL-LABORAL
-- **Descriptores:** derechos del consumidor, defensa del consumidor, prestación de servicios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1016-800isoiramus
-
-Quien asume la comercialización de productos y servicios, debe al mismo tiempo garantizar al comprador que podrá acceder a un servicio técnico adecuado durante un lapso acorde con la duración previsible de uso del bien. Esta obligación alcanza no...
-
----
-
-## Derecho civil, prescripción adquisitiva, herederos forzosos
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086114
-- **Caratula:** Seliman, María del Carmen c/ Seliman, Alberto y/o sus herederos y sucesores y/o quien o quienes se consideren con derecho sobre el inmueble s/ usucapion
-- **Fecha:** 2025-06-02
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** Derecho civil, prescripción adquisitiva, herederos forzosos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4116-800isoiramus
-
-En los juicios de usucapión, es insuficiente como medio de prueba el domiciliarse en el inmueble que se pretende usucapir, ya que una cosa es "estar" en el inmueble, y otra es sentirse y comportarse como dueño sin reconocer en otro la propiedad,...
-
----
-
 ## Apreciación de la prueba, prueba pericial, sentencia
 
 - **Tipo:** Jurisprudencia
@@ -7487,6 +7487,22 @@ Si el estudio pericial -en el caso, respecto de una labor de tipo accidentológi
 
 ---
 
+## Liquidación judicial, honorarios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086169
+- **Caratula:** Gioioso, Javier Carlos c/ Gioioso, María Dolores y otra s/ incidente (de pago)
+- **Fecha:** 2025-05-30
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** liquidación judicial, honorarios profesionales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9616-800isoiramus
+
+La ausencia de tempestividad en el planteo relacionado con la aplicación de intereses en la planilla de liquidación de honorarios no es un impedimento para la consideración de su objeción, dada la expresa previsión del art. 163 inc.1° CPCC, y en...
+
+---
+
 ## Acción de amparo, obras sociales
 
 - **Tipo:** Jurisprudencia
@@ -7500,6 +7516,38 @@ Si el estudio pericial -en el caso, respecto de una labor de tipo accidentológi
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9865-800isoiramus
 
 Si la obra social al solicitar el rechazo del amparo de salud articulado a favor de una persona menor de edad, alega como argumento defensivo que estaba autorizada la prestación médica requerida, pero de la propia documental por ella aportada surge...
+
+---
+
+## Apreciación de la prueba, prueba pericial, sentencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086167
+- **Caratula:** Patt, Ofelia y otro c/ Cergneux, Carlos Cesar y otros s/ ordinario daños y perjuicios
+- **Fecha:** 2025-05-30
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** apreciación de la prueba, prueba pericial, sentencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7616-800isoiramus
+
+Si las referencias en las que el perito accidentológico sustenta su teoría no fueron relevados por él ni por personal policial que haya actuado en el momento, no se está ante un válido análisis de la información recopilada para la reconstrucción de...
+
+---
+
+## Alimentos, derechos y obligaciones de los padres, acción de reintegro, abuelos, subsidiariedad penal
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086137
+- **Caratula:** F., D. E. c/ M., M. D. L. A. s/ incidente reducción cuota alimentaria
+- **Fecha:** 2025-05-30
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PENAL
+- **Descriptores:** alimentos, derechos y obligaciones de los padres, acción de reintegro, abuelos, subsidiaridad
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7316-800isoiramus
+
+El relevo o disminución de las obligaciones de los abuelos paternos como obligados subsidiarios, depende de la posibilidad real de asegurar el cumplimiento del progenitor como obligado principal. En base a ello, si el progenitor dejó de pagarle a la...
 
 ---
 
@@ -7535,67 +7583,19 @@ Las normas procesales no otorgan al dictamen pericial el carácter de prueba leg
 
 ---
 
-## Alimentos, derechos y obligaciones de los padres, acción de reintegro, abuelos, subsidiariedad penal
+## Privación de la responsabilidad parental, abandono de los hijos, derechos y obligaciones de los padres
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086137
-- **Caratula:** F., D. E. c/ M., M. D. L. A. s/ incidente reducción cuota alimentaria
-- **Fecha:** 2025-05-30
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PENAL
-- **Descriptores:** alimentos, derechos y obligaciones de los padres, acción de reintegro, abuelos, subsidiaridad
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7316-800isoiramus
-
-El relevo o disminución de las obligaciones de los abuelos paternos como obligados subsidiarios, depende de la posibilidad real de asegurar el cumplimiento del progenitor como obligado principal. En base a ello, si el progenitor dejó de pagarle a la...
-
----
-
-## Liquidación judicial, honorarios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086169
-- **Caratula:** Gioioso, Javier Carlos c/ Gioioso, María Dolores y otra s/ incidente (de pago)
-- **Fecha:** 2025-05-30
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** liquidación judicial, honorarios profesionales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9616-800isoiramus
-
-La ausencia de tempestividad en el planteo relacionado con la aplicación de intereses en la planilla de liquidación de honorarios no es un impedimento para la consideración de su objeción, dada la expresa previsión del art. 163 inc.1° CPCC, y en...
-
----
-
-## Apreciación de la prueba, prueba pericial, sentencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086167
-- **Caratula:** Patt, Ofelia y otro c/ Cergneux, Carlos Cesar y otros s/ ordinario daños y perjuicios
-- **Fecha:** 2025-05-30
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** apreciación de la prueba, prueba pericial, sentencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7616-800isoiramus
-
-Si las referencias en las que el perito accidentológico sustenta su teoría no fueron relevados por él ni por personal policial que haya actuado en el momento, no se está ante un válido análisis de la información recopilada para la reconstrucción de...
-
----
-
-## Sucesiones, administrador de la herencia, remoción del administrador de la herencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086147
-- **Caratula:** Taffarel, Luis María - sucesorio ab intestato c/ s/ incidente de remoción de administrador
+- **Numero:** I0086136
+- **Caratula:** M., L. M. c/ F., H. F. s/ privación de responsabilidad parental
 - **Fecha:** 2025-05-29
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** sucesiones, administrador de la herencia, remoción del administrador de la herencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7416-800isoiramus
+- **Descriptores:** privación de la responsabilidad parental, abandono de los hijos, derechos y obligaciones de los padres
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6316-800isoiramus
 
-Una mera falta de rendición de cuentas o una rendición incompleta pero perfectible, no puede por sí llevar a la remoción del administrador, más aún si no se constata una actuación de mala fe. Si durante un largo tiempo, la mayoría de los herederos...
+La causal de privación de la responsabilidad parental por abandono del hijo (art. 700 inc. b)) está prevista como una sanción de tipo subjetivo y se configura cuando uno de los progenitores abdica, total, voluntaria e injustificadamente de los...
 
 ---
 
@@ -7615,19 +7615,35 @@ La falta de pago de un anticipo del impuesto inmobiliario y automotor que no rep
 
 ---
 
-## Privación de la responsabilidad parental, abandono de los hijos, derechos y obligaciones de los padres
+## Sucesiones, administrador de la herencia, remoción del administrador de la herencia
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086136
-- **Caratula:** M., L. M. c/ F., H. F. s/ privación de responsabilidad parental
+- **Numero:** I0086146
+- **Caratula:** Taffarel, Luis María - sucesorio ab intestato c/ s/ incidente de remoción de administrador
 - **Fecha:** 2025-05-29
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** privación de la responsabilidad parental, abandono de los hijos, derechos y obligaciones de los padres
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6316-800isoiramus
+- **Descriptores:** sucesiones, administrador de la herencia, remoción del administrador de la herencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6416-800isoiramus
 
-La causal de privación de la responsabilidad parental por abandono del hijo (art. 700 inc. b)) está prevista como una sanción de tipo subjetivo y se configura cuando uno de los progenitores abdica, total, voluntaria e injustificadamente de los...
+El "mal desempeño del cargo" previsto por el art. 743 CPCC y el art. 2351 CCC, requiere la necesaria existencia de motivaciones justificadas que coloquen en serio riesgo el destino final de los bienes que se le han confiado al administrador a los...
+
+---
+
+## Sucesiones, administrador de la herencia, remoción del administrador de la herencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086148
+- **Caratula:** Taffarel, Luis María - sucesorio ab intestato c/ s/ incidente de remoción de administrador
+- **Fecha:** 2025-05-29
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** sucesiones, administrador de la herencia, remoción del administrador de la herencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8416-800isoiramus
+
+Si bien el incumplimiento al deber de rendir cuentas que impone la ley es una causal de remoción propia del administrador, ésta requiere de reclamación previa e intimación bajo dicho apercibimiento.
 
 ---
 
@@ -7651,15 +7667,15 @@ El pedido de remoción del administrador no escapa a las prescripciones del art.
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086148
+- **Numero:** I0086147
 - **Caratula:** Taffarel, Luis María - sucesorio ab intestato c/ s/ incidente de remoción de administrador
 - **Fecha:** 2025-05-29
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
 - **Descriptores:** sucesiones, administrador de la herencia, remoción del administrador de la herencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8416-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7416-800isoiramus
 
-Si bien el incumplimiento al deber de rendir cuentas que impone la ley es una causal de remoción propia del administrador, ésta requiere de reclamación previa e intimación bajo dicho apercibimiento.
+Una mera falta de rendición de cuentas o una rendición incompleta pero perfectible, no puede por sí llevar a la remoción del administrador, más aún si no se constata una actuación de mala fe. Si durante un largo tiempo, la mayoría de los herederos...
 
 ---
 
@@ -7676,22 +7692,6 @@ Si bien el incumplimiento al deber de rendir cuentas que impone la ley es una ca
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0716-800isoiramus
 
 Si la obra social no muestra haber cumplido ni demarca de modo cierto el tiempo en que cumplirá con la obligación que reconoció estaba a su cargo, se encuentra configurada una lesión a los derechos fundamentales de la amparista, que converge de modo...
-
----
-
-## Sucesiones, administrador de la herencia, remoción del administrador de la herencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086146
-- **Caratula:** Taffarel, Luis María - sucesorio ab intestato c/ s/ incidente de remoción de administrador
-- **Fecha:** 2025-05-29
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** sucesiones, administrador de la herencia, remoción del administrador de la herencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6416-800isoiramus
-
-El "mal desempeño del cargo" previsto por el art. 743 CPCC y el art. 2351 CCC, requiere la necesaria existencia de motivaciones justificadas que coloquen en serio riesgo el destino final de los bienes que se le han confiado al administrador a los...
 
 ---
 
@@ -7779,22 +7779,6 @@ Si la cuota ordinaria de alimentos se fijó a valores actuales a la fecha del fa
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086152
-- **Caratula:** Lando, Jorge c/ Godoy, Martin Ariel s/ ordinario (acción de exclusión de socio y remoción de gerente)
-- **Fecha:** 2025-05-16
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** sociedades comerciales, exclusión de socio, calificación de conducta
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2516-800isoiramus
-
-El ejercicio de la acción para hacer valer el derecho de exclusión de socios -art. 91 LGS- está sujeto a un plazo breve de caducidad que extingue el derecho no ejercido -art. 2566 CCC-, por lo que, acusada, es la parte interesada, la que debe alegar...
-
----
-
-## Sociedades comerciales, exclusión de socio, calificación de conducta
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0086151
 - **Caratula:** Lando, Jorge c/ Godoy, Martin Ariel s/ ordinario (acción de exclusión de socio y remoción de gerente)
 - **Fecha:** 2025-05-16
@@ -7804,6 +7788,22 @@ El ejercicio de la acción para hacer valer el derecho de exclusión de socios -
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1516-800isoiramus
 
 El plazo establecido en el tercer párrafo del art. 91 LGS -caducidad del derecho de la acción de exclusión de socio-, no puede implicar que la sociedad resulte impotente ante la reiteración de conductas, continuadas en el tiempo, incompatibles con...
+
+---
+
+## Sociedades comerciales, exclusión de socio, calificación de conducta
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086152
+- **Caratula:** Lando, Jorge c/ Godoy, Martin Ariel s/ ordinario (acción de exclusión de socio y remoción de gerente)
+- **Fecha:** 2025-05-16
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** sociedades comerciales, exclusión de socio, calificación de conducta
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2516-800isoiramus
+
+El ejercicio de la acción para hacer valer el derecho de exclusión de socios -art. 91 LGS- está sujeto a un plazo breve de caducidad que extingue el derecho no ejercido -art. 2566 CCC-, por lo que, acusada, es la parte interesada, la que debe alegar...
 
 ---
 
@@ -7919,22 +7919,6 @@ La posibilidad de aplicar la morigeración del art. 1255 CCC, exige analizar pre
 
 ---
 
-## Sociedades comerciales, incidente de impugnación, impugnación de decisión asamblearia, interpretación amplia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086161
-- **Caratula:** Baggio, Rufino Pablo c/ R.P.B. S.A. s/ ordinario impugnación de asamblea
-- **Fecha:** 2025-05-12
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL-CIVIL
-- **Descriptores:** sociedades comerciales, incidente de impugnación, impugnación de decisión asamblearia, interpretación amplia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1616-800isoiramus
-
-Los socios de la sociedad comercial, quienes reclamaron intervención voluntaria -art. 87 CPCC-, cuentan con intereses legítimos en relación a la acción de impugnación de las decisiones asamblearias instada, cuyo derecho de defensa y participación en...
-
----
-
 ## Sociedades comerciales, incidente de impugnación, impugnación de decisión asamblearia, legitimación procesal
 
 - **Tipo:** Jurisprudencia
@@ -7948,86 +7932,6 @@ Los socios de la sociedad comercial, quienes reclamaron intervención voluntaria
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5516-800isoiramus
 
 Si los socios poseen la totalidad del capital social, ello no autoriza a suprimir la personalidad jurídica de la sociedad. En el marco de una acción impugnación de la decisión asamblearia (art. 251 LSC), admitir una suerte de legitimación pasiva...
-
----
-
-## Legitimación procesal, interpretación amplia, acciones societarias
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086160
-- **Caratula:** Baggio, Rufino Pablo c/ R.P.B. S.A. s/ ordinario impugnación de asamblea
-- **Fecha:** 2025-05-12
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** legitimación procesal, interpretación amplia, acciones societarias
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0616-800isoiramus
-
-En materia de legitimaciones impera una suerte de "ensanchamiento" de su conceptualización que ha dado lugar a nuevas nociones de legitimación anormal, anómala, extraordinaria y atípica, que alcanzan al ámbito societario, elastizándolas, para dar...
-
----
-
-## Sociedades comerciales, impugnación de decisión asamblearia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086158
-- **Caratula:** Baggio, Rufino Pablo c/ R.P.B. S.A. s/ ordinario impugnación de asamblea
-- **Fecha:** 2025-05-12
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** sociedades comerciales, impugnación de decisión asamblearia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8516-800isoiramus
-
-Como lo refiere el art. 254 de LGS, la responsabilidad de los accionistas surgiría como hipótesis una vez declarada nulas las resoluciones impugnadas y no antes, con lo cual no se puede fundar en esa disposición la participación directa de los...
-
----
-
-## Legitimación procesal, interpretación de la ley
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086159
-- **Caratula:** Baggio, Rufino Pablo c/ R.P.B. S.A. s/ ordinario impugnación de asamblea
-- **Fecha:** 2025-05-12
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** legitimación procesal, interpretación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9516-800isoiramus
-
-Las disposiciones que puedan limitar la legitimación procesal deben ser objeto de interpretación restrictiva, por encontrarse en juego la defensa en juicio y con ello la tutela judicial efectiva que exige extremar las posibilidades de interpretación...
-
----
-
-## Sociedades comerciales, incidente de impugnación, impugnación de decisión asamblearia, interpretación amplia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086162
-- **Caratula:** Baggio, Rufino Pablo c/ R.P.B. S.A. s/ ordinario impugnación de asamblea
-- **Fecha:** 2025-05-12
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL-CIVIL
-- **Descriptores:** sociedades comerciales, incidente de impugnación, impugnación de decisión asamblearia, interpretación amplia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2616-800isoiramus
-
-Aunque no lo exprese el art. 251 LGS, los socios desplazados de la administración pueden conservar legitimación residual, siendo que además conformaron la mayoría de la asamblea impugnada, sin que pueda pensarse que el administrador que los desplazó...
-
----
-
-## Sociedades comerciales, impugnación de decisión asamblearia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086157
-- **Caratula:** Baggio, Rufino Pablo c/ R.P.B. S.A. s/ ordinario impugnación de asamblea
-- **Fecha:** 2025-05-12
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** sociedades comerciales, impugnación de decisión asamblearia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7516-800isoiramus
-
-En el marco de una acción de nulidad de decisiones asamblearias (art. 251 LSC), resulta incorrecto otorgar intervención a los socios de la sociedad comercial, si éstos no solicitaron intervenir en algún carácter en este proceso, sea como parte de un...
 
 ---
 
@@ -8063,6 +7967,150 @@ La representación residual, además de no estar contemplada ni en la normativa 
 
 ---
 
+## Sociedades comerciales, impugnación de decisión asamblearia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086157
+- **Caratula:** Baggio, Rufino Pablo c/ R.P.B. S.A. s/ ordinario impugnación de asamblea
+- **Fecha:** 2025-05-12
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** sociedades comerciales, impugnación de decisión asamblearia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7516-800isoiramus
+
+En el marco de una acción de nulidad de decisiones asamblearias (art. 251 LSC), resulta incorrecto otorgar intervención a los socios de la sociedad comercial, si éstos no solicitaron intervenir en algún carácter en este proceso, sea como parte de un...
+
+---
+
+## Sociedades comerciales, incidente de impugnación, impugnación de decisión asamblearia, interpretación amplia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086162
+- **Caratula:** Baggio, Rufino Pablo c/ R.P.B. S.A. s/ ordinario impugnación de asamblea
+- **Fecha:** 2025-05-12
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL-CIVIL
+- **Descriptores:** sociedades comerciales, incidente de impugnación, impugnación de decisión asamblearia, interpretación amplia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2616-800isoiramus
+
+Aunque no lo exprese el art. 251 LGS, los socios desplazados de la administración pueden conservar legitimación residual, siendo que además conformaron la mayoría de la asamblea impugnada, sin que pueda pensarse que el administrador que los desplazó...
+
+---
+
+## Legitimación procesal, interpretación de la ley
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086159
+- **Caratula:** Baggio, Rufino Pablo c/ R.P.B. S.A. s/ ordinario impugnación de asamblea
+- **Fecha:** 2025-05-12
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** legitimación procesal, interpretación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9516-800isoiramus
+
+Las disposiciones que puedan limitar la legitimación procesal deben ser objeto de interpretación restrictiva, por encontrarse en juego la defensa en juicio y con ello la tutela judicial efectiva que exige extremar las posibilidades de interpretación...
+
+---
+
+## Legitimación procesal, interpretación amplia, acciones societarias
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086160
+- **Caratula:** Baggio, Rufino Pablo c/ R.P.B. S.A. s/ ordinario impugnación de asamblea
+- **Fecha:** 2025-05-12
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** legitimación procesal, interpretación amplia, acciones societarias
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0616-800isoiramus
+
+En materia de legitimaciones impera una suerte de "ensanchamiento" de su conceptualización que ha dado lugar a nuevas nociones de legitimación anormal, anómala, extraordinaria y atípica, que alcanzan al ámbito societario, elastizándolas, para dar...
+
+---
+
+## Sociedades comerciales, incidente de impugnación, impugnación de decisión asamblearia, interpretación amplia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086161
+- **Caratula:** Baggio, Rufino Pablo c/ R.P.B. S.A. s/ ordinario impugnación de asamblea
+- **Fecha:** 2025-05-12
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL-CIVIL
+- **Descriptores:** sociedades comerciales, incidente de impugnación, impugnación de decisión asamblearia, interpretación amplia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1616-800isoiramus
+
+Los socios de la sociedad comercial, quienes reclamaron intervención voluntaria -art. 87 CPCC-, cuentan con intereses legítimos en relación a la acción de impugnación de las decisiones asamblearias instada, cuyo derecho de defensa y participación en...
+
+---
+
+## Sociedades comerciales, impugnación de decisión asamblearia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086158
+- **Caratula:** Baggio, Rufino Pablo c/ R.P.B. S.A. s/ ordinario impugnación de asamblea
+- **Fecha:** 2025-05-12
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** sociedades comerciales, impugnación de decisión asamblearia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8516-800isoiramus
+
+Como lo refiere el art. 254 de LGS, la responsabilidad de los accionistas surgiría como hipótesis una vez declarada nulas las resoluciones impugnadas y no antes, con lo cual no se puede fundar en esa disposición la participación directa de los...
+
+---
+
+## Educación primaria, educación inclusiva, personas con discapacidad
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085584
+- **Caratula:** Prelat Héctor y Postel Mariana en representación de su hijo L.P. c/ Escuela El Principito y C.G.E. Provincia de Entre Ríos - Dirección Escuelas Privadas s/ Acción de Amparo
+- **Fecha:** 2025-05-07
+- **Provincia:** Entre Ríos
+- **Materia:** EDUCACION
+- **Descriptores:** educación primaria, educación inclusiva, personas con discapacidad
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4855-800isoiramus
+
+El Proyecto Pedagógico Individual (PPI), se construye cuando se requiere flexibilización significativa en los espacios curriculares con el fin de disminuir o eliminar barreras académicas al aprendizaje, interviniendo didácticamente los propósitos de...
+
+---
+
+## Alimentos, trabajadores temporarios, obligación subsidiaria, abuelos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086141
+- **Caratula:** R., V. M. en representación de su hijo menor de edad c/ G., A. A. y otros s/ incidente aumento cuota alimentaria
+- **Fecha:** 2025-05-07
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-LABORAL
+- **Descriptores:** alimentos, trabajadores temporarios, obligación subsidiaria, abuelos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1416-800isoiramus
+
+Aun cuando el progenitor alimentante alegue que puede abonar el 100% de la cuota alimentaria, ningún agravio le causa que la sentencia mantenga la obligación subsidiaria a cargo de los abuelos paternos; subsidiariedad como modo de garantizar que, la...
+
+---
+
+## Alimentos, índices de actualización, índice de precios al consumidor
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086140
+- **Caratula:** R., V. M. en representación de su hijo menor de edad c/ G., A. A. y otros s/ incidente aumento cuota alimentaria
+- **Fecha:** 2025-05-07
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** alimentos, índices de actualización, índice de precios al consumidor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0416-800isoiramus
+
+La cuota alimentaria es una deuda de valor, carácter que surge del contenido que prevé el art. 659 CCC. Su ajuste debe contemplar el deterioro del poder adquisitivo del dinero, siendo la pauta a utilizar el IPC nivel general a nivel nacional...
+
+---
+
 ## Educación inclusiva, educación primaria, personas con discapacidad mental, ENTRE RÍOS, DIRECCIÓN GENERAL DE ESCUELAS, interés superior del niño, revocación de sentencia, establecimientos educacionales privados, prueba de informes
 
 - **Tipo:** Jurisprudencia
@@ -8095,38 +8143,6 @@ La nulidad de la sentencia se encuentra sujeta a la comprobación de una omisió
 
 ---
 
-## Alimentos, viáticos, aplicación de la ley
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086142
-- **Caratula:** O., Y. L. c/ L., L. D. y otro s/ alimentos
-- **Fecha:** 2025-05-07
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-LABORAL
-- **Descriptores:** alimentos, viáticos, aplicación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2416-800isoiramus
-
-El monto resultante de incluir el rubro "viáticos" convierte en insustancial cualquier discusión respecto a si debe o no integrar la base de cálculo del porcentaje convenido, si se tiene en cuenta lo dispuesto por los arts. 646, 648, 658 y 659 del...
-
----
-
-## Alimentos, índices de actualización, índice de precios al consumidor
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086140
-- **Caratula:** R., V. M. en representación de su hijo menor de edad c/ G., A. A. y otros s/ incidente aumento cuota alimentaria
-- **Fecha:** 2025-05-07
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** alimentos, índices de actualización, índice de precios al consumidor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0416-800isoiramus
-
-La cuota alimentaria es una deuda de valor, carácter que surge del contenido que prevé el art. 659 CCC. Su ajuste debe contemplar el deterioro del poder adquisitivo del dinero, siendo la pauta a utilizar el IPC nivel general a nivel nacional...
-
----
-
 ## Ley federal de educación, educación primaria, educación inclusiva, establecimientos educacionales privados, revocación de sentencia
 
 - **Tipo:** Jurisprudencia
@@ -8143,35 +8159,19 @@ La Ley Nacional de Educación 26061 contempla la necesidad pedagógica de promov
 
 ---
 
-## Alimentos, trabajadores temporarios, obligación subsidiaria, abuelos
+## Alimentos, viáticos, aplicación de la ley
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086141
-- **Caratula:** R., V. M. en representación de su hijo menor de edad c/ G., A. A. y otros s/ incidente aumento cuota alimentaria
+- **Numero:** I0086142
+- **Caratula:** O., Y. L. c/ L., L. D. y otro s/ alimentos
 - **Fecha:** 2025-05-07
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-LABORAL
-- **Descriptores:** alimentos, trabajadores temporarios, obligación subsidiaria, abuelos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1416-800isoiramus
+- **Descriptores:** alimentos, viáticos, aplicación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2416-800isoiramus
 
-Aun cuando el progenitor alimentante alegue que puede abonar el 100% de la cuota alimentaria, ningún agravio le causa que la sentencia mantenga la obligación subsidiaria a cargo de los abuelos paternos; subsidiariedad como modo de garantizar que, la...
-
----
-
-## Educación primaria, educación inclusiva, personas con discapacidad
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085584
-- **Caratula:** Prelat Héctor y Postel Mariana en representación de su hijo L.P. c/ Escuela El Principito y C.G.E. Provincia de Entre Ríos - Dirección Escuelas Privadas s/ Acción de Amparo
-- **Fecha:** 2025-05-07
-- **Provincia:** Entre Ríos
-- **Materia:** EDUCACION
-- **Descriptores:** educación primaria, educación inclusiva, personas con discapacidad
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4855-800isoiramus
-
-El Proyecto Pedagógico Individual (PPI), se construye cuando se requiere flexibilización significativa en los espacios curriculares con el fin de disminuir o eliminar barreras académicas al aprendizaje, interviniendo didácticamente los propósitos de...
+El monto resultante de incluir el rubro "viáticos" convierte en insustancial cualquier discusión respecto a si debe o no integrar la base de cálculo del porcentaje convenido, si se tiene en cuenta lo dispuesto por los arts. 646, 648, 658 y 659 del...
 
 ---
 
@@ -8179,15 +8179,15 @@ El Proyecto Pedagógico Individual (PPI), se construye cuando se requiere flexib
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086164
+- **Numero:** I0086165
 - **Caratula:** F., J. C. c/ F., D. C. s/ ordinario daños y perjuicios (Fernández Jalife Constanza s/ beneficio de litigar sin gastos
 - **Fecha:** 2025-05-06
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL-PENAL
 - **Descriptores:** producción de la prueba, prueba documental, proceso penal
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4616-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5616-800isoiramus
 
-Cuando se introduce la causa penal como prueba común, en calidad de prueba trasladada, es necesario compatibilizar los valores y principios jurídicos de seguridad y contradicción asignando eficacia probatoria al expediente judicial penal, aunque...
+Las diligencias existentes en el legajo de investigación fiscal son confeccionadas por funcionarios públicos y, como tales, dichos documentos gozan de plena fe pública hasta tanto sean redargüidos de falsedad.
 
 ---
 
@@ -8211,63 +8211,15 @@ La producción de pruebas realizadas en otro proceso, es susceptible de ser pond
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086165
+- **Numero:** I0086164
 - **Caratula:** F., J. C. c/ F., D. C. s/ ordinario daños y perjuicios (Fernández Jalife Constanza s/ beneficio de litigar sin gastos
 - **Fecha:** 2025-05-06
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL-PENAL
 - **Descriptores:** producción de la prueba, prueba documental, proceso penal
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5616-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4616-800isoiramus
 
-Las diligencias existentes en el legajo de investigación fiscal son confeccionadas por funcionarios públicos y, como tales, dichos documentos gozan de plena fe pública hasta tanto sean redargüidos de falsedad.
-
----
-
-## Asegurador por riesgos del trabajo, Derecho laboral
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085836
-- **Caratula:** Acosta Agustín Alexis c/ Provincia ART S.A. c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** asegurador por riesgos del trabajo, Derecho laboral
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6385-800isoiramus
-
-La Sala participa de de la aplicación de la teoría de la indiferencia de la concausa en el ámbito sistémico, pero solo en casos de duda o cuando el auxiliar no puede pronunciarse sobre la incidencia de factores ajenos al trabajo. En el caso, el...
-
----
-
-## Aplicación de la ley, apreciación de la prueba, pericia médica, dictamen pericial
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085831
-- **Caratula:** Pavoni Sergio Ezequiel c/ La Segunda Aseguradora de Riesgos del Trabajo S.A. c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-30
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** aplicación de la ley, apreciación de la prueba, pericia médica, dictamen pericial
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1385-800isoiramus
-
-La prueba pericial médica es la más idónea y adecuada para determinar el daño y las secuelas de un accidente de trabajo. Para apartarse de las conclusiones periciales, se requieren elementos "no menos convincentes", los cuales no se encentran en el...
-
----
-
-## Asegurador por riesgos del trabajo, fallos de la Corte, aplicación de la ley
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085830
-- **Caratula:** Pavoni Sergio Ezequiel c/ La Segunda Aseguradora de Riesgos del Trabajo S.A. c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, fallos de la Corte, aplicación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0385-800isoiramus
-
-La Sala del Trabajo del STJER en la causa "Crettaz" estableció doctrina de aplicación obligatoria (arts. 284 y 285 del CPCC) para los jueces de instancias inferiores. Dicha doctrina, aplicada al cálculo del IBM conforme al Decreto Nº 669/19, dispuso...
+Cuando se introduce la causa penal como prueba común, en calidad de prueba trasladada, es necesario compatibilizar los valores y principios jurídicos de seguridad y contradicción asignando eficacia probatoria al expediente judicial penal, aunque...
 
 ---
 
@@ -8287,19 +8239,19 @@ Cuando la acción se promueve específicamente por un "accidente de trabajo" (he
 
 ---
 
-## Asegurador por riesgos del trabajo, enfermedades inculpables
+## Asegurador por riesgos del trabajo, fallos de la Corte, aplicación de la ley
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085834
-- **Caratula:** Acosta Agustín Alexis c/ Provincia ART S.A. c/ s/ Accidente de trabajo
+- **Numero:** I0085830
+- **Caratula:** Pavoni Sergio Ezequiel c/ La Segunda Aseguradora de Riesgos del Trabajo S.A. c/ s/ Accidente de trabajo
 - **Fecha:** 2025-04-30
 - **Provincia:** Entre Ríos
 - **Materia:** LABORAL
-- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, enfermedades inculpables
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4385-800isoiramus
+- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, fallos de la Corte, aplicación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0385-800isoiramus
 
-La LRT no repara la contingencia en sí misma, sino únicamente los daños o limitaciones funcionales que guarden relación de causalidad con el accidente y/o enfermedad. A partir de ello, cabe en el presente rechazar la acción porque el daño que padece...
+La Sala del Trabajo del STJER en la causa "Crettaz" estableció doctrina de aplicación obligatoria (arts. 284 y 285 del CPCC) para los jueces de instancias inferiores. Dicha doctrina, aplicada al cálculo del IBM conforme al Decreto Nº 669/19, dispuso...
 
 ---
 
@@ -8316,22 +8268,6 @@ La LRT no repara la contingencia en sí misma, sino únicamente los daños o lim
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9285-800isoiramus
 
 En el marco de una acción sistémica (LRT), rige la presunción de autoría y causalidad. En el caso de autos, las ventajas del régimen especial deben hacerse efectivas, y la carga de desvirtuar plenamente las presunciones recae en la ART, la cual...
-
----
-
-## Asegurador por riesgos del trabajo, culpabilidad, preexistencia de la cosa, Derecho laboral
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085832
-- **Caratula:** Acosta Agustín Alexis c/ Provincia ART S.A. c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, culpabilidad, preexistencia de la cosa, Derecho laboral
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2385-800isoiramus
-
-Para la procedencia de indemnizaciones previstas por la LRT, la incapacidad debe ser "por" el trabajo, y no solo una disminución "para" el trabajo, siendo la causalidad un presupuesto ineludible. Una patología puede ser preexistente (anterior a la...
 
 ---
 
@@ -8364,6 +8300,70 @@ La mayoría soslaya la teoría de la indiferencia de la concausa, que es una bas
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5385-800isoiramus
 
 La ausencia de exámenes preocupacionales solo verifica preexistencias, pero es distinta del concepto de inculpabilidad (patología ajena al trabajo). En consecuencia, la omisión de estos exámenes tiene una incidencia solo relativa en la solución. La...
+
+---
+
+## Aplicación de la ley, apreciación de la prueba, pericia médica, dictamen pericial
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085831
+- **Caratula:** Pavoni Sergio Ezequiel c/ La Segunda Aseguradora de Riesgos del Trabajo S.A. c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-30
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** aplicación de la ley, apreciación de la prueba, pericia médica, dictamen pericial
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1385-800isoiramus
+
+La prueba pericial médica es la más idónea y adecuada para determinar el daño y las secuelas de un accidente de trabajo. Para apartarse de las conclusiones periciales, se requieren elementos "no menos convincentes", los cuales no se encentran en el...
+
+---
+
+## Asegurador por riesgos del trabajo, enfermedades inculpables
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085834
+- **Caratula:** Acosta Agustín Alexis c/ Provincia ART S.A. c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, enfermedades inculpables
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4385-800isoiramus
+
+La LRT no repara la contingencia en sí misma, sino únicamente los daños o limitaciones funcionales que guarden relación de causalidad con el accidente y/o enfermedad. A partir de ello, cabe en el presente rechazar la acción porque el daño que padece...
+
+---
+
+## Asegurador por riesgos del trabajo, Derecho laboral
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085836
+- **Caratula:** Acosta Agustín Alexis c/ Provincia ART S.A. c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** asegurador por riesgos del trabajo, Derecho laboral
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6385-800isoiramus
+
+La Sala participa de de la aplicación de la teoría de la indiferencia de la concausa en el ámbito sistémico, pero solo en casos de duda o cuando el auxiliar no puede pronunciarse sobre la incidencia de factores ajenos al trabajo. En el caso, el...
+
+---
+
+## Asegurador por riesgos del trabajo, culpabilidad, preexistencia de la cosa, Derecho laboral
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085832
+- **Caratula:** Acosta Agustín Alexis c/ Provincia ART S.A. c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, culpabilidad, preexistencia de la cosa, Derecho laboral
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2385-800isoiramus
+
+Para la procedencia de indemnizaciones previstas por la LRT, la incapacidad debe ser "por" el trabajo, y no solo una disminución "para" el trabajo, siendo la causalidad un presupuesto ineludible. Una patología puede ser preexistente (anterior a la...
 
 ---
 
@@ -8415,22 +8415,6 @@ Como consecuencia de la reconvención se incorpora al proceso un nuevo objeto, a
 
 ---
 
-## Asegurador por riesgos del trabajo, Derecho laboral, liquidación, fallos de la Corte Suprema
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085843
-- **Caratula:** Sánchez Héctor Anselmo c/ Instituto Autárquico Provincial del Seguro de Entre Ríos c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-28
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, Derecho laboral, liquidación, fallos de la Corte Suprema
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3485-800isoiramus
-
-La cuestión de los intereses es de hecho y prueba, y no es posible predicar doctrina legal obligatoria de los tribunales superiores en este aspecto. No obstante ello, el STJER dispuso que la solución de "Crettaz" fuera "casatoria" y de obligatorio...
-
----
-
 ## Asegurador por riesgos del trabajo, fallos de la Corte, aplicación de la ley
 
 - **Tipo:** Jurisprudencia
@@ -8467,22 +8451,6 @@ Aunque no soslayo la loable intención de beneficiar al trabajador y evitar la l
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085844
-- **Caratula:** Sánchez Héctor Anselmo c/ Instituto Autárquico Provincial del Seguro de Entre Ríos c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-28
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, Derecho laboral, cómputo de intereses, liquidación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4485-800isoiramus
-
-La naturaleza del interés que debe abonar una ART por no brindar prestaciones dinerarias debidas es moratoria o resarcitoria, ya que busca reparar el daño que el trabajador sufre por la mora de su deudora. El principio de reparación plena (art. 1740...
-
----
-
-## Asegurador por riesgos del trabajo, Derecho laboral, cómputo de intereses, liquidación
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0085845
 - **Caratula:** Sánchez Héctor Anselmo c/ Instituto Autárquico Provincial del Seguro de Entre Ríos c/ s/ Accidente de trabajo
 - **Fecha:** 2025-04-28
@@ -8495,19 +8463,35 @@ Corresponde fijar una tasa de interés adicional o compensatoria del 12% anual, 
 
 ---
 
-## Honorarios, homologación del acuerdo, rectificación de datos, base imponible, procedencia del recurso
+## Asegurador por riesgos del trabajo, Derecho laboral, liquidación, fallos de la Corte Suprema
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085875
-- **Caratula:** Heidenreich Lelia Evelyn y Diorio Mónica María Rosa c/ s/ Homologación de convenio
-- **Fecha:** 2025-04-25
+- **Numero:** I0085843
+- **Caratula:** Sánchez Héctor Anselmo c/ Instituto Autárquico Provincial del Seguro de Entre Ríos c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-28
 - **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** honorarios, homologación del acuerdo, rectificación de datos, base imponible, procedencia del recurso
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5785-800isoiramus
+- **Materia:** LABORAL
+- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, Derecho laboral, liquidación, fallos de la Corte Suprema
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3485-800isoiramus
 
-Un error aritmético o de cálculo incurrido en la fijación de honorarios es susceptible de subsanación en cualquier estado del proceso. La regulación numérica de los honorarios es considerada una mera expresión de lo decidido por el juez, y si...
+La cuestión de los intereses es de hecho y prueba, y no es posible predicar doctrina legal obligatoria de los tribunales superiores en este aspecto. No obstante ello, el STJER dispuso que la solución de "Crettaz" fuera "casatoria" y de obligatorio...
+
+---
+
+## Asegurador por riesgos del trabajo, Derecho laboral, cómputo de intereses, liquidación
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085844
+- **Caratula:** Sánchez Héctor Anselmo c/ Instituto Autárquico Provincial del Seguro de Entre Ríos c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-28
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, Derecho laboral, cómputo de intereses, liquidación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4485-800isoiramus
+
+La naturaleza del interés que debe abonar una ART por no brindar prestaciones dinerarias debidas es moratoria o resarcitoria, ya que busca reparar el daño que el trabajador sufre por la mora de su deudora. El principio de reparación plena (art. 1740...
 
 ---
 
@@ -8527,51 +8511,35 @@ Existe un error de cálculo al fijar los honorarios profesionales al tomarse una
 
 ---
 
-## Derecho laboral, falta de legitimación para obrar, legitimación pasiva, personal militar, riesgos del trabajo
+## Honorarios, homologación del acuerdo, rectificación de datos, base imponible, procedencia del recurso
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085849
-- **Caratula:** Pradel Matías Fabián c/ Provincia ART S.A. c/ s/ Enfermedad profesional
-- **Fecha:** 2025-04-23
+- **Numero:** I0085875
+- **Caratula:** Heidenreich Lelia Evelyn y Diorio Mónica María Rosa c/ s/ Homologación de convenio
+- **Fecha:** 2025-04-25
 - **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, falta de legitimación para obrar, legitimación pasiva, personal militar, riesgos del trabajo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9485-800isoiramus
+- **Materia:** PROCESAL
+- **Descriptores:** honorarios, homologación del acuerdo, rectificación de datos, base imponible, procedencia del recurso
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5785-800isoiramus
 
-Corresponde rechazar la defensa de falta de legitimación pasiva planteada por Provincia ART S.A.. La alegación de que el Ejército Argentino es auto-asegurado respecto de su personal militar queda desvirtuada por la prueba del contrato de afiliación...
+Un error aritmético o de cálculo incurrido en la fijación de honorarios es susceptible de subsanación en cualquier estado del proceso. La regulación numérica de los honorarios es considerada una mera expresión de lo decidido por el juez, y si...
 
 ---
 
-## Subasta, seguridad jurídica
+## Nulidad de la subasta
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085686
+- **Numero:** I0085684
 - **Caratula:** Catan, Carlos Felipe y otra c/ Catan, Gastón Eduardo s rendición de cuentas s/ ejecución de sentencia
 - **Fecha:** 2025-04-23
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
-- **Descriptores:** subasta, seguridad jurídica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6865-800isoiramus
+- **Descriptores:** nulidad de la subasta
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4865-800isoiramus
 
-En materia de subasta judicial, la publicidad correcta se vincula con el principio de transparencia, y la seguridad jurídica comprometida con el acto y la trascendencia que reviste para las partes del proceso, potenciales postores -ajenos a los...
-
----
-
-## Asegurador por riesgos del trabajo, Derecho laboral, cómputo de intereses, liquidación
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085848
-- **Caratula:** Pradel Matías Fabián c/ Provincia ART S.A. c/ s/ Enfermedad profesional
-- **Fecha:** 2025-04-23
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, Derecho laboral, cómputo de intereses, liquidación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8485-800isoiramus
-
-La aplicación de los criterios Crettaz a la CAPU desnaturaliza el sistema, al convertir la prestación adicional en la principal. Existiendo un método de repotenciación de deuda claramente elegido por el legislador para la CAPU (ajuste semestral...
+Las dos variantes de la nulidad de la subasta previstas en los arts. 578 y 578 bis CPCC -a pedido de parte y de oficio- están sujetas a los principios generales de las nulidades procesales, pero por ser siempre relativas es aplicable el principio de...
 
 ---
 
@@ -8591,6 +8559,22 @@ Se revoca la sentencia de primera instancia en cuanto al método de liquidación
 
 ---
 
+## Nulidad de la subasta
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085685
+- **Caratula:** Catan, Carlos Felipe y otra c/ Catan, Gastón Eduardo s rendición de cuentas s/ ejecución de sentencia
+- **Fecha:** 2025-04-23
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** nulidad de la subasta
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5865-800isoiramus
+
+En el supuesto particular de la nulidad de la subasta judicial decretada de oficio, la facultad de la jurisdicción viene dada frente a la existencia de vicios suficientes que comprometan su actividad, cuyo efecto, al igual que la peticionada por...
+
+---
+
 ## Asegurador por riesgos del trabajo, Derecho laboral, cómputo de intereses, liquidación
 
 - **Tipo:** Jurisprudencia
@@ -8604,22 +8588,6 @@ Se revoca la sentencia de primera instancia en cuanto al método de liquidación
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7485-800isoiramus
 
 Habiéndose actualizado el valor real de la acreencia de la CAPU a la fecha del fallo, corresponde aplicar una tasa de interés adicional del 3% anual en concepto de intereses moratorios desde la fecha de la Primera Manifestación Invalidante. La tasa...
-
----
-
-## Subasta
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085687
-- **Caratula:** Catan, Carlos Felipe y otra c/ Catan, Gastón Eduardo s rendición de cuentas s/ ejecución de sentencia
-- **Fecha:** 2025-04-23
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** subasta
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7865-800isoiramus
-
-Si el auto de remate no indicó de modo expreso que la subasta judicial electrónica se refería a la tercera parte (1/3) del inmueble, donde las condiciones detalladas en esa resolución fueron las que se volcaron en el portal de subastas electrónicas...
 
 ---
 
@@ -8639,19 +8607,19 @@ Si en el pedido de cese de la cuota alimentaria, la parte alimentada en su conte
 
 ---
 
-## Nulidad de la subasta
+## Derecho laboral, falta de legitimación para obrar, legitimación pasiva, personal militar, riesgos del trabajo
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085685
-- **Caratula:** Catan, Carlos Felipe y otra c/ Catan, Gastón Eduardo s rendición de cuentas s/ ejecución de sentencia
+- **Numero:** I0085849
+- **Caratula:** Pradel Matías Fabián c/ Provincia ART S.A. c/ s/ Enfermedad profesional
 - **Fecha:** 2025-04-23
 - **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** nulidad de la subasta
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5865-800isoiramus
+- **Materia:** LABORAL
+- **Descriptores:** Derecho laboral, falta de legitimación para obrar, legitimación pasiva, personal militar, riesgos del trabajo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9485-800isoiramus
 
-En el supuesto particular de la nulidad de la subasta judicial decretada de oficio, la facultad de la jurisdicción viene dada frente a la existencia de vicios suficientes que comprometan su actividad, cuyo efecto, al igual que la peticionada por...
+Corresponde rechazar la defensa de falta de legitimación pasiva planteada por Provincia ART S.A.. La alegación de que el Ejército Argentino es auto-asegurado respecto de su personal militar queda desvirtuada por la prueba del contrato de afiliación...
 
 ---
 
@@ -8671,19 +8639,51 @@ Frente a la existencia de dos juicios sucesorios abiertos en la misma jurisdicci
 
 ---
 
-## Nulidad de la subasta
+## Asegurador por riesgos del trabajo, Derecho laboral, cómputo de intereses, liquidación
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085684
+- **Numero:** I0085848
+- **Caratula:** Pradel Matías Fabián c/ Provincia ART S.A. c/ s/ Enfermedad profesional
+- **Fecha:** 2025-04-23
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, Derecho laboral, cómputo de intereses, liquidación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8485-800isoiramus
+
+La aplicación de los criterios Crettaz a la CAPU desnaturaliza el sistema, al convertir la prestación adicional en la principal. Existiendo un método de repotenciación de deuda claramente elegido por el legislador para la CAPU (ajuste semestral...
+
+---
+
+## Subasta, seguridad jurídica
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085686
 - **Caratula:** Catan, Carlos Felipe y otra c/ Catan, Gastón Eduardo s rendición de cuentas s/ ejecución de sentencia
 - **Fecha:** 2025-04-23
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
-- **Descriptores:** nulidad de la subasta
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4865-800isoiramus
+- **Descriptores:** subasta, seguridad jurídica
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6865-800isoiramus
 
-Las dos variantes de la nulidad de la subasta previstas en los arts. 578 y 578 bis CPCC -a pedido de parte y de oficio- están sujetas a los principios generales de las nulidades procesales, pero por ser siempre relativas es aplicable el principio de...
+En materia de subasta judicial, la publicidad correcta se vincula con el principio de transparencia, y la seguridad jurídica comprometida con el acto y la trascendencia que reviste para las partes del proceso, potenciales postores -ajenos a los...
+
+---
+
+## Subasta
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085687
+- **Caratula:** Catan, Carlos Felipe y otra c/ Catan, Gastón Eduardo s rendición de cuentas s/ ejecución de sentencia
+- **Fecha:** 2025-04-23
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** subasta
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7865-800isoiramus
+
+Si el auto de remate no indicó de modo expreso que la subasta judicial electrónica se refería a la tercera parte (1/3) del inmueble, donde las condiciones detalladas en esa resolución fueron las que se volcaron en el portal de subastas electrónicas...
 
 ---
 
@@ -8735,51 +8735,19 @@ El art. 61 de la Ley 7046 divide los procesos incidentales en etapas. Si la labo
 
 ---
 
-## Derecho procesal, Derecho laboral, presunciones, interpretación de la ley, agregación de la prueba documental, carga de la prueba
+## Derecho laboral, contratos, jornada de trabajo, contrato de trabajo por tiempo determinado
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085870
-- **Caratula:** Gómez Luis Fernando c/ Frigorífico La Morena S.R.L. c/ s/ Cobro de pesos y entrega de certificación laboral
-- **Fecha:** 2025-04-15
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-LABORAL
-- **Descriptores:** Derecho procesal, Derecho laboral, presunciones, interpretación de la ley, agregación de la prueba documental, carga de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0785-800isoiramus
-
-En el caso de autos, la demandada incurrió en una conducta procesal oclusiva al no proporcionar las planillas o registros de horarios de ingreso y egreso del actor, a pesar de que uno de los testigos (jefe de planta), reconoció que la empresa sí...
-
----
-
-## Derecho laboral, jornada de trabajo, carga de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085871
+- **Numero:** I0085868
 - **Caratula:** Gómez Luis Fernando c/ Frigorífico La Morena S.R.L. c/ s/ Cobro de pesos y entrega de certificación laboral
 - **Fecha:** 2025-04-15
 - **Provincia:** Entre Ríos
 - **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, jornada de trabajo, carga de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1785-800isoiramus
+- **Descriptores:** Derecho laboral, contratos, jornada de trabajo, contrato de trabajo por tiempo determinado
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8685-800isoiramus
 
-Cuando se discute la extensión de la jornada laboral, si el empleador alega una jornada reducida (como en el caso, en el período registrado, 4 horas), es el empleador quien debe demostrar ese extremo fáctico, y no el trabajador (Voto Ronconi....
-
----
-
-## Chofer profesional, seguridad vial, faltas de tránsito
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085648
-- **Caratula:** Wagner, María Lorena y otros c/ Sturtz, Walter Fernando s/ ordinario daños y perjuicios
-- **Fecha:** 2025-04-15
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** chofer profesional, seguridad vial, faltas de tránsito
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8465-800isoiramus
-
-Si el conductor de profesión transportista estaciona un camión en un lugar donde existe un cartel de prohibido estacionar y una curva que justifica la medida, tal accionar afecta la seguridad vial, no solo por la prohibición expresa de estacionar en...
+En el caso de autos, el "Acuerdo de Entrenamiento" (Acuerdo de Entrenamiento para el Trabajo - Res. MTESS- 708/10), bajo el cual se inició la prestación de servicios del actor, fue desnaturalizado. El contrato preveía expresamente en su Cláusula...
 
 ---
 
@@ -8799,19 +8767,19 @@ Si la prueba biológica de ADN ya se produjo al iniciar la demanda y el demandad
 
 ---
 
-## Derecho laboral, contratos, jornada de trabajo, contrato de trabajo por tiempo determinado
+## Derecho procesal, Derecho laboral, presunciones, interpretación de la ley, agregación de la prueba documental, carga de la prueba
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085869
+- **Numero:** I0085870
 - **Caratula:** Gómez Luis Fernando c/ Frigorífico La Morena S.R.L. c/ s/ Cobro de pesos y entrega de certificación laboral
 - **Fecha:** 2025-04-15
 - **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, contratos, jornada de trabajo, contrato de trabajo por tiempo determinado
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9685-800isoiramus
+- **Materia:** PROCESAL-LABORAL
+- **Descriptores:** Derecho procesal, Derecho laboral, presunciones, interpretación de la ley, agregación de la prueba documental, carga de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0785-800isoiramus
 
-En el caso, cabe  analizar la relación en dos etapas. Respecto a la etapa inicial bajo el Acuerdo de Entrenamiento (julio a diciembre de 2022), no se acreditó la mutación o alteración de la jornada, pues el actor no presentó una crítica suficiente a...
+En el caso de autos, la demandada incurrió en una conducta procesal oclusiva al no proporcionar las planillas o registros de horarios de ingreso y egreso del actor, a pesar de que uno de los testigos (jefe de planta), reconoció que la empresa sí...
 
 ---
 
@@ -8831,115 +8799,51 @@ En el caso, la conducta procesal asumida por la actora generó una presunción e
 
 ---
 
+## Chofer profesional, seguridad vial, faltas de tránsito
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085648
+- **Caratula:** Wagner, María Lorena y otros c/ Sturtz, Walter Fernando s/ ordinario daños y perjuicios
+- **Fecha:** 2025-04-15
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** chofer profesional, seguridad vial, faltas de tránsito
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8465-800isoiramus
+
+Si el conductor de profesión transportista estaciona un camión en un lugar donde existe un cartel de prohibido estacionar y una curva que justifica la medida, tal accionar afecta la seguridad vial, no solo por la prohibición expresa de estacionar en...
+
+---
+
 ## Derecho laboral, contratos, jornada de trabajo, contrato de trabajo por tiempo determinado
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085868
+- **Numero:** I0085869
 - **Caratula:** Gómez Luis Fernando c/ Frigorífico La Morena S.R.L. c/ s/ Cobro de pesos y entrega de certificación laboral
 - **Fecha:** 2025-04-15
 - **Provincia:** Entre Ríos
 - **Materia:** LABORAL
 - **Descriptores:** Derecho laboral, contratos, jornada de trabajo, contrato de trabajo por tiempo determinado
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8685-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9685-800isoiramus
 
-En el caso de autos, el "Acuerdo de Entrenamiento" (Acuerdo de Entrenamiento para el Trabajo - Res. MTESS- 708/10), bajo el cual se inició la prestación de servicios del actor, fue desnaturalizado. El contrato preveía expresamente en su Cláusula...
-
----
-
-## Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085859
-- **Caratula:** Cepeda Hugo Daniel c/ Etchegoyen Horacio Juan Carlos c/ s/ Cobro de pesos y entrega de certificación laboral
-- **Fecha:** 2025-04-14
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9585-800isoiramus
-
-Cabe señalar en autos la escasez probatoria mostrada por el accionante, quien, a pesar de haber enumerado otras personas que habrían trabajado en el desarmadero donde alegó haber laborado él, solo hizo comparecer a un único testigo. Esta escualidez...
+En el caso, cabe  analizar la relación en dos etapas. Respecto a la etapa inicial bajo el Acuerdo de Entrenamiento (julio a diciembre de 2022), no se acreditó la mutación o alteración de la jornada, pues el actor no presentó una crítica suficiente a...
 
 ---
 
-## Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
+## Derecho laboral, jornada de trabajo, carga de la prueba
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085854
-- **Caratula:** Cejas Julio Roberto Gonzalo c/ Badaracco Daniel Alberto c/ s/ Cobro de pesos y entrega de certificación laboral
-- **Fecha:** 2025-04-14
+- **Numero:** I0085871
+- **Caratula:** Gómez Luis Fernando c/ Frigorífico La Morena S.R.L. c/ s/ Cobro de pesos y entrega de certificación laboral
+- **Fecha:** 2025-04-15
 - **Provincia:** Entre Ríos
 - **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4585-800isoiramus
+- **Descriptores:** Derecho laboral, jornada de trabajo, carga de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1785-800isoiramus
 
-La prueba ofrecida por el actor no resulta suficiente para acreditar la prestación de servicios en los términos del art. 23 de la LCT para hacer operativa la presunción de "laboralidad". Fue correcto y atinado el análisis y valoración de las...
-
----
-
-## Beneficio de litigar sin gastos, gratuidad del procedimiento, procedencia del recurso, rechazo de la demanda
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085857
-- **Caratula:** Cepeda Hugo Daniel c/ Etchegoyen Horacio Juan Carlos c/ s/ Cobro de pesos y entrega de certificación laboral
-- **Fecha:** 2025-04-14
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** beneficio de litigar sin gastos, gratuidad del procedimiento, procedencia del recurso, rechazo de la demanda
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7585-800isoiramus
-
-El beneficio de gratuidad (arts. 17 del CPL y 20 de la LCT) debe ser concedido y mantenido incluso al actor que, habiendo invocado la condición de trabajador, resulta vencido en el juicio por no haber podido probar la prestación de servicios. La...
-
----
-
-## Beneficio de litigar sin gastos, gratuidad del procedimiento, improcedencia del recurso, interpretación de la ley
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085852
-- **Caratula:** Cejas Julio Roberto Gonzalo c/ Badaracco Daniel Alberto c/ s/ Cobro de pesos y entrega de certificación laboral
-- **Fecha:** 2025-04-14
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** beneficio de litigar sin gastos, gratuidad del procedimiento, improcedencia del recurso, interpretación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2585-800isoiramus
-
-No corresponde extender el beneficio de gratuidad (arts. 17 del CPL y 20 de la LCT) al recurrente vencido (actor) que no demostró haber revestido la calidad de "trabajador" en relación de dependencia para el demandado. El principio protectorio...
-
----
-
-## Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085855
-- **Caratula:** Cejas Julio Roberto Gonzalo c/ Badaracco Daniel Alberto c/ s/ Cobro de pesos y entrega de certificación laboral
-- **Fecha:** 2025-04-14
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5585-800isoiramus
-
-La omisión por parte del actor de exponer que en paralelo con las supuestas tareas que prestó para el demandado, cumplía labores en el marco de una probation en el Club Gualeguay Central, que le demandaba servicios en un horario coincidente (de...
-
----
-
-## Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085858
-- **Caratula:** Cepeda Hugo Daniel c/ Etchegoyen Horacio Juan Carlos c/ s/ Cobro de pesos y entrega de certificación laboral
-- **Fecha:** 2025-04-14
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8585-800isoiramus
-
-El testimonio único aportado por el actor para probar la relación laboral dependiente (arts. 21 y 22 LCT) no resultó suficiente, eficaz ni confiable para desvirtuar la sentencia de primera instancia. Aunque la ciencia procesal moderna acepta que el...
+Cuando se discute la extensión de la jornada laboral, si el empleador alega una jornada reducida (como en el caso, en el período registrado, 4 horas), es el empleador quien debe demostrar ese extremo fáctico, y no el trabajador (Voto Ronconi....
 
 ---
 
@@ -8963,15 +8867,15 @@ No resulta operativa la presunción del art. 23 de la LCT si la prestación de s
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085853
+- **Numero:** I0085854
 - **Caratula:** Cejas Julio Roberto Gonzalo c/ Badaracco Daniel Alberto c/ s/ Cobro de pesos y entrega de certificación laboral
 - **Fecha:** 2025-04-14
 - **Provincia:** Entre Ríos
 - **Materia:** LABORAL
 - **Descriptores:** Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3585-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4585-800isoiramus
 
-La demanda incumple la carga de explicitación que fija el art. 59 del CPL cuando el escrito promocional dedica tan solo un párrafo a exponer los hechos y omite un relato claro y detallado de las circunstancias de tiempo, modo y lugar en que el actor...
+La prueba ofrecida por el actor no resulta suficiente para acreditar la prestación de servicios en los términos del art. 23 de la LCT para hacer operativa la presunción de "laboralidad". Fue correcto y atinado el análisis y valoración de las...
 
 ---
 
@@ -8991,6 +8895,102 @@ No corresponde analizar la responsabilidad que se le atribuye al Director de la 
 
 ---
 
+## Beneficio de litigar sin gastos, gratuidad del procedimiento, improcedencia del recurso, interpretación de la ley
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085852
+- **Caratula:** Cejas Julio Roberto Gonzalo c/ Badaracco Daniel Alberto c/ s/ Cobro de pesos y entrega de certificación laboral
+- **Fecha:** 2025-04-14
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** beneficio de litigar sin gastos, gratuidad del procedimiento, improcedencia del recurso, interpretación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2585-800isoiramus
+
+No corresponde extender el beneficio de gratuidad (arts. 17 del CPL y 20 de la LCT) al recurrente vencido (actor) que no demostró haber revestido la calidad de "trabajador" en relación de dependencia para el demandado. El principio protectorio...
+
+---
+
+## Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085853
+- **Caratula:** Cejas Julio Roberto Gonzalo c/ Badaracco Daniel Alberto c/ s/ Cobro de pesos y entrega de certificación laboral
+- **Fecha:** 2025-04-14
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3585-800isoiramus
+
+La demanda incumple la carga de explicitación que fija el art. 59 del CPL cuando el escrito promocional dedica tan solo un párrafo a exponer los hechos y omite un relato claro y detallado de las circunstancias de tiempo, modo y lugar en que el actor...
+
+---
+
+## Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085855
+- **Caratula:** Cejas Julio Roberto Gonzalo c/ Badaracco Daniel Alberto c/ s/ Cobro de pesos y entrega de certificación laboral
+- **Fecha:** 2025-04-14
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5585-800isoiramus
+
+La omisión por parte del actor de exponer que en paralelo con las supuestas tareas que prestó para el demandado, cumplía labores en el marco de una probation en el Club Gualeguay Central, que le demandaba servicios en un horario coincidente (de...
+
+---
+
+## Beneficio de litigar sin gastos, gratuidad del procedimiento, procedencia del recurso, rechazo de la demanda
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085857
+- **Caratula:** Cepeda Hugo Daniel c/ Etchegoyen Horacio Juan Carlos c/ s/ Cobro de pesos y entrega de certificación laboral
+- **Fecha:** 2025-04-14
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** beneficio de litigar sin gastos, gratuidad del procedimiento, procedencia del recurso, rechazo de la demanda
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7585-800isoiramus
+
+El beneficio de gratuidad (arts. 17 del CPL y 20 de la LCT) debe ser concedido y mantenido incluso al actor que, habiendo invocado la condición de trabajador, resulta vencido en el juicio por no haber podido probar la prestación de servicios. La...
+
+---
+
+## Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085859
+- **Caratula:** Cepeda Hugo Daniel c/ Etchegoyen Horacio Juan Carlos c/ s/ Cobro de pesos y entrega de certificación laboral
+- **Fecha:** 2025-04-14
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9585-800isoiramus
+
+Cabe señalar en autos la escasez probatoria mostrada por el accionante, quien, a pesar de haber enumerado otras personas que habrían trabajado en el desarmadero donde alegó haber laborado él, solo hizo comparecer a un único testigo. Esta escualidez...
+
+---
+
+## Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085858
+- **Caratula:** Cepeda Hugo Daniel c/ Etchegoyen Horacio Juan Carlos c/ s/ Cobro de pesos y entrega de certificación laboral
+- **Fecha:** 2025-04-14
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8585-800isoiramus
+
+El testimonio único aportado por el actor para probar la relación laboral dependiente (arts. 21 y 22 LCT) no resultó suficiente, eficaz ni confiable para desvirtuar la sentencia de primera instancia. Aunque la ciencia procesal moderna acepta que el...
+
+---
+
 ## Derecho laboral, contrato de trabajo, apreciación de la prueba, citación a juicio, interpretación de la ley
 
 - **Tipo:** Jurisprudencia
@@ -9007,35 +9007,51 @@ La conducta observada por las partes durante el proceso posee naturaleza de indi
 
 ---
 
+## Gestión de negocios, mandato tácito
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085655
+- **Caratula:** Caceres, Francisco Ramón y Barrozo Cristina c/ s/ sucesorio ab intestato s/ incidente de caducidad de instancia
+- **Fecha:** 2025-04-10
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** gestión de negocios, mandato tácito
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5565-800isoiramus
+
+La "administración extrajudicial" de hecho, contraria a la que surge de manera "convencional o por mandato expreso", tiene dos variantes, como "gestión de negocios" que opera cuando los restantes cotitulares desconocen la gestión llevada a cabo, por...
+
+---
+
 ## Derecho laboral, aplicación de la ley, comisiones médicas
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085817
+- **Numero:** I0085811
 - **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
 - **Fecha:** 2025-04-10
 - **Provincia:** Entre Ríos
 - **Materia:** LABORAL
 - **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7185-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1185-800isoiramus
 
-Los trabajadores deberán cumplir el siguiente trámite: 1) Recurrir a la CM para que ésta se expida sobre la existencia de la contingencia, y/o naturaleza laboral o no de la contingencia denunciada, y a efectos de que se pronuncie sobre el porcentaje...
+Las Comisiones Médicas fueron creadas por ley 24.241 -art. 51-. La independencia e imparcialidad de sus miembros, se ve garantizada en principio porque los profesionales que la integran deben lógicamente contar con título médico, matrícula y ser...
 
 ---
 
-## Designación del administrador de la herencia
+## Derecho laboral, aplicación de la ley, comisiones médicas
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085657
-- **Caratula:** Caceres, Francisco Ramón y Barrozo Cristina c/ s/ sucesorio ab intestato s/ incidente de caducidad de instancia
+- **Numero:** I0085814
+- **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
 - **Fecha:** 2025-04-10
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** designación del administrador de la herencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7565-800isoiramus
+- **Materia:** LABORAL
+- **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4185-800isoiramus
 
-La designación como administrador de un tercero o extraño a las personas que son llamadas a la sucesión, es la última alternativa prevista al orden de preferencia de los arts. 721 y 738 CPCCER y art. 2346 del CCC (cónyuge supérstite y, en su...
+La revisión de lo decidido por las Comisiones Médicas queda en manos en definitiva del Poder Judicial de la Pcia. de Entre Ríos, y solo se obliga al trabajador siniestrado a que previamente transite su reclamo ante las Comisiones Médicas...
 
 ---
 
@@ -9055,99 +9071,19 @@ Aun cuando no se registren lesiones permanentes o temporarias, es claro que para
 
 ---
 
-## Derecho laboral, aplicación de la ley, comisiones médicas
+## Designación del administrador de la herencia
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085822
-- **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-10
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2285-800isoiramus
-
-El principio de "razonabilidad" es el que no supera el art. 1° de la Ley 27.348 dado que cualquier persona del pueblo, lega en materia de Derecho, puede advertir lo ridículo que resulta que un médico "juzgue". Esto se evidencia tan disparatado como...
-
----
-
-## Derecho laboral, aplicación de la ley, comisiones médicas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085823
-- **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-10
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3285-800isoiramus
-
-Resulta inconstitucional sustraer de la competencia de los jueces naturales para atribuir a un tribunal médico, vgr., el determinar la existencia y características de un hecho para calificarlo como accidente de trabajo (lo cual implica ponderar...
-
----
-
-## Derecho laboral, aplicación de la ley, comisiones médicas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085818
-- **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-10
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8185-800isoiramus
-
-Considero que corresponde que el juez laboral de grado se avoque al tratamiento aun en los casos en los que la instancia administrativa no haya sido transitada, por mantener la convicción de que las normas contenidas en los artículos 1, 2, 4, 5 y 6...
-
----
-
-## Derecho laboral, aplicación de la ley, comisiones médicas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085816
-- **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-10
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6185-800isoiramus
-
-En el marco de la distribución de competencias entre la Nación y las provincias, estas últimas conservan todo el poder no delegado (art. 121, Const. nac.), en cuyo contexto se encuentra la facultad de organización y aseguramiento de su...
-
----
-
-## Derecho laboral, aplicación de la ley, comisiones médicas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085824
-- **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-10
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4285-800isoiramus
-
-El art. 1° de la Ley 27.348, en cuanto impone la instancia administrativa previa ante las C.M. como "obligatoria", resulta inconstitucional porque cercena el derecho de los trabajadores afectados por un infortunio laboral a un rápido y expedito...
-
----
-
-## Administrador de la herencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085659
+- **Numero:** I0085657
 - **Caratula:** Caceres, Francisco Ramón y Barrozo Cristina c/ s/ sucesorio ab intestato s/ incidente de caducidad de instancia
 - **Fecha:** 2025-04-10
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** administrador de la herencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9565-800isoiramus
+- **Descriptores:** designación del administrador de la herencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7565-800isoiramus
 
-El letrado de uno de los herederos no está impedido de ejercer el rol de la administración de la herencia, ni tampoco se advierte un posible conflicto de intereses, en tanto su condición de administrador lo coloca no como un representante del...
+La designación como administrador de un tercero o extraño a las personas que son llamadas a la sucesión, es la última alternativa prevista al orden de preferencia de los arts. 721 y 738 CPCCER y art. 2346 del CCC (cónyuge supérstite y, en su...
 
 ---
 
@@ -9171,15 +9107,31 @@ Si entre los herederos existe una confrontación al punto en que uno de ellos so
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085811
+- **Numero:** I0085822
 - **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
 - **Fecha:** 2025-04-10
 - **Provincia:** Entre Ríos
 - **Materia:** LABORAL
 - **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1185-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2285-800isoiramus
 
-Las Comisiones Médicas fueron creadas por ley 24.241 -art. 51-. La independencia e imparcialidad de sus miembros, se ve garantizada en principio porque los profesionales que la integran deben lógicamente contar con título médico, matrícula y ser...
+El principio de "razonabilidad" es el que no supera el art. 1° de la Ley 27.348 dado que cualquier persona del pueblo, lega en materia de Derecho, puede advertir lo ridículo que resulta que un médico "juzgue". Esto se evidencia tan disparatado como...
+
+---
+
+## Derecho laboral, aplicación de la ley, comisiones médicas
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085816
+- **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-10
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6185-800isoiramus
+
+En el marco de la distribución de competencias entre la Nación y las provincias, estas últimas conservan todo el poder no delegado (art. 121, Const. nac.), en cuyo contexto se encuentra la facultad de organización y aseguramiento de su...
 
 ---
 
@@ -9215,22 +9167,6 @@ El criterio vertido por la magistrada de grado luce impecable en mi opinión a l
 
 ---
 
-## Derecho laboral, aplicación de la ley, comisiones médicas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085814
-- **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-10
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4185-800isoiramus
-
-La revisión de lo decidido por las Comisiones Médicas queda en manos en definitiva del Poder Judicial de la Pcia. de Entre Ríos, y solo se obliga al trabajador siniestrado a que previamente transite su reclamo ante las Comisiones Médicas...
-
----
-
 ## Sucesiones, administrador de la herencia
 
 - **Tipo:** Jurisprudencia
@@ -9247,35 +9183,19 @@ En materia sucesoria, la diferencia entre la designación de un administrador pr
 
 ---
 
-## Derecho laboral, aplicación de la ley, comisiones médicas
+## Administrador de la herencia
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085813
-- **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-10
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3185-800isoiramus
-
-En relación a lo procedimental, advierto que con la adhesión en cuestión -materializada a través de la ley provincial n° 10.532-, no se ha trasladado a la Nación la potestad de los jueces provinciales de conocer y decidir en relación a situaciones...
-
----
-
-## Daño moral, destrucción total del automotor
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085649
-- **Caratula:** Bellagamba, Alexis Fernan, Espindola, Gustavo Daniel y Bellagamba, Ana Paula c/ Ojeda, Ignacio Adrian y La Segunda Coop Ltda de Seguros Generales s/ ordinario daños y perjuicios
+- **Numero:** I0085659
+- **Caratula:** Caceres, Francisco Ramón y Barrozo Cristina c/ s/ sucesorio ab intestato s/ incidente de caducidad de instancia
 - **Fecha:** 2025-04-10
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** daño moral, destrucción total del automotor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9465-800isoiramus
+- **Descriptores:** administrador de la herencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9565-800isoiramus
 
-La objeción al daño moral que provoca en una persona la destrucción total de su vehículo es contraria al sentido común. Pensar que tal acontecimiento no provoca in re ipsa un sentimiento de angustia y desazón -que no fue buscado ni es causado por la...
+El letrado de uno de los herederos no está impedido de ejercer el rol de la administración de la herencia, ni tampoco se advierte un posible conflicto de intereses, en tanto su condición de administrador lo coloca no como un representante del...
 
 ---
 
@@ -9283,15 +9203,15 @@ La objeción al daño moral que provoca en una persona la destrucción total de 
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085820
+- **Numero:** I0085821
 - **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
 - **Fecha:** 2025-04-10
 - **Provincia:** Entre Ríos
 - **Materia:** LABORAL
 - **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0285-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1285-800isoiramus
 
-El argumento central que invalida constitucionalmente el art. 1° de la Ley 27.348 es la obligatoriedad de la instancia administrativa previa y excluyente que los trabajadores afectados por una contingencia o siniestro laboral deben agotar ante las...
+Al disponer el art. 1 de la Ley 27.348, que la actuación de las Comisiones Médicas jurisdiccionales, creadas por el artículo 51 de la Ley N° 24.241, constituirá una instancia administrativa previa a la que el trabajador afectado por un infortunio...
 
 ---
 
@@ -9315,303 +9235,111 @@ El Estado Provincial Entrerriano no está cediendo ni delegando nada, pues la de
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085821
+- **Numero:** I0085820
 - **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
 - **Fecha:** 2025-04-10
 - **Provincia:** Entre Ríos
 - **Materia:** LABORAL
 - **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1285-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0285-800isoiramus
 
-Al disponer el art. 1 de la Ley 27.348, que la actuación de las Comisiones Médicas jurisdiccionales, creadas por el artículo 51 de la Ley N° 24.241, constituirá una instancia administrativa previa a la que el trabajador afectado por un infortunio...
+El argumento central que invalida constitucionalmente el art. 1° de la Ley 27.348 es la obligatoriedad de la instancia administrativa previa y excluyente que los trabajadores afectados por una contingencia o siniestro laboral deben agotar ante las...
 
 ---
 
-## Gestión de negocios, mandato tácito
+## Derecho laboral, aplicación de la ley, comisiones médicas
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085655
-- **Caratula:** Caceres, Francisco Ramón y Barrozo Cristina c/ s/ sucesorio ab intestato s/ incidente de caducidad de instancia
+- **Numero:** I0085818
+- **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-10
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8185-800isoiramus
+
+Considero que corresponde que el juez laboral de grado se avoque al tratamiento aun en los casos en los que la instancia administrativa no haya sido transitada, por mantener la convicción de que las normas contenidas en los artículos 1, 2, 4, 5 y 6...
+
+---
+
+## Derecho laboral, aplicación de la ley, comisiones médicas
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085824
+- **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-10
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4285-800isoiramus
+
+El art. 1° de la Ley 27.348, en cuanto impone la instancia administrativa previa ante las C.M. como "obligatoria", resulta inconstitucional porque cercena el derecho de los trabajadores afectados por un infortunio laboral a un rápido y expedito...
+
+---
+
+## Derecho laboral, aplicación de la ley, comisiones médicas
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085817
+- **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-10
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7185-800isoiramus
+
+Los trabajadores deberán cumplir el siguiente trámite: 1) Recurrir a la CM para que ésta se expida sobre la existencia de la contingencia, y/o naturaleza laboral o no de la contingencia denunciada, y a efectos de que se pronuncie sobre el porcentaje...
+
+---
+
+## Daño moral, destrucción total del automotor
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085649
+- **Caratula:** Bellagamba, Alexis Fernan, Espindola, Gustavo Daniel y Bellagamba, Ana Paula c/ Ojeda, Ignacio Adrian y La Segunda Coop Ltda de Seguros Generales s/ ordinario daños y perjuicios
 - **Fecha:** 2025-04-10
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** gestión de negocios, mandato tácito
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5565-800isoiramus
+- **Descriptores:** daño moral, destrucción total del automotor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9465-800isoiramus
 
-La "administración extrajudicial" de hecho, contraria a la que surge de manera "convencional o por mandato expreso", tiene dos variantes, como "gestión de negocios" que opera cuando los restantes cotitulares desconocen la gestión llevada a cabo, por...
-
----
-
-## Abogado del niño
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085636
-- **Caratula:** Elgue, Miguel Angel y Elgue, Miguel Angel (h) c/ s/ sucesorio ab intestato (sucesorios acumulados)
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** abogado del niño
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6365-800isoiramus
-
-La suficiente madurez del adolescente para llevar a cabo el acto es una condición que con 13 años de edad se presume (discernimiento, art. 261 inc. c) CCC, pauta interpretativa art. 639 inc. b) CCC, y en especial en el marco de los arts. 677 a 679...
+La objeción al daño moral que provoca en una persona la destrucción total de su vehículo es contraria al sentido común. Pensar que tal acontecimiento no provoca in re ipsa un sentimiento de angustia y desazón -que no fue buscado ni es causado por la...
 
 ---
 
-## Fundamentación del recurso
+## Derecho laboral, aplicación de la ley, comisiones médicas
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085865
-- **Caratula:** Giménez Juan Gabriel c/ Soychu S.A.I.C.F.I.A. c/ s/ Cobro de pesos y entrega de certificación laboral
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** fundamentación del recurso
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5685-800isoiramus
-
-El éxito de un recurso de apelación requiere que la impugnación se ocupe de rebatir concreta y puntualmente todas las postulaciones y motivos que forman la "ratio decidendi" del fallo. La omisión de impugnar incluso uno solo de los fundamentos...
-
----
-
-## Plan de ahorro previo, medida de no innovar
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085669
-- **Caratula:** Matorra, Natalia Evangelina c/ Fca S.A. de ahorro para fines determinados s/ ordinario daños y perjuicios s/ recurso de apelación
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL-PROCESAL
-- **Descriptores:** plan de ahorro previo, medida de no innovar
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9665-800isoiramus
-
-En el marco de un proceso en el que la discusión involucra un contrato de plan de ahorro, si se admitiera la medida cautelar referida a la abstención de inicio de ejecución prendaria y/o acción judicial de cualquier naturaleza por la parte...
-
----
-
-## Plan de ahorro previo, medida de no innovar
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085668
-- **Caratula:** Matorra, Natalia Evangelina c/ Fca S.A. de ahorro para fines determinados s/ ordinario daños y perjuicios s/ recurso de apelación
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-COMERCIAL
-- **Descriptores:** plan de ahorro previo, medida de no innovar
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8665-800isoiramus
-
-En el marco de un proceso en el que la discusión involucra un contrato de plan de ahorro, la medida cautelar referida a la abstención de inicio de una ejecución prendaria y/o acción judicial de cualquier naturaleza por la parte demandada, dado su...
-
----
-
-## Sucesiones, competencia, declinatoria
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085662
-- **Caratula:** Ruiz Diaz, Virginia Verónica Anabel-Sucesorio Ab Intestato c/ s/ incidente competencia
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** sucesiones, competencia, declinatoria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2665-800isoiramus
-
-En materia de competencia sucesoria, si la declinatoria del juez es consentida por la parte interesada, ello debe interpretarse como un desistimiento de la facultad inicialmente ejercida en relación a la prorrogar la competencia territorial dentro...
-
----
-
-## Medida de no innovar
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085667
-- **Caratula:** Matorra, Natalia Evangelina c/ Fca S.A. de ahorro para fines determinados s/ ordinario daños y perjuicios s/ recurso de apelación
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** medida de no innovar
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7665-800isoiramus
-
-La prohibición de innovar resulta inadmisible cuando tiende a suspender el trámite de otro proceso o a impedir el cumplimiento de una resolución dictada en este. Tal cautelar no puede interferir en otro proceso distinto a aquel en que se la solicitó...
-
----
-
-## Aumento de cuota alimentaria
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085646
-- **Caratula:** E., E. I. c/ B., R. E. E. s/ incidente aumento cuota alimentaria (digital)
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** aumento de cuota alimentaria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6465-800isoiramus
-
-Si las partes acordaron una cuota alimentaria en mayo de 2019 -en el caso, $30.000-, la pensión debe ajustarse y dado su carácter la pauta a utilizar es el IPC nivel general a nivel nacional acumulado que mide la evolución promedio de los precios....
-
----
-
-## Honorarios del mediador
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085693
-- **Caratula:** R., M. D. C. y otro c/ R., N. M. s/ régimen de comunicación (a favor de r., l. (dni 56.531.481))
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** honorarios del mediador
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3965-800isoiramus
-
-Lo percibido por el mediador en ocasión de la audiencia ha de ser detraído de la suma resultante de la regulación de sus honorarios y no sumado a la misma, pues así está previsto en el art. 68 RMPO.
-
----
-
-## Plan de ahorro previo, medida de no innovar
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085673
-- **Caratula:** Matorra, Natalia Evangelina c/ Fca S.A. de ahorro para fines determinados s/ ordinario daños y perjuicios s/ recurso de apelación
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL-PROCESAL
-- **Descriptores:** plan de ahorro previo, medida de no innovar
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3765-800isoiramus
-
-En el marco de un proceso en el que la discusión involucra un contrato de plan de ahorro, resulta idónea la cautelar referida a la abstención de inicio de ejecución prendaria y/o acción judicial de cualquier naturaleza por la parte demandada, en...
-
----
-
-## Aumento de cuota, plan de ahorro previo, ejecución prendaria
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085680
-- **Caratula:** Plan Rombo S.A. de ahorro para fines determinados c/ Manzo, Guillermo Ignacio y otras s/ ejecución prendaria
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-COMERCIAL
-- **Descriptores:** aumento de cuota, plan de ahorro previo, ejecución prendaria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0865-800isoiramus
-
-La previsión normativa de una cláusula de reajuste del valor de las cuotas adeudadas y ejecutadas con motivo de un contrato de prenda que garantiza un contrato de ahorro para fines determinados -art. 5 de la Ley 21.309-, surge a raíz de la...
-
----
-
-## Derecho laboral, despido, despido con causa, normas de seguridad
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085861
-- **Caratula:** Giménez Juan Gabriel c/ Soychu S.A.I.C.F.I.A. c/ s/ Cobro de pesos y entrega de certificación laboral
-- **Fecha:** 2025-04-09
+- **Numero:** I0085813
+- **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-10
 - **Provincia:** Entre Ríos
 - **Materia:** LABORAL
-- **Descriptores:** Derecho laboral, despido, despido con causa, normas de seguridad
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1685-800isoiramus
+- **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3185-800isoiramus
 
-Se considera justificado el despido directo de un trabajador cuando se acredita que, a pesar de estar debidamente capacitado en normas de seguridad (incluso siendo técnico electricista-mecánico), incurrió junto a un compañero en graves...
-
----
-
-## Costas en el orden causado, mediación, honorarios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085666
-- **Caratula:** R., M. D. C. y otro c/ R., N. M. s/ régimen de comunicación (a favor de r., l. (dni 56.531.481))
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** costas en el orden causado, mediación, honorarios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6665-800isoiramus
-
-Las "costas en el orden causado" implica que cada parte paga sus gastos y los comunes por mitades. Ante ello, y siendo que el costo de la mediación es un gasto común, las partes deben responder cada una por la mitad de la suma regulada en concepto...
+En relación a lo procedimental, advierto que con la adhesión en cuestión -materializada a través de la ley provincial n° 10.532-, no se ha trasladado a la Nación la potestad de los jueces provinciales de conocer y decidir en relación a situaciones...
 
 ---
 
-## Acción de amparo, derecho a la salud
+## Derecho laboral, aplicación de la ley, comisiones médicas
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085690
-- **Caratula:** B., G. c/ Instituto de Obra Social de la Provincia de Entre Rios (IOSPER) s/
-- **Fecha:** 2025-04-09
+- **Numero:** I0085823
+- **Caratula:** Bianchi Franco Mauricio c/ Federación Patronal Seguros SAU c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-10
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-CONSTITUCIONAL
-- **Descriptores:** acción de amparo, derecho a la salud
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0965-800isoiramus
+- **Materia:** LABORAL
+- **Descriptores:** Derecho laboral, aplicación de la ley, comisiones médicas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3285-800isoiramus
 
-Si la prestación del amparista requiere insoslayablemente que sea abonado el pago adeudado al profesional especialista -psicopedagoga-, mal puede afirmarse que la cuestión debatida no comprometa seriamente el derecho a la salud, limitándose así a...
-
----
-
-## Representante legal
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085634
-- **Caratula:** Elgue, Miguel Angel y Elgue, Miguel Angel (h) c/ s/ sucesorio ab intestato (sucesorios acumulados)
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** representante legal
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4365-800isoiramus
-
-Si el juez considera que el adolescente tiene intereses contrapuestos con su representante legal - progenitores-, de oficio debe definir si le asigna participación autónoma directa o indirecta, según si el NNyA tiene o no capacidad procesal, en cuya...
-
----
-
-## Ejecución prendaria, plan de ahorro previo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085678
-- **Caratula:** Plan Rombo S.A. de ahorro para fines determinados c/ Manzo, Guillermo Ignacio y otras s/ ejecución prendaria
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-COMERCIAL
-- **Descriptores:** ejecución prendaria, plan de ahorro previo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8765-800isoiramus
-
-En las ejecuciones con base en un contrato de prenda que garantiza un contrato de ahorro para fines determinados, existe un marco regulatorio legal particular dado por la Ley N° 21.309 referida a hipotecas o prendas con registro constituidas para...
-
----
-
-## Plan de ahorro previo, medida de no innovar
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085672
-- **Caratula:** Matorra, Natalia Evangelina c/ Fca S.A. de ahorro para fines determinados s/ ordinario daños y perjuicios s/ recurso de apelación
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL-PROCESAL
-- **Descriptores:** plan de ahorro previo, medida de no innovar
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2765-800isoiramus
-
-En el marco de un proceso en el que la discusión involucra un contrato de plan de ahorro, resulta idónea la cautelar referida a la abstención de inicio de ejecución prendaria y/o acción judicial de cualquier naturaleza por la parte demandada, pues...
-
----
-
-## Capacidad procesal, menores
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085637
-- **Caratula:** Elgue, Miguel Angel y Elgue, Miguel Angel (h) c/ s/ sucesorio ab intestato (sucesorios acumulados)
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** capacidad procesal, menores
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7365-800isoiramus
-
-La asistencia interdisciplinaria permitir verificar tanto la existencia de autonomía y madurez suficiente, y por ende capacidad procesal, en un menor de edad aunque no cuente con 13 años, desvirtuando en ese caso la presunción legal, como en sentido...
+Resulta inconstitucional sustraer de la competencia de los jueces naturales para atribuir a un tribunal médico, vgr., el determinar la existencia y características de un hecho para calificarlo como accidente de trabajo (lo cual implica ponderar...
 
 ---
 
@@ -9631,83 +9359,35 @@ Si el divorcio no tuvo contestación ni incluyó cuestión conexa alguna, la ret
 
 ---
 
-## Derecho procesal, conducta procesal, principios procesales, declaraciones contradictorias
+## Representante legal
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085860
+- **Numero:** I0085634
+- **Caratula:** Elgue, Miguel Angel y Elgue, Miguel Angel (h) c/ s/ sucesorio ab intestato (sucesorios acumulados)
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** representante legal
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4365-800isoiramus
+
+Si el juez considera que el adolescente tiene intereses contrapuestos con su representante legal - progenitores-, de oficio debe definir si le asigna participación autónoma directa o indirecta, según si el NNyA tiene o no capacidad procesal, en cuya...
+
+---
+
+## Fundamentación del recurso
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085865
 - **Caratula:** Giménez Juan Gabriel c/ Soychu S.A.I.C.F.I.A. c/ s/ Cobro de pesos y entrega de certificación laboral
 - **Fecha:** 2025-04-09
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
-- **Descriptores:** Derecho procesal, conducta procesal, principios procesales, declaraciones contradictorias
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0685-800isoiramus
+- **Descriptores:** fundamentación del recurso
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5685-800isoiramus
 
-La conducta intercadente o autocontradictoria de una parte procesal, manifestada en versiones distintas de los hechos (ej. en entrevistas, intercambio epistolar y en el juicio), genera una presunción en contra de quien incurre en ella y a favor de...
-
----
-
-## Aplicación de la ley, apreciación de la prueba, pericia médica, dictamen pericial
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085862
-- **Caratula:** Giménez Juan Gabriel c/ Soychu S.A.I.C.F.I.A. c/ s/ Cobro de pesos y entrega de certificación laboral
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** aplicación de la ley, apreciación de la prueba, pericia médica, dictamen pericial
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2685-800isoiramus
-
-Cabe otorgar preponderancia a la pericia médica practicada en autos, que dictaminó una incapacidad del 7,6%, en relación al dictamen de la instancia administrativa (4,9%). El perito judicial consideró una limitación en la extensión de la rodilla...
-
----
-
-## Aplicación de la ley, prueba testimonial, cuestiones de hecho y prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085863
-- **Caratula:** Giménez Juan Gabriel c/ Soychu S.A.I.C.F.I.A. c/ s/ Cobro de pesos y entrega de certificación laboral
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** POLITICO
-- **Descriptores:** aplicación de la ley, prueba testimonial, cuestiones de hecho y prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3685-800isoiramus
-
-El hecho de que los testigos sean empleados de la parte demandada, incluso con cargos jerárquicos, no desmerece automáticamente su declaración si se presentan como "necesarios" por haber sido, en virtud de su quehacer, los únicos o mejores...
-
----
-
-## Medida de no innovar
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085671
-- **Caratula:** Matorra, Natalia Evangelina c/ Fca S.A. de ahorro para fines determinados s/ ordinario daños y perjuicios s/ recurso de apelación
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** medida de no innovar
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1765-800isoiramus
-
-Bajo ciertas circunstancias se admite que una medida cautelar de prohibición de innovar afecte otras actuaciones judiciales, ya sea que se encuentren en curso o que todavía no hayan sido iniciadas, implicando en ese caso, una prohibición de demandar.
-
----
-
-## Prenda con registro, hipoteca
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085679
-- **Caratula:** Plan Rombo S.A. de ahorro para fines determinados c/ Manzo, Guillermo Ignacio y otras s/ ejecución prendaria
-- **Fecha:** 2025-04-09
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL-CIVIL
-- **Descriptores:** prenda con registro, hipoteca
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9765-800isoiramus
-
-La Ley 21.309, referida a hipotecas o prendas con registro constituidas para garantizar obligaciones en dinero, en el art. 5 expresamente prevé si se procede al cobro ejecutivo del crédito, la ejecución debe iniciarse por la suma que, en definitiva,...
+El éxito de un recurso de apelación requiere que la impugnación se ocupe de rebatir concreta y puntualmente todas las postulaciones y motivos que forman la "ratio decidendi" del fallo. La omisión de impugnar incluso uno solo de los fundamentos...
 
 ---
 
@@ -9727,19 +9407,35 @@ Si en razón de la madurez suficiente del adolescente, se reconoce la capacidad 
 
 ---
 
-## Cuota alimentaria, abuelos, acción de repetición
+## Abogado del niño
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085647
-- **Caratula:** C. B., J. R. c/ H., M. E. y otra s/ alimentos
+- **Numero:** I0085636
+- **Caratula:** Elgue, Miguel Angel y Elgue, Miguel Angel (h) c/ s/ sucesorio ab intestato (sucesorios acumulados)
 - **Fecha:** 2025-04-09
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** cuota alimentaria, abuelos, acción de repetición
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7465-800isoiramus
+- **Materia:** PROCESAL
+- **Descriptores:** abogado del niño
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6365-800isoiramus
 
-Frente a la fijación de una cuota alimentaria a cargo de la abuela como obligada subsidiaria de la de su propio hijo incumplidor, es a él a quien debe dirigir su reclamo y no a la progenitora reclamante, pues nada le impide repetir de su propio...
+La suficiente madurez del adolescente para llevar a cabo el acto es una condición que con 13 años de edad se presume (discernimiento, art. 261 inc. c) CCC, pauta interpretativa art. 639 inc. b) CCC, y en especial en el marco de los arts. 677 a 679...
+
+---
+
+## Plan de ahorro previo, medida de no innovar
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085673
+- **Caratula:** Matorra, Natalia Evangelina c/ Fca S.A. de ahorro para fines determinados s/ ordinario daños y perjuicios s/ recurso de apelación
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL-PROCESAL
+- **Descriptores:** plan de ahorro previo, medida de no innovar
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3765-800isoiramus
+
+En el marco de un proceso en el que la discusión involucra un contrato de plan de ahorro, resulta idónea la cautelar referida a la abstención de inicio de ejecución prendaria y/o acción judicial de cualquier naturaleza por la parte demandada, en...
 
 ---
 
@@ -9759,19 +9455,307 @@ Aun cuando los agravios sean generales, se debe aplicar un criterio amplio y ben
 
 ---
 
+## Aplicación de la ley, prueba testimonial, cuestiones de hecho y prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085863
+- **Caratula:** Giménez Juan Gabriel c/ Soychu S.A.I.C.F.I.A. c/ s/ Cobro de pesos y entrega de certificación laboral
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** POLITICO
+- **Descriptores:** aplicación de la ley, prueba testimonial, cuestiones de hecho y prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3685-800isoiramus
+
+El hecho de que los testigos sean empleados de la parte demandada, incluso con cargos jerárquicos, no desmerece automáticamente su declaración si se presentan como "necesarios" por haber sido, en virtud de su quehacer, los únicos o mejores...
+
+---
+
+## Derecho laboral, despido, despido con causa, normas de seguridad
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085861
+- **Caratula:** Giménez Juan Gabriel c/ Soychu S.A.I.C.F.I.A. c/ s/ Cobro de pesos y entrega de certificación laboral
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** Derecho laboral, despido, despido con causa, normas de seguridad
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1685-800isoiramus
+
+Se considera justificado el despido directo de un trabajador cuando se acredita que, a pesar de estar debidamente capacitado en normas de seguridad (incluso siendo técnico electricista-mecánico), incurrió junto a un compañero en graves...
+
+---
+
+## Sucesiones, competencia, declinatoria
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085662
+- **Caratula:** Ruiz Diaz, Virginia Verónica Anabel-Sucesorio Ab Intestato c/ s/ incidente competencia
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** sucesiones, competencia, declinatoria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2665-800isoiramus
+
+En materia de competencia sucesoria, si la declinatoria del juez es consentida por la parte interesada, ello debe interpretarse como un desistimiento de la facultad inicialmente ejercida en relación a la prorrogar la competencia territorial dentro...
+
+---
+
+## Plan de ahorro previo, medida de no innovar
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085668
+- **Caratula:** Matorra, Natalia Evangelina c/ Fca S.A. de ahorro para fines determinados s/ ordinario daños y perjuicios s/ recurso de apelación
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL-COMERCIAL
+- **Descriptores:** plan de ahorro previo, medida de no innovar
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8665-800isoiramus
+
+En el marco de un proceso en el que la discusión involucra un contrato de plan de ahorro, la medida cautelar referida a la abstención de inicio de una ejecución prendaria y/o acción judicial de cualquier naturaleza por la parte demandada, dado su...
+
+---
+
+## Medida de no innovar
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085667
+- **Caratula:** Matorra, Natalia Evangelina c/ Fca S.A. de ahorro para fines determinados s/ ordinario daños y perjuicios s/ recurso de apelación
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** medida de no innovar
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7665-800isoiramus
+
+La prohibición de innovar resulta inadmisible cuando tiende a suspender el trámite de otro proceso o a impedir el cumplimiento de una resolución dictada en este. Tal cautelar no puede interferir en otro proceso distinto a aquel en que se la solicitó...
+
+---
+
+## Plan de ahorro previo, medida de no innovar
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085669
+- **Caratula:** Matorra, Natalia Evangelina c/ Fca S.A. de ahorro para fines determinados s/ ordinario daños y perjuicios s/ recurso de apelación
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL-PROCESAL
+- **Descriptores:** plan de ahorro previo, medida de no innovar
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9665-800isoiramus
+
+En el marco de un proceso en el que la discusión involucra un contrato de plan de ahorro, si se admitiera la medida cautelar referida a la abstención de inicio de ejecución prendaria y/o acción judicial de cualquier naturaleza por la parte...
+
+---
+
+## Capacidad procesal, menores
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085637
+- **Caratula:** Elgue, Miguel Angel y Elgue, Miguel Angel (h) c/ s/ sucesorio ab intestato (sucesorios acumulados)
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** capacidad procesal, menores
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7365-800isoiramus
+
+La asistencia interdisciplinaria permitir verificar tanto la existencia de autonomía y madurez suficiente, y por ende capacidad procesal, en un menor de edad aunque no cuente con 13 años, desvirtuando en ese caso la presunción legal, como en sentido...
+
+---
+
+## Costas en el orden causado, mediación, honorarios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085666
+- **Caratula:** R., M. D. C. y otro c/ R., N. M. s/ régimen de comunicación (a favor de r., l. (dni 56.531.481))
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** costas en el orden causado, mediación, honorarios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6665-800isoiramus
+
+Las "costas en el orden causado" implica que cada parte paga sus gastos y los comunes por mitades. Ante ello, y siendo que el costo de la mediación es un gasto común, las partes deben responder cada una por la mitad de la suma regulada en concepto...
+
+---
+
+## Prenda con registro, hipoteca
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085679
+- **Caratula:** Plan Rombo S.A. de ahorro para fines determinados c/ Manzo, Guillermo Ignacio y otras s/ ejecución prendaria
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL-CIVIL
+- **Descriptores:** prenda con registro, hipoteca
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9765-800isoiramus
+
+La Ley 21.309, referida a hipotecas o prendas con registro constituidas para garantizar obligaciones en dinero, en el art. 5 expresamente prevé si se procede al cobro ejecutivo del crédito, la ejecución debe iniciarse por la suma que, en definitiva,...
+
+---
+
+## Aumento de cuota, plan de ahorro previo, ejecución prendaria
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085680
+- **Caratula:** Plan Rombo S.A. de ahorro para fines determinados c/ Manzo, Guillermo Ignacio y otras s/ ejecución prendaria
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-COMERCIAL
+- **Descriptores:** aumento de cuota, plan de ahorro previo, ejecución prendaria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0865-800isoiramus
+
+La previsión normativa de una cláusula de reajuste del valor de las cuotas adeudadas y ejecutadas con motivo de un contrato de prenda que garantiza un contrato de ahorro para fines determinados -art. 5 de la Ley 21.309-, surge a raíz de la...
+
+---
+
+## Honorarios del mediador
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085693
+- **Caratula:** R., M. D. C. y otro c/ R., N. M. s/ régimen de comunicación (a favor de r., l. (dni 56.531.481))
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** honorarios del mediador
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3965-800isoiramus
+
+Lo percibido por el mediador en ocasión de la audiencia ha de ser detraído de la suma resultante de la regulación de sus honorarios y no sumado a la misma, pues así está previsto en el art. 68 RMPO.
+
+---
+
+## Ejecución prendaria, plan de ahorro previo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085678
+- **Caratula:** Plan Rombo S.A. de ahorro para fines determinados c/ Manzo, Guillermo Ignacio y otras s/ ejecución prendaria
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL-COMERCIAL
+- **Descriptores:** ejecución prendaria, plan de ahorro previo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8765-800isoiramus
+
+En las ejecuciones con base en un contrato de prenda que garantiza un contrato de ahorro para fines determinados, existe un marco regulatorio legal particular dado por la Ley N° 21.309 referida a hipotecas o prendas con registro constituidas para...
+
+---
+
+## Derecho procesal, conducta procesal, principios procesales, declaraciones contradictorias
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085860
+- **Caratula:** Giménez Juan Gabriel c/ Soychu S.A.I.C.F.I.A. c/ s/ Cobro de pesos y entrega de certificación laboral
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** Derecho procesal, conducta procesal, principios procesales, declaraciones contradictorias
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0685-800isoiramus
+
+La conducta intercadente o autocontradictoria de una parte procesal, manifestada en versiones distintas de los hechos (ej. en entrevistas, intercambio epistolar y en el juicio), genera una presunción en contra de quien incurre en ella y a favor de...
+
+---
+
+## Medida de no innovar
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085671
+- **Caratula:** Matorra, Natalia Evangelina c/ Fca S.A. de ahorro para fines determinados s/ ordinario daños y perjuicios s/ recurso de apelación
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** medida de no innovar
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1765-800isoiramus
+
+Bajo ciertas circunstancias se admite que una medida cautelar de prohibición de innovar afecte otras actuaciones judiciales, ya sea que se encuentren en curso o que todavía no hayan sido iniciadas, implicando en ese caso, una prohibición de demandar.
+
+---
+
+## Acción de amparo, derecho a la salud
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085690
+- **Caratula:** B., G. c/ Instituto de Obra Social de la Provincia de Entre Rios (IOSPER) s/
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-CONSTITUCIONAL
+- **Descriptores:** acción de amparo, derecho a la salud
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0965-800isoiramus
+
+Si la prestación del amparista requiere insoslayablemente que sea abonado el pago adeudado al profesional especialista -psicopedagoga-, mal puede afirmarse que la cuestión debatida no comprometa seriamente el derecho a la salud, limitándose así a...
+
+---
+
 ## Aplicación de la ley, apreciación de la prueba, pericia médica, dictamen pericial
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085840
-- **Caratula:** Cotto Walter Alexis c/ Asociart S.A. Aseguradora de Riesgos del Trabajo c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-08
+- **Numero:** I0085862
+- **Caratula:** Giménez Juan Gabriel c/ Soychu S.A.I.C.F.I.A. c/ s/ Cobro de pesos y entrega de certificación laboral
+- **Fecha:** 2025-04-09
 - **Provincia:** Entre Ríos
-- **Materia:** LABORAL
+- **Materia:** PROCESAL
 - **Descriptores:** aplicación de la ley, apreciación de la prueba, pericia médica, dictamen pericial
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0485-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2685-800isoiramus
 
-Existe una evidente desproporción entre las incapacidades constatadas por la pericia médica judicial (7,6%) y la que fue motivo de la homologación administrativa (4,9%). Aunque la diferencia numérica sea de 2,6%, para una incapacidad menor, esto...
+Cabe otorgar preponderancia a la pericia médica practicada en autos, que dictaminó una incapacidad del 7,6%, en relación al dictamen de la instancia administrativa (4,9%). El perito judicial consideró una limitación en la extensión de la rodilla...
+
+---
+
+## Aumento de cuota alimentaria
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085646
+- **Caratula:** E., E. I. c/ B., R. E. E. s/ incidente aumento cuota alimentaria (digital)
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** aumento de cuota alimentaria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6465-800isoiramus
+
+Si las partes acordaron una cuota alimentaria en mayo de 2019 -en el caso, $30.000-, la pensión debe ajustarse y dado su carácter la pauta a utilizar es el IPC nivel general a nivel nacional acumulado que mide la evolución promedio de los precios....
+
+---
+
+## Plan de ahorro previo, medida de no innovar
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085672
+- **Caratula:** Matorra, Natalia Evangelina c/ Fca S.A. de ahorro para fines determinados s/ ordinario daños y perjuicios s/ recurso de apelación
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL-PROCESAL
+- **Descriptores:** plan de ahorro previo, medida de no innovar
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2765-800isoiramus
+
+En el marco de un proceso en el que la discusión involucra un contrato de plan de ahorro, resulta idónea la cautelar referida a la abstención de inicio de ejecución prendaria y/o acción judicial de cualquier naturaleza por la parte demandada, pues...
+
+---
+
+## Cuota alimentaria, abuelos, acción de repetición
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085647
+- **Caratula:** C. B., J. R. c/ H., M. E. y otra s/ alimentos
+- **Fecha:** 2025-04-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** cuota alimentaria, abuelos, acción de repetición
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7465-800isoiramus
+
+Frente a la fijación de una cuota alimentaria a cargo de la abuela como obligada subsidiaria de la de su propio hijo incumplidor, es a él a quien debe dirigir su reclamo y no a la progenitora reclamante, pues nada le impide repetir de su propio...
 
 ---
 
@@ -9791,51 +9775,19 @@ Habiendo el trabajador optado por la acción civil, debe asumir la carga de prob
 
 ---
 
-## Aplicación de la ley, apreciación de la prueba, pericia médica, dictamen pericial
+## Sucesiones, prórroga de la competencia
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085879
-- **Caratula:** Gette Carlos Enrique c/ La Segunda Aseguradora de Riesgos del Trabajo S.A. c/ s/ Accidente de trabajo
+- **Numero:** I0085663
+- **Caratula:** Sánchez, José María -sucesorio ab intestato c/ s/ incidente
 - **Fecha:** 2025-04-08
 - **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** aplicación de la ley, apreciación de la prueba, pericia médica, dictamen pericial
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9785-800isoiramus
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** sucesiones, prórroga de la competencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3665-800isoiramus
 
-El dictamen pericial médico constituye la prueba por excelencia para determinar los daños físicos y la entidad actual de las secuelas de todo siniestro sufrido por los trabajadores. El apartamiento de sus conclusiones requiere razones serias y...
-
----
-
-## Costas, excepciones procesales, sentencia, legitimación activa
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085880
-- **Caratula:** Gette Carlos Enrique c/ La Segunda Aseguradora de Riesgos del Trabajo S.A. c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-08
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** costas, excepciones procesales, sentencia, legitimación activa
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0885-800isoiramus
-
-Cuando las excepciones (ej. incompetencia o falta de legitimación activa) son opuestas como tales y resueltas en la sentencia definitiva como defensa de fondo, carecen de autonomía arancelaria. El artículo 69 de la Ley 7046 está previsto solamente...
-
----
-
-## Asegurador por riesgos del trabajo, determinación de la incapacidad, comisiones médicas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085839
-- **Caratula:** Cotto Walter Alexis c/ Asociart S.A. Aseguradora de Riesgos del Trabajo c/ s/ Accidente de trabajo
-- **Fecha:** 2025-04-08
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, determinación de la incapacidad, comisiones médicas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9385-800isoiramus
-
-La forma en que se estableció la incapacidad del actor en sede administrativa atenta contra la imparcialidad e igualdad que el trámite ante las Comisiones Médicas debería tener, vulnerando la garantía de defensa. El trabajador nunca fue revisado...
+En materia de competencia sucesoria, la ley adjetiva local admite la posibilidad de prorrogar la competencia territorial dentro de la misma provincia siempre que haya conformidad de la totalidad de los herederos, y por último que ésta opera...
 
 ---
 
@@ -9855,19 +9807,19 @@ El actor optó por la vía de la responsabilidad civil contra la ART, renunciand
 
 ---
 
-## Asegurador por riesgos del trabajo, obligaciones de las partes
+## Costas, excepciones procesales, sentencia, legitimación activa
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085828
-- **Caratula:** Rodríguez Quipildor Juan Esteban c/ Provincia Art S.A. c/ s/ Accidente de trabajo
+- **Numero:** I0085880
+- **Caratula:** Gette Carlos Enrique c/ La Segunda Aseguradora de Riesgos del Trabajo S.A. c/ s/ Accidente de trabajo
 - **Fecha:** 2025-04-08
 - **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, obligaciones de las partes
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8285-800isoiramus
+- **Materia:** PROCESAL
+- **Descriptores:** costas, excepciones procesales, sentencia, legitimación activa
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0885-800isoiramus
 
-La ART tiene obligaciones concretas de prevención determinadas en el art. 4 apartado 2 de la Ley 24.557 y en el Decreto 170/96, incluyendo evaluaciones, visitas periódicas de riesgos, medidas correctivas, capacitación para el personal, y plan de...
+Cuando las excepciones (ej. incompetencia o falta de legitimación activa) son opuestas como tales y resueltas en la sentencia definitiva como defensa de fondo, carecen de autonomía arancelaria. El artículo 69 de la Ley 7046 está previsto solamente...
 
 ---
 
@@ -9887,6 +9839,38 @@ Resulta inoponible a las reales acreencias del trabajador el acuerdo homologado 
 
 ---
 
+## Asegurador por riesgos del trabajo, obligaciones de las partes
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085828
+- **Caratula:** Rodríguez Quipildor Juan Esteban c/ Provincia Art S.A. c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-08
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, obligaciones de las partes
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8285-800isoiramus
+
+La ART tiene obligaciones concretas de prevención determinadas en el art. 4 apartado 2 de la Ley 24.557 y en el Decreto 170/96, incluyendo evaluaciones, visitas periódicas de riesgos, medidas correctivas, capacitación para el personal, y plan de...
+
+---
+
+## Aplicación de la ley, apreciación de la prueba, pericia médica, dictamen pericial
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085840
+- **Caratula:** Cotto Walter Alexis c/ Asociart S.A. Aseguradora de Riesgos del Trabajo c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-08
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** aplicación de la ley, apreciación de la prueba, pericia médica, dictamen pericial
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0485-800isoiramus
+
+Existe una evidente desproporción entre las incapacidades constatadas por la pericia médica judicial (7,6%) y la que fue motivo de la homologación administrativa (4,9%). Aunque la diferencia numérica sea de 2,6%, para una incapacidad menor, esto...
+
+---
+
 ## Asegurador por riesgos del trabajo, acción de responsabilidad, acción por omisión
 
 - **Tipo:** Jurisprudencia
@@ -9903,99 +9887,35 @@ La responsabilidad de la ART en el ámbito del derecho civil se basa fundamental
 
 ---
 
-## Sucesiones, prórroga de la competencia
+## Asegurador por riesgos del trabajo, determinación de la incapacidad, comisiones médicas
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085663
-- **Caratula:** Sánchez, José María -sucesorio ab intestato c/ s/ incidente
+- **Numero:** I0085839
+- **Caratula:** Cotto Walter Alexis c/ Asociart S.A. Aseguradora de Riesgos del Trabajo c/ s/ Accidente de trabajo
 - **Fecha:** 2025-04-08
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** sucesiones, prórroga de la competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3665-800isoiramus
+- **Materia:** LABORAL
+- **Descriptores:** asegurador por riesgos del trabajo, riesgos del trabajo, determinación de la incapacidad, comisiones médicas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9385-800isoiramus
 
-En materia de competencia sucesoria, la ley adjetiva local admite la posibilidad de prorrogar la competencia territorial dentro de la misma provincia siempre que haya conformidad de la totalidad de los herederos, y por último que ésta opera...
+La forma en que se estableció la incapacidad del actor en sede administrativa atenta contra la imparcialidad e igualdad que el trámite ante las Comisiones Médicas debería tener, vulnerando la garantía de defensa. El trabajador nunca fue revisado...
 
 ---
 
-## Suspensión del proceso judicial, resoluciones irrecurribles
+## Aplicación de la ley, apreciación de la prueba, pericia médica, dictamen pericial
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085677
-- **Caratula:** V., A. D. c/ G., M. A. s/ incidente nulidad ("gervasoni miguel angel c/ vallenari angela dolores s/ divorcio" expte. n° 13298.)
-- **Fecha:** 2025-04-07
+- **Numero:** I0085879
+- **Caratula:** Gette Carlos Enrique c/ La Segunda Aseguradora de Riesgos del Trabajo S.A. c/ s/ Accidente de trabajo
+- **Fecha:** 2025-04-08
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
-- **Descriptores:** suspensión del proceso judicial, resoluciones irrecurribles
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7765-800isoiramus
+- **Descriptores:** aplicación de la ley, apreciación de la prueba, pericia médica, dictamen pericial
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9785-800isoiramus
 
-EL art. 173 CPCC, aplicable por remisión expresa del art. 325 LPF, prevé que si ante la promoción del incidente el juez resuelve suspender la prosecución del proceso principal, la resolución será irrecurrible.
-
----
-
-## Defensa en juicio, subasta
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085681
-- **Caratula:** Fca Compañía Financiera c/ Dearmas, Luis Eduardo y otra s/ ejecución prendaria s/ recurso de queja
-- **Fecha:** 2025-04-07
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** defensa en juicio, subasta
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1865-800isoiramus
-
-Existen situaciones de excepción al principio de la inapelabilidad sentado para las resoluciones que se dictaren en el trámite de cumplimiento de la sentencia de remate en el primer párrafo del art. 546 CPCC conforme lo explicita la misma norma. Las...
-
----
-
-## Restricciones a la capacidad, legitimación procesal, cónyuge
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085642
-- **Caratula:** G., M. A. c/ s/ restricciones a la capacidad
-- **Fecha:** 2025-04-07
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** restricciones a la capacidad, legitimación procesal, cónyuge
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2465-800isoiramus
-
-En los procesos de restricción a la capacidad, la decisión del Ministerio Público de la Defensa de continuar el proceso, a pesar del cuestionamiento sobre la legitimación inicial de la cónyuge del beneficiario, se alinea entonces con su facultad de...
-
----
-
-## Restricciones a la capacidad, legitimación procesal
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085639
-- **Caratula:** G., M. A. c/ s/ restricciones a la capacidad
-- **Fecha:** 2025-04-07
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** restricciones a la capacidad, legitimación procesal
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9365-800isoiramus
-
-En los procesos de restricción a la capacidad, la legitimación que el art. 33 inc. d) CCC otorga al Ministerio Público, se suma a las competencias que le asigna el art. 103, y las refuerza, para evitar el desamparo de personas sin familia o que...
-
----
-
-## Restricciones a la capacidad, legitimación procesal
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085640
-- **Caratula:** G., M. A. c/ s/ restricciones a la capacidad
-- **Fecha:** 2025-04-07
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** restricciones a la capacidad, legitimación procesal
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0465-800isoiramus
-
-En los procesos de restricción a la capacidad, el Código Civil y Comercial expande el espectro de la legitimación del Ministerio Público, señalando que faculta a las personas carentes de legitimación directa para instar la declaración de incapacidad...
+El dictamen pericial médico constituye la prueba por excelencia para determinar los daños físicos y la entidad actual de las secuelas de todo siniestro sufrido por los trabajadores. El apartamiento de sus conclusiones requiere razones serias y...
 
 ---
 
@@ -10012,22 +9932,6 @@ En los procesos de restricción a la capacidad, el Código Civil y Comercial exp
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8365-800isoiramus
 
 El código de fondo, en su art. 33, pone un especial cuidado al enunciar los legitimados para iniciar el proceso de restricción a la capacidad, con el objetivo de evitar que se convierta en un instrumento distinto al resguardo de la persona y su...
-
----
-
-## Restricciones a la capacidad, legitimación activa, cónyuge
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085641
-- **Caratula:** G., M. A. c/ s/ restricciones a la capacidad
-- **Fecha:** 2025-04-07
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** restricciones a la capacidad, legitimación activa, cónyuge
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1465-800isoiramus
-
-En los procesos de restricción a la capacidad, el Ministerio Público ejerce su legitimación necesaria con el propósito de asegurar la salvaguarda de los derechos del beneficiario de la acción, aun cuando exista una controversia respecto de la...
 
 ---
 
@@ -10063,19 +9967,99 @@ Normalmente el depósito judicial constituye una razón válida para suspender l
 
 ---
 
-## Simulación, medios de prueba
+## Restricciones a la capacidad, legitimación procesal
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085651
-- **Caratula:** Cabrera, Fabricio Ricardo c/ Noro, Bruno Nazareno y otro s/ ordinario simulación
-- **Fecha:** 2025-04-03
+- **Numero:** I0085640
+- **Caratula:** G., M. A. c/ s/ restricciones a la capacidad
+- **Fecha:** 2025-04-07
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-PROCESAL
-- **Descriptores:** simulación, medios de prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1565-800isoiramus
+- **Descriptores:** restricciones a la capacidad, legitimación procesal
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0465-800isoiramus
 
-Si la acción de simulación es promovida por un tercero, éste puede recurrir a cualquier medio probatorio para su demostración, sin que lo alcance la restricción que a las partes del acto impugnado imponía el art. 960 CC, donde tienen particular...
+En los procesos de restricción a la capacidad, el Código Civil y Comercial expande el espectro de la legitimación del Ministerio Público, señalando que faculta a las personas carentes de legitimación directa para instar la declaración de incapacidad...
+
+---
+
+## Restricciones a la capacidad, legitimación procesal
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085639
+- **Caratula:** G., M. A. c/ s/ restricciones a la capacidad
+- **Fecha:** 2025-04-07
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** restricciones a la capacidad, legitimación procesal
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9365-800isoiramus
+
+En los procesos de restricción a la capacidad, la legitimación que el art. 33 inc. d) CCC otorga al Ministerio Público, se suma a las competencias que le asigna el art. 103, y las refuerza, para evitar el desamparo de personas sin familia o que...
+
+---
+
+## Restricciones a la capacidad, legitimación activa, cónyuge
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085641
+- **Caratula:** G., M. A. c/ s/ restricciones a la capacidad
+- **Fecha:** 2025-04-07
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** restricciones a la capacidad, legitimación activa, cónyuge
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1465-800isoiramus
+
+En los procesos de restricción a la capacidad, el Ministerio Público ejerce su legitimación necesaria con el propósito de asegurar la salvaguarda de los derechos del beneficiario de la acción, aun cuando exista una controversia respecto de la...
+
+---
+
+## Suspensión del proceso judicial, resoluciones irrecurribles
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085677
+- **Caratula:** V., A. D. c/ G., M. A. s/ incidente nulidad ("gervasoni miguel angel c/ vallenari angela dolores s/ divorcio" expte. n° 13298.)
+- **Fecha:** 2025-04-07
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** suspensión del proceso judicial, resoluciones irrecurribles
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7765-800isoiramus
+
+EL art. 173 CPCC, aplicable por remisión expresa del art. 325 LPF, prevé que si ante la promoción del incidente el juez resuelve suspender la prosecución del proceso principal, la resolución será irrecurrible.
+
+---
+
+## Restricciones a la capacidad, legitimación procesal, cónyuge
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085642
+- **Caratula:** G., M. A. c/ s/ restricciones a la capacidad
+- **Fecha:** 2025-04-07
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** restricciones a la capacidad, legitimación procesal, cónyuge
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2465-800isoiramus
+
+En los procesos de restricción a la capacidad, la decisión del Ministerio Público de la Defensa de continuar el proceso, a pesar del cuestionamiento sobre la legitimación inicial de la cónyuge del beneficiario, se alinea entonces con su facultad de...
+
+---
+
+## Defensa en juicio, subasta
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085681
+- **Caratula:** Fca Compañía Financiera c/ Dearmas, Luis Eduardo y otra s/ ejecución prendaria s/ recurso de queja
+- **Fecha:** 2025-04-07
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** defensa en juicio, subasta
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1865-800isoiramus
+
+Existen situaciones de excepción al principio de la inapelabilidad sentado para las resoluciones que se dictaren en el trámite de cumplimiento de la sentencia de remate en el primer párrafo del art. 546 CPCC conforme lo explicita la misma norma. Las...
 
 ---
 
@@ -10095,38 +10079,6 @@ Si se condena por un rubro resarcitorio que no fue reclamado, y ni siquiera form
 
 ---
 
-## Simulación, presunciones
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085652
-- **Caratula:** Cabrera, Fabricio Ricardo c/ Noro, Bruno Nazareno y otro s/ ordinario simulación
-- **Fecha:** 2025-04-03
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** simulación, presunciones
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2565-800isoiramus
-
-La prueba de la simulación es indirecta, de indicios, de conjeturas o presunciones, y además, operan las "cargas probatorias dinámicas", como deber de colaboración particular de quien tiene mayor facilidad de alegar hechos y aportar evidencias.
-
----
-
-## Acción de amparo, salud humana, peligro en la demora, procedencia del recurso, enfermedades
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085850
-- **Caratula:** Chareun Ángela Rosana c/ Instituto de Obra Social de la Provincia de Entre Ríos c/ s/ Acción de amparo
-- **Fecha:** 2025-04-03
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL
-- **Descriptores:** acción de amparo, salud humana, peligro en la demora, procedencia del recurso, enfermedades
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0585-800isoiramus
-
-Aunque la Obra Social argumentó que la cirugía y la cobertura fueron autorizadas al 100% por el Fondo Voluntario, y que no existía rechazo, se determinó que la falta de entrega de los insumos necesarios configura una omisión que en forma ilegítima...
-
----
-
 ## Simulación, carga de la prueba
 
 - **Tipo:** Jurisprudencia
@@ -10140,22 +10092,6 @@ Aunque la Obra Social argumentó que la cirugía y la cobertura fueron autorizad
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3565-800isoiramus
 
 Al demandado por simulación le incumbe el deber moral de aportar los elementos tendientes a demostrar su inocencia y los hechos por él invocados, tratando de convencer de la honestidad y seriedad del acto, colaborando con la justicia en el...
-
----
-
-## Facultades del juez
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085660
-- **Caratula:** Benedetti, Carla c/ Mignone, Silvio Raúl s/ ordinario daños y perjuicios (blsg. ac.19.5.20. reg.n° 1. emergencia sanitaria.)
-- **Fecha:** 2025-04-03
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** facultades del juez
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0665-800isoiramus
-
-La demanda fija los límites de los poderes del juez, cuya decisión no puede condenar a quien no ha sido demandado, ni recaer sobre una cosa no reclamada o sobre un hecho no propuesto a su decisión.
 
 ---
 
@@ -10175,19 +10111,67 @@ Cuando se acusa a un acto de simulado con fines defraudatorios, no basta a la pa
 
 ---
 
-## Sucesiones, competencia
+## Facultades del juez
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085665
-- **Caratula:** Alegre, Cirila / sucesorio ab intestato c/ s/ recurso de apelación
-- **Fecha:** 2025-04-01
+- **Numero:** I0085660
+- **Caratula:** Benedetti, Carla c/ Mignone, Silvio Raúl s/ ordinario daños y perjuicios (blsg. ac.19.5.20. reg.n° 1. emergencia sanitaria.)
+- **Fecha:** 2025-04-03
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** facultades del juez
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0665-800isoiramus
+
+La demanda fija los límites de los poderes del juez, cuya decisión no puede condenar a quien no ha sido demandado, ni recaer sobre una cosa no reclamada o sobre un hecho no propuesto a su decisión.
+
+---
+
+## Simulación, medios de prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085651
+- **Caratula:** Cabrera, Fabricio Ricardo c/ Noro, Bruno Nazareno y otro s/ ordinario simulación
+- **Fecha:** 2025-04-03
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-PROCESAL
-- **Descriptores:** sucesiones, competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5665-800isoiramus
+- **Descriptores:** simulación, medios de prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1565-800isoiramus
 
-Para determinar el último domicilio del causante y, por ende, la competencia para entender en el juicio sucesorio, por tratarse de una cuestión de hecho, son válidos todos los medios y clases de prueba; en ese sentido amplio, la información sumaria...
+Si la acción de simulación es promovida por un tercero, éste puede recurrir a cualquier medio probatorio para su demostración, sin que lo alcance la restricción que a las partes del acto impugnado imponía el art. 960 CC, donde tienen particular...
+
+---
+
+## Acción de amparo, salud humana, peligro en la demora, procedencia del recurso, enfermedades
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085850
+- **Caratula:** Chareun Ángela Rosana c/ Instituto de Obra Social de la Provincia de Entre Ríos c/ s/ Acción de amparo
+- **Fecha:** 2025-04-03
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL
+- **Descriptores:** acción de amparo, salud humana, peligro en la demora, procedencia del recurso, enfermedades
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0585-800isoiramus
+
+Aunque la Obra Social argumentó que la cirugía y la cobertura fueron autorizadas al 100% por el Fondo Voluntario, y que no existía rechazo, se determinó que la falta de entrega de los insumos necesarios configura una omisión que en forma ilegítima...
+
+---
+
+## Simulación, presunciones
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085652
+- **Caratula:** Cabrera, Fabricio Ricardo c/ Noro, Bruno Nazareno y otro s/ ordinario simulación
+- **Fecha:** 2025-04-03
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** simulación, presunciones
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2565-800isoiramus
+
+La prueba de la simulación es indirecta, de indicios, de conjeturas o presunciones, y además, operan las "cargas probatorias dinámicas", como deber de colaboración particular de quien tiene mayor facilidad de alegar hechos y aportar evidencias.
 
 ---
 
@@ -10207,67 +10191,19 @@ La razón del art. 2336 CCC tiene relación con la definición que de domicilio 
 
 ---
 
-## Notificación, procedimiento monitorio
+## Sucesiones, competencia
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085720
-- **Caratula:** Administradora Tributaria de Entre Rios c/ Herederos y/o Sucesores de Nachtrieb, Bruno s/ monitorio apremio
-- **Fecha:** 2025-03-31
+- **Numero:** I0085665
+- **Caratula:** Alegre, Cirila / sucesorio ab intestato c/ s/ recurso de apelación
+- **Fecha:** 2025-04-01
 - **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** notificación, procedimiento monitorio
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0275-800isoiramus
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** sucesiones, competencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5665-800isoiramus
 
-El art. 476 CPCC, coincidente con el espíritu del art. 133, consagra de manera particular cómo debe practicarse la notificación de la sentencia monitoria; acto que según la norma requiere que se concrete en domicilio real ya sea por cédula, acta...
-
----
-
-## Traslado de la demanda
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085718
-- **Caratula:** Administradora Tributaria de Entre Rios c/ Herederos y/o Sucesores de Nachtrieb, Bruno s/ monitorio apremio
-- **Fecha:** 2025-03-31
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** traslado de la demanda
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8175-800isoiramus
-
-La notificación del traslado de demanda por carta documento no contempla la participación de un oficial público alguno, ni la entrega de copias a las que refiere el art. 117 de nuestro Código de procedimiento, ni los pasos establecidos para la...
-
----
-
-## Debido proceso, acceso a la justicia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085724
-- **Caratula:** Administradora Tributaria de Entre Rios c/ Herederos y/o Sucesores de Nachtrieb, Bruno s/ monitorio apremio
-- **Fecha:** 2025-03-31
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL
-- **Descriptores:** debido proceso, acceso a la justicia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4275-800isoiramus
-
-En paralelo a las reglas del debido proceso, el nuevo paradigma constitucional exige el efectivo acceso a la justicia donde para ello la ley procesal debe interpretarse conforme al principio de instrumentalidad de las formas, de manera progresiva...
-
----
-
-## Traslado de la demanda
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085719
-- **Caratula:** Administradora Tributaria de Entre Rios c/ Herederos y/o Sucesores de Nachtrieb, Bruno s/ monitorio apremio
-- **Fecha:** 2025-03-31
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** traslado de la demanda
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9175-800isoiramus
-
-El modo en que se notifica el traslado de la demanda se encuentra expresamente regulado en los arts. 132 inciso 1, 133, y 326 a 331 del CPCC. Bajo tales disposiciones, la notificación de dicho acto por medio de carta documento no es un modo previsto...
+Para determinar el último domicilio del causante y, por ende, la competencia para entender en el juicio sucesorio, por tratarse de una cuestión de hecho, son válidos todos los medios y clases de prueba; en ese sentido amplio, la información sumaria...
 
 ---
 
@@ -10303,6 +10239,38 @@ La carta documento emitida por el Correo Oficial de la República Argentina, com
 
 ---
 
+## Traslado de la demanda
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085719
+- **Caratula:** Administradora Tributaria de Entre Rios c/ Herederos y/o Sucesores de Nachtrieb, Bruno s/ monitorio apremio
+- **Fecha:** 2025-03-31
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** traslado de la demanda
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9175-800isoiramus
+
+El modo en que se notifica el traslado de la demanda se encuentra expresamente regulado en los arts. 132 inciso 1, 133, y 326 a 331 del CPCC. Bajo tales disposiciones, la notificación de dicho acto por medio de carta documento no es un modo previsto...
+
+---
+
+## Notificación, procedimiento monitorio
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085720
+- **Caratula:** Administradora Tributaria de Entre Rios c/ Herederos y/o Sucesores de Nachtrieb, Bruno s/ monitorio apremio
+- **Fecha:** 2025-03-31
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** notificación, procedimiento monitorio
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0275-800isoiramus
+
+El art. 476 CPCC, coincidente con el espíritu del art. 133, consagra de manera particular cómo debe practicarse la notificación de la sentencia monitoria; acto que según la norma requiere que se concrete en domicilio real ya sea por cédula, acta...
+
+---
+
 ## Traslado de la demanda, notificación
 
 - **Tipo:** Jurisprudencia
@@ -10319,6 +10287,22 @@ La notificación del traslado de la demanda por medio de carta documento no es u
 
 ---
 
+## Traslado de la demanda
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085718
+- **Caratula:** Administradora Tributaria de Entre Rios c/ Herederos y/o Sucesores de Nachtrieb, Bruno s/ monitorio apremio
+- **Fecha:** 2025-03-31
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** traslado de la demanda
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8175-800isoiramus
+
+La notificación del traslado de demanda por carta documento no contempla la participación de un oficial público alguno, ni la entrega de copias a las que refiere el art. 117 de nuestro Código de procedimiento, ni los pasos establecidos para la...
+
+---
+
 ## Traslado de la demanda, notificación
 
 - **Tipo:** Jurisprudencia
@@ -10332,6 +10316,54 @@ La notificación del traslado de la demanda por medio de carta documento no es u
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2275-800isoiramus
 
 El empleo de la carta documento para la notificación del traslado de la demanda, constituye una modalidad que conlleva que la calidad del acto de comunicación y el resguardo del derecho de defensa resulte asegurada por la efectividad y completitud...
+
+---
+
+## Debido proceso, acceso a la justicia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085724
+- **Caratula:** Administradora Tributaria de Entre Rios c/ Herederos y/o Sucesores de Nachtrieb, Bruno s/ monitorio apremio
+- **Fecha:** 2025-03-31
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL
+- **Descriptores:** debido proceso, acceso a la justicia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4275-800isoiramus
+
+En paralelo a las reglas del debido proceso, el nuevo paradigma constitucional exige el efectivo acceso a la justicia donde para ello la ley procesal debe interpretarse conforme al principio de instrumentalidad de las formas, de manera progresiva...
+
+---
+
+## Honorarios, notificación, domicilio real
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085742
+- **Caratula:** Superior Gobierno de la Provincia de Entre Rios c/ Benedetti, Liliana Maria Ines s- Ordinario por cobro de pesos (10003) s/ recurso de queja
+- **Fecha:** 2025-03-28
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** honorarios, notificación, domicilio real
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2475-800isoiramus
+
+Si no se concretó la notificación de los honorarios en el domicilio real del obligado al pago, y el nuevo letrado patrocinante de éste interpone el recurso arancelario "en diligencia" dentro del plazo de los dos días acordados por el juez con motivo...
+
+---
+
+## Honorarios, notificación, domicilio electrónico
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085740
+- **Caratula:** Superior Gobierno de la Provincia de Entre Rios c/ Benedetti, Liliana Maria Ines s- Ordinario por cobro de pesos (10003) s/ recurso de queja
+- **Fecha:** 2025-03-28
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** honorarios, notificación, domicilio electrónico
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0475-800isoiramus
+
+La notificación de los honorarios en el domicilio electrónico constituido en representación del deudor es acorde con la implementación del sistema reglado por Ac. Gral. STJER N°15/2018, que sustituyó la notificación por cédula, con las excepciones...
 
 ---
 
@@ -10367,67 +10399,19 @@ Con el fin de buscar una solución armonizadora entre la posibilidad de apelaci�
 
 ---
 
-## Honorarios, notificación, domicilio electrónico
+## Remoción del administrador de la herencia
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085740
-- **Caratula:** Superior Gobierno de la Provincia de Entre Rios c/ Benedetti, Liliana Maria Ines s- Ordinario por cobro de pesos (10003) s/ recurso de queja
-- **Fecha:** 2025-03-28
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** honorarios, notificación, domicilio electrónico
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0475-800isoiramus
-
-La notificación de los honorarios en el domicilio electrónico constituido en representación del deudor es acorde con la implementación del sistema reglado por Ac. Gral. STJER N°15/2018, que sustituyó la notificación por cédula, con las excepciones...
-
----
-
-## Honorarios, notificación, domicilio real
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085742
-- **Caratula:** Superior Gobierno de la Provincia de Entre Rios c/ Benedetti, Liliana Maria Ines s- Ordinario por cobro de pesos (10003) s/ recurso de queja
-- **Fecha:** 2025-03-28
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** honorarios, notificación, domicilio real
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2475-800isoiramus
-
-Si no se concretó la notificación de los honorarios en el domicilio real del obligado al pago, y el nuevo letrado patrocinante de éste interpone el recurso arancelario "en diligencia" dentro del plazo de los dos días acordados por el juez con motivo...
-
----
-
-## Violencia de género, prórroga de la medida cautelar
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085699
-- **Caratula:** G., M. R. c/ C., J. E. (24235) s/ violencia familiar
+- **Numero:** I0085734
+- **Caratula:** Etchegoyen, Horacio Alfredo - Sucesorio Ab Intestato y Testamentario c/ s/ incidente de remoción de administrador
 - **Fecha:** 2025-03-27
 - **Provincia:** Entre Ríos
-- **Materia:** DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** violencia de género, prórroga de la medida cautelar
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9965-800isoiramus
+- **Materia:** CIVIL
+- **Descriptores:** remoción del administrador de la herencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4375-800isoiramus
 
-En el marco de una violencia de género, si el panorama no es claro en torno a que no existan factores de riesgo luego de dictadas las medidas de protección, ni se conoce la real voluntad de la denunciante sobre la eventual recomposición de la...
-
----
-
-## Daños y perjuicios, costas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085729
-- **Caratula:** Veronesi, María de los Angeles y otros c/ Veronesi, Ignacio - Ejecución de Sentencia s/ incidente (legajo apelación)
-- **Fecha:** 2025-03-27
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** daños y perjuicios, costas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9275-800isoiramus
-
-En el procedimiento previsto para la determinación de daños y perjuicios del art. 499 CPCC, si la actuación del perito tasador a los fines de determinar el valor de mercado del inmueble involucrado en el acuerdo ejecutado estuvo en esencia motivada...
+Sin desconocer que el juez puede remover de oficio al administrador cuando su actuación importe un mal desempeño de su cargo (art. 743 CPCC), si las causas de remoción son alegadas por uno de los herederos, es éste quien tiene la carga de...
 
 ---
 
@@ -10447,54 +10431,6 @@ Cuando los acuerdos incluyen el convenio regulador referente a la distribución 
 
 ---
 
-## Violencia de género, medidas cautelares
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085698
-- **Caratula:** G., M. R. c/ C., J. E. (24235) s/ violencia familiar
-- **Fecha:** 2025-03-27
-- **Provincia:** Entre Ríos
-- **Materia:** DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** violencia de género, medidas cautelares
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8965-800isoiramus
-
-En el marco de una violencia de género, si existen indicios ciertos sobre situaciones de violencia verbal, amenazas y sometimiento, ello habilita al juez de grado a prorrogar las medidas de protección oportunamente dictadas, ya que frente a...
-
----
-
-## Daños y perjuicios, medios de prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085728
-- **Caratula:** Veronesi, María de los Angeles y otros c/ Veronesi, Ignacio - Ejecución de Sentencia s/ incidente (legajo apelación)
-- **Fecha:** 2025-03-27
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** daños y perjuicios, medios de prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8275-800isoiramus
-
-En el procedimiento previsto para la determinación de daños y perjuicios del art. 499 CPCC, cuando se tenga que determinar el valor de mercado del inmueble involucrado en el acuerdo ejecutado, la intervención de un perito tasador constituye un...
-
----
-
-## Alimentos provisionales
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085704
-- **Caratula:** G., P. S. c/ G., J. D. s/ alimentos s/ incidente legajo apelación efecto devolutivo
-- **Fecha:** 2025-03-27
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** alimentos provisionales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4075-800isoiramus
-
-No es óbice para la fijación de la cuota alimentaria mensual provisoria que el alimentante entienda que cumple con su obligación alimentaria y vea innecesaria una cuota provisional, en cuanto la misma no puede quedar a su arbitrio, y exige...
-
----
-
 ## Rendición de cuentas, costas
 
 - **Tipo:** Jurisprudencia
@@ -10508,102 +10444,6 @@ No es óbice para la fijación de la cuota alimentaria mensual provisoria que el
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5175-800isoiramus
 
 Si la rendición de cuentas no es aprobada, y no existe mérito que permita justificar una eximición total o parcialmente en el pago de las costas, la decisión de imponerlas por el orden causado implicaría de algún modo desincentivar el adecuado...
-
----
-
-## Violencia de género, falta de prueba, prórroga de la medida cautelar
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085695
-- **Caratula:** G., M. R. c/ C., J. E. (24235) s/ violencia familiar
-- **Fecha:** 2025-03-27
-- **Provincia:** Entre Ríos
-- **Materia:** DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** violencia de género, falta de prueba, prórroga de la medida cautelar
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5965-800isoiramus
-
-Si no se observa prueba alguna de hechos concretos de violencia que no sean las originales denunciadas por la denunciante, quien a su vez expresó su voluntad de que sean dejadas sin efectos las medidas de protección, no puede decidirse una prórroga...
-
----
-
-## Prueba de cargo, remoción del administrador de la herencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085733
-- **Caratula:** Etchegoyen, Horacio Alfredo - Sucesorio Ab Intestato y Testamentario c/ s/ incidente de remoción de administrador
-- **Fecha:** 2025-03-27
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** prueba de cargo, remoción del administrador de la herencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3375-800isoiramus
-
-La procedencia de la remoción del administrador de la sucesión exige la prueba de cargos de tal gravedad que importen un peligro para los bienes administrados, y si bien el incumplimiento al deber de rendir cuentas que impone la ley es una causal de...
-
----
-
-## Remoción del administrador de la herencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085734
-- **Caratula:** Etchegoyen, Horacio Alfredo - Sucesorio Ab Intestato y Testamentario c/ s/ incidente de remoción de administrador
-- **Fecha:** 2025-03-27
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** remoción del administrador de la herencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4375-800isoiramus
-
-Sin desconocer que el juez puede remover de oficio al administrador cuando su actuación importe un mal desempeño de su cargo (art. 743 CPCC), si las causas de remoción son alegadas por uno de los herederos, es éste quien tiene la carga de...
-
----
-
-## Rendición de cuentas, prescripción, costas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085714
-- **Caratula:** Gómez, Elsa Ester c/ Herederos y/o Sucesores de Taffarel, Luis María s/ medida autosatisfactiva s/ incidente rendición de cuentas
-- **Fecha:** 2025-03-27
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** rendición de cuentas, prescripción, costas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4175-800isoiramus
-
-Tratándose de un incidente de rendición de cuentas, resultan aplicables las prescripciones del art. 65 CPCC por expresa remisión del art. 66, como también el vencimiento parcial y mutuo regulado en el art. 68 CPCC. Por tal motivo, si la rendición no...
-
----
-
-## Acción subrogatoria
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085727
-- **Caratula:** Veronesi, María de los Angeles y otros c/ Veronesi, Ignacio - Ejecución de Sentencia s/ incidente (legajo apelación)
-- **Fecha:** 2025-03-27
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** acción subrogatoria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7275-800isoiramus
-
-La subrogación ejecutiva prevista por el art. 499 CPCC -condena a hacer- en la que los acreedores (ejecutantes) optaron por el reclamo de los daños y perjuicios, parte de la facultad concedida por la norma procesal ante el incumplimiento de la...
-
----
-
-## Alimentos atrasados, excepción de prescripción
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085705
-- **Caratula:** B., F. c/ s/ homologación de convenio (civil) (mediación)
-- **Fecha:** 2025-03-27
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** alimentos atrasados, excepción de prescripción
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5075-800isoiramus
-
-Si el alimentante al contestar la intimación a abonar alimentos adeudados en los términos del art. 156 LPF, opone la excepción de prescripción para el caso que se le reclame una deuda anterior a una determinada fecha, y la planilla practicada no...
 
 ---
 
@@ -10639,6 +10479,118 @@ En el marco de una violencia de género, si la propia denunciante interesa dejar
 
 ---
 
+## Rendición de cuentas, prescripción, costas
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085714
+- **Caratula:** Gómez, Elsa Ester c/ Herederos y/o Sucesores de Taffarel, Luis María s/ medida autosatisfactiva s/ incidente rendición de cuentas
+- **Fecha:** 2025-03-27
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** rendición de cuentas, prescripción, costas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4175-800isoiramus
+
+Tratándose de un incidente de rendición de cuentas, resultan aplicables las prescripciones del art. 65 CPCC por expresa remisión del art. 66, como también el vencimiento parcial y mutuo regulado en el art. 68 CPCC. Por tal motivo, si la rendición no...
+
+---
+
+## Violencia de género, prórroga de la medida cautelar
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085699
+- **Caratula:** G., M. R. c/ C., J. E. (24235) s/ violencia familiar
+- **Fecha:** 2025-03-27
+- **Provincia:** Entre Ríos
+- **Materia:** DERECHOS HUMANOS-PROCESAL
+- **Descriptores:** violencia de género, prórroga de la medida cautelar
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9965-800isoiramus
+
+En el marco de una violencia de género, si el panorama no es claro en torno a que no existan factores de riesgo luego de dictadas las medidas de protección, ni se conoce la real voluntad de la denunciante sobre la eventual recomposición de la...
+
+---
+
+## Violencia de género, falta de prueba, prórroga de la medida cautelar
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085695
+- **Caratula:** G., M. R. c/ C., J. E. (24235) s/ violencia familiar
+- **Fecha:** 2025-03-27
+- **Provincia:** Entre Ríos
+- **Materia:** DERECHOS HUMANOS-PROCESAL
+- **Descriptores:** violencia de género, falta de prueba, prórroga de la medida cautelar
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5965-800isoiramus
+
+Si no se observa prueba alguna de hechos concretos de violencia que no sean las originales denunciadas por la denunciante, quien a su vez expresó su voluntad de que sean dejadas sin efectos las medidas de protección, no puede decidirse una prórroga...
+
+---
+
+## Violencia de género, medidas cautelares
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085698
+- **Caratula:** G., M. R. c/ C., J. E. (24235) s/ violencia familiar
+- **Fecha:** 2025-03-27
+- **Provincia:** Entre Ríos
+- **Materia:** DERECHOS HUMANOS-PROCESAL
+- **Descriptores:** violencia de género, medidas cautelares
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8965-800isoiramus
+
+En el marco de una violencia de género, si existen indicios ciertos sobre situaciones de violencia verbal, amenazas y sometimiento, ello habilita al juez de grado a prorrogar las medidas de protección oportunamente dictadas, ya que frente a...
+
+---
+
+## Daños y perjuicios, costas
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085729
+- **Caratula:** Veronesi, María de los Angeles y otros c/ Veronesi, Ignacio - Ejecución de Sentencia s/ incidente (legajo apelación)
+- **Fecha:** 2025-03-27
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** daños y perjuicios, costas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9275-800isoiramus
+
+En el procedimiento previsto para la determinación de daños y perjuicios del art. 499 CPCC, si la actuación del perito tasador a los fines de determinar el valor de mercado del inmueble involucrado en el acuerdo ejecutado estuvo en esencia motivada...
+
+---
+
+## Acción subrogatoria
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085727
+- **Caratula:** Veronesi, María de los Angeles y otros c/ Veronesi, Ignacio - Ejecución de Sentencia s/ incidente (legajo apelación)
+- **Fecha:** 2025-03-27
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** acción subrogatoria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7275-800isoiramus
+
+La subrogación ejecutiva prevista por el art. 499 CPCC -condena a hacer- en la que los acreedores (ejecutantes) optaron por el reclamo de los daños y perjuicios, parte de la facultad concedida por la norma procesal ante el incumplimiento de la...
+
+---
+
+## Alimentos atrasados, excepción de prescripción
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085705
+- **Caratula:** B., F. c/ s/ homologación de convenio (civil) (mediación)
+- **Fecha:** 2025-03-27
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** alimentos atrasados, excepción de prescripción
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5075-800isoiramus
+
+Si el alimentante al contestar la intimación a abonar alimentos adeudados en los términos del art. 156 LPF, opone la excepción de prescripción para el caso que se le reclame una deuda anterior a una determinada fecha, y la planilla practicada no...
+
+---
+
 ## Violencia de género, medidas cautelares
 
 - **Tipo:** Jurisprudencia
@@ -10652,6 +10604,54 @@ En el marco de una violencia de género, si la propia denunciante interesa dejar
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7965-800isoiramus
 
 En el marco legal y convencional vigente, ningún obstáculo de índole formal puede impedir el acceso a la protección debida por el Estado frente la violencia contra las mujeres, donde debe ordenarse el cese de los actos denunciados, y de oficio o a...
+
+---
+
+## Daños y perjuicios, medios de prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085728
+- **Caratula:** Veronesi, María de los Angeles y otros c/ Veronesi, Ignacio - Ejecución de Sentencia s/ incidente (legajo apelación)
+- **Fecha:** 2025-03-27
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** daños y perjuicios, medios de prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8275-800isoiramus
+
+En el procedimiento previsto para la determinación de daños y perjuicios del art. 499 CPCC, cuando se tenga que determinar el valor de mercado del inmueble involucrado en el acuerdo ejecutado, la intervención de un perito tasador constituye un...
+
+---
+
+## Alimentos provisionales
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085704
+- **Caratula:** G., P. S. c/ G., J. D. s/ alimentos s/ incidente legajo apelación efecto devolutivo
+- **Fecha:** 2025-03-27
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** alimentos provisionales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4075-800isoiramus
+
+No es óbice para la fijación de la cuota alimentaria mensual provisoria que el alimentante entienda que cumple con su obligación alimentaria y vea innecesaria una cuota provisional, en cuanto la misma no puede quedar a su arbitrio, y exige...
+
+---
+
+## Prueba de cargo, remoción del administrador de la herencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085733
+- **Caratula:** Etchegoyen, Horacio Alfredo - Sucesorio Ab Intestato y Testamentario c/ s/ incidente de remoción de administrador
+- **Fecha:** 2025-03-27
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** prueba de cargo, remoción del administrador de la herencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3375-800isoiramus
+
+La procedencia de la remoción del administrador de la sucesión exige la prueba de cargos de tal gravedad que importen un peligro para los bienes administrados, y si bien el incumplimiento al deber de rendir cuentas que impone la ley es una causal de...
 
 ---
 
@@ -10671,22 +10671,6 @@ La acción de desalojo no requiere como insoslayable presupuesto fundante de la 
 
 ---
 
-## Juicio de desalojo, carga de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085732
-- **Caratula:** Moreyra, Rosalía Mabel c/ Moreyra, Sandra Liliana s/ desalojo
-- **Fecha:** 2025-03-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** juicio de desalojo, carga de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2375-800isoiramus
-
-En la acción de desalojo, quien invoca la defensa de posesión debe aportar elementos serios que prima facie acrediten la verosimilitud de la condición que alega, para lo cual, la simple ocupación del inmueble no es suficiente, ya que no exterioriza...
-
----
-
 ## Juicio de desalojo, legitimación activa
 
 - **Tipo:** Jurisprudencia
@@ -10703,35 +10687,19 @@ Hasta tanto sea revocado, modificado o anulado el acto procesal de adjudicación
 
 ---
 
-## Acción de amparo
+## Juicio de desalojo, carga de la prueba
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085736
-- **Caratula:** V. S., M. c/ Instituto de Obra Social de la Provincia de Entre Ríos (IOSPER) s/ acción de amparo
-- **Fecha:** 2025-03-25
+- **Numero:** I0085732
+- **Caratula:** Moreyra, Rosalía Mabel c/ Moreyra, Sandra Liliana s/ desalojo
+- **Fecha:** 2025-03-26
 - **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL
-- **Descriptores:** acción de amparo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6375-800isoiramus
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** juicio de desalojo, carga de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2375-800isoiramus
 
-Si se amerita un daño grave e irreparable que se causaría remitiendo el examen de la cuestión, vinculada con la preservación de la salud y la integridad física, a los procedimientos ordinarios, deben los jueces habilitar las vías del amparo, ya que...
-
----
-
-## Acción de amparo, derecho a la salud
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085737
-- **Caratula:** V. S., M. c/ Instituto de Obra Social de la Provincia de Entre Ríos (IOSPER) s/ acción de amparo
-- **Fecha:** 2025-03-25
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-CONSTITUCIONAL
-- **Descriptores:** acción de amparo, derecho a la salud
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7375-800isoiramus
-
-Frente a un grave problema que se relaciona con la preservación de la salud y la integridad física, no cabe extremar la aplicación del principio según el cual el amparo no procede cuando el afectado tiene a su alcance una vía administrativa a la...
+En la acción de desalojo, quien invoca la defensa de posesión debe aportar elementos serios que prima facie acrediten la verosimilitud de la condición que alega, para lo cual, la simple ocupación del inmueble no es suficiente, ya que no exterioriza...
 
 ---
 
@@ -10751,6 +10719,38 @@ Si la obra social sostiene que autorizó la operación quirúrgica solicitada po
 
 ---
 
+## Acción de amparo, derecho a la salud
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085737
+- **Caratula:** V. S., M. c/ Instituto de Obra Social de la Provincia de Entre Ríos (IOSPER) s/ acción de amparo
+- **Fecha:** 2025-03-25
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-CONSTITUCIONAL
+- **Descriptores:** acción de amparo, derecho a la salud
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7375-800isoiramus
+
+Frente a un grave problema que se relaciona con la preservación de la salud y la integridad física, no cabe extremar la aplicación del principio según el cual el amparo no procede cuando el afectado tiene a su alcance una vía administrativa a la...
+
+---
+
+## Acción de amparo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085736
+- **Caratula:** V. S., M. c/ Instituto de Obra Social de la Provincia de Entre Ríos (IOSPER) s/ acción de amparo
+- **Fecha:** 2025-03-25
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL
+- **Descriptores:** acción de amparo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6375-800isoiramus
+
+Si se amerita un daño grave e irreparable que se causaría remitiendo el examen de la cuestión, vinculada con la preservación de la salud y la integridad física, a los procedimientos ordinarios, deben los jueces habilitar las vías del amparo, ya que...
+
+---
+
 ## Honorarios del mediador
 
 - **Tipo:** Jurisprudencia
@@ -10767,19 +10767,19 @@ El art. 66 inc. 2. RMPO prevé que el arancel del mediador será equivalente a u
 
 ---
 
-## Alimentos atrasados
+## Alimentos atrasados, sustitución de partes
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085702
+- **Numero:** I0085701
 - **Caratula:** S., C. Y. Y B., H. O. c/ s/ homologación de convenio (civil)
 - **Fecha:** 2025-03-19
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** alimentos atrasados
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2075-800isoiramus
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** alimentos atrasados, sustitución de partes
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1075-800isoiramus
 
-Si la deuda alimentaria se originó durante la vida del causante, se debe cubrir con el patrimonio dejado por el progenitor, y por su carácter patrimonial, tiene que terminar de dirimirse y saldarse en la sucesión, comenzando por la delimitación del...
+La progenitora que litiga por cuotas alimentaria atrasadas a favor de sus hijos actúa por sustitución, lo hace por el derecho del sustituido, tanto como por su interés propio, en cuanto le toca soportar las consecuencias de la renuencia del deudor...
 
 ---
 
@@ -10799,19 +10799,19 @@ La progenitora reclamante de una deuda alimentaria actúa en sustitución de los
 
 ---
 
-## Alimentos atrasados, sustitución de partes
+## Alimentos atrasados
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085701
+- **Numero:** I0085702
 - **Caratula:** S., C. Y. Y B., H. O. c/ s/ homologación de convenio (civil)
 - **Fecha:** 2025-03-19
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** alimentos atrasados, sustitución de partes
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1075-800isoiramus
+- **Materia:** CIVIL
+- **Descriptores:** alimentos atrasados
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2075-800isoiramus
 
-La progenitora que litiga por cuotas alimentaria atrasadas a favor de sus hijos actúa por sustitución, lo hace por el derecho del sustituido, tanto como por su interés propio, en cuanto le toca soportar las consecuencias de la renuencia del deudor...
+Si la deuda alimentaria se originó durante la vida del causante, se debe cubrir con el patrimonio dejado por el progenitor, y por su carácter patrimonial, tiene que terminar de dirimirse y saldarse en la sucesión, comenzando por la delimitación del...
 
 ---
 
@@ -10879,6 +10879,54 @@ Si bien el derecho vigente ordena priorizar todas posibilidades para que los ni�
 
 ---
 
+## Malos tratos o actos de crueldad contra animales, actos de crueldad a animales, CÓDIGO PROCESAL PENAL DE ENTRE RÍOS, acuerdo de juicio abreviado, homologación del acuerdo, caballos de carrera, derecho a la presencia del defensor
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085468
+- **Caratula:** Torrilla Ricardo Ismael c/ s/ Infracción Ley 14.346
+- **Fecha:** 2025-03-10
+- **Provincia:** Entre Ríos
+- **Materia:** PENAL
+- **Descriptores:** malos tratos o actos de crueldad contra animales, actos de crueldad a animales, CÓDIGO PROCESAL PENAL DE ENTRE RÍOS, acuerdo de juicio abreviado, homologación del acuerdo, caballos de carrera, derecho a la presencia del defensor
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8645-800isoiramus
+
+Resulta adecuado emplear el procedimiento de juicio abreviado en el caso del imputado por actos de crueldad animal en perjuicio de su caballo en ocasión de realizarse unas jineteadas en un paraje entrerriano, al golpear con su rebenque al alazán que...
+
+---
+
+## Proporcionalidad de la pena, malos tratos o actos de crueldad contra animales, actos de crueldad a animales, CÓDIGO PROCESAL PENAL DE ENTRE RÍOS, acuerdo de juicio abreviado, homologación del acuerdo, caballos de carrera, condena condicional, prisión, código penal, reglas de conducta
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085470
+- **Caratula:** Torrilla Ricardo Ismael c/ s/ Infracción Ley 14.346
+- **Fecha:** 2025-03-10
+- **Provincia:** Entre Ríos
+- **Materia:** PENAL
+- **Descriptores:** proporcionalidad de la pena, malos tratos o actos de crueldad contra animales, actos de crueldad a animales, CÓDIGO PROCESAL PENAL DE ENTRE RÍOS, acuerdo de juicio abreviado, homologación del acuerdo, caballos de carrera, condena condicional, prisión, código penal, reglas de conducta
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0745-800isoiramus
+
+Dado que la pena que se imponga debe ser proporcionada atendiendo a la gravedad del delito cometido y al bien jurídico tutelado según lo previsto en los artículos 40 y 41 del Código Penal, corresponde imponer al inculpado por la comisión de actos de...
+
+---
+
+## Renuncia del patrocinante
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085717
+- **Caratula:** P., A. en nombre y representación de su hijo menor de edad c/ C., J. A. s/ alimentos (sorteo de mediación)
+- **Fecha:** 2025-03-10
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** renuncia del patrocinante
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7175-800isoiramus
+
+La decisión de vincular al letrado patrocinante de una de las partes en un incidente del principal, no genera un perjuicio concreto sino más bien uno hipotético o conjetural, por cuanto nada impide que el profesional informe al juzgado la renuncia a...
+
+---
+
 ## CÓDIGO PROCESAL PENAL DE ENTRE RÍOS, acuerdo de juicio abreviado, caballos de carrera, condena condicional, prisión, sujetos de derecho, reglas de conducta, maltrato animal
 
 - **Tipo:** Jurisprudencia
@@ -10911,22 +10959,6 @@ Los incidentes vinculados al proceso principal están sujetos a la notificación
 
 ---
 
-## Proporcionalidad de la pena, malos tratos o actos de crueldad contra animales, actos de crueldad a animales, CÓDIGO PROCESAL PENAL DE ENTRE RÍOS, acuerdo de juicio abreviado, homologación del acuerdo, caballos de carrera, condena condicional, prisión, código penal, reglas de conducta
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085470
-- **Caratula:** Torrilla Ricardo Ismael c/ s/ Infracción Ley 14.346
-- **Fecha:** 2025-03-10
-- **Provincia:** Entre Ríos
-- **Materia:** PENAL
-- **Descriptores:** proporcionalidad de la pena, malos tratos o actos de crueldad contra animales, actos de crueldad a animales, CÓDIGO PROCESAL PENAL DE ENTRE RÍOS, acuerdo de juicio abreviado, homologación del acuerdo, caballos de carrera, condena condicional, prisión, código penal, reglas de conducta
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0745-800isoiramus
-
-Dado que la pena que se imponga debe ser proporcionada atendiendo a la gravedad del delito cometido y al bien jurídico tutelado según lo previsto en los artículos 40 y 41 del Código Penal, corresponde imponer al inculpado por la comisión de actos de...
-
----
-
 ## Malos tratos o actos de crueldad contra animales, actos de crueldad a animales, CÓDIGO PROCESAL PENAL DE ENTRE RÍOS, acuerdo de juicio abreviado, homologación del acuerdo, caballos de carrera, condena condicional, prisión, apreciación de la prueba, sujetos de derecho, reglas de conducta, participación criminal, reconocimiento de los hechos
 
 - **Tipo:** Jurisprudencia
@@ -10943,35 +10975,19 @@ Toda vez que el encausado reconoció la materialidad de los sucesos que se le at
 
 ---
 
-## Malos tratos o actos de crueldad contra animales, actos de crueldad a animales, CÓDIGO PROCESAL PENAL DE ENTRE RÍOS, acuerdo de juicio abreviado, homologación del acuerdo, caballos de carrera, derecho a la presencia del defensor
+## Cláusula penal
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085468
-- **Caratula:** Torrilla Ricardo Ismael c/ s/ Infracción Ley 14.346
-- **Fecha:** 2025-03-10
+- **Numero:** I0085712
+- **Caratula:** Lado, Renato Hernan y otras c/ Marrano, Angel Juan y otros - Cobro de Pesos y Entrega de Certificación Laboral s/ ejecución de sentencia y honorarios
+- **Fecha:** 2025-03-07
 - **Provincia:** Entre Ríos
 - **Materia:** PENAL
-- **Descriptores:** malos tratos o actos de crueldad contra animales, actos de crueldad a animales, CÓDIGO PROCESAL PENAL DE ENTRE RÍOS, acuerdo de juicio abreviado, homologación del acuerdo, caballos de carrera, derecho a la presencia del defensor
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8645-800isoiramus
+- **Descriptores:** cláusula penal
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2175-800isoiramus
 
-Resulta adecuado emplear el procedimiento de juicio abreviado en el caso del imputado por actos de crueldad animal en perjuicio de su caballo en ocasión de realizarse unas jineteadas en un paraje entrerriano, al golpear con su rebenque al alazán que...
-
----
-
-## Renuncia del patrocinante
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085717
-- **Caratula:** P., A. en nombre y representación de su hijo menor de edad c/ C., J. A. s/ alimentos (sorteo de mediación)
-- **Fecha:** 2025-03-10
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** renuncia del patrocinante
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7175-800isoiramus
-
-La decisión de vincular al letrado patrocinante de una de las partes en un incidente del principal, no genera un perjuicio concreto sino más bien uno hipotético o conjetural, por cuanto nada impide que el profesional informe al juzgado la renuncia a...
+Frente a la aplicación de una cláusula penal pactada por la partes que resulta desproporcionada por su excesiva onerosidad, resulta acorde y proporcional morigerar los intereses punitorios adoptando como tasa el porcentaje de inflación acumulada en...
 
 ---
 
@@ -10988,22 +11004,6 @@ La decisión de vincular al letrado patrocinante de una de las partes en un inci
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1175-800isoiramus
 
 Si las partes pactaron como cláusula penal un interés del 1,5% diario sobre el capital, y ante la mora del deudor de cuatro meses la aplicación de tal interés punitorios prácticamente duplica el capital, tal situación pone en clara evidencia que esa...
-
----
-
-## Intereses, modificación de la cláusula penal
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085710
-- **Caratula:** Lado, Renato Hernan y otras c/ Marrano, Angel Juan y otros - Cobro de Pesos y Entrega de Certificación Laboral s/ ejecución de sentencia y honorarios
-- **Fecha:** 2025-03-07
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PENAL
-- **Descriptores:** intereses, modificación de la cláusula penal
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0175-800isoiramus
-
-La cláusula penal por medio de la estipulación de intereses punitorios, cuyo propósito es suplir la indemnización por daños ante el deudor que incurrió en mora, está sujeta a la facultad morigeradora de la autoridad judicial, aun cuando su...
 
 ---
 
@@ -11055,51 +11055,19 @@ La sentencia homologatoria de un convenio otorga la autoridad de cosa juzgada y 
 
 ---
 
-## Cláusula penal
+## Intereses, modificación de la cláusula penal
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085712
+- **Numero:** I0085710
 - **Caratula:** Lado, Renato Hernan y otras c/ Marrano, Angel Juan y otros - Cobro de Pesos y Entrega de Certificación Laboral s/ ejecución de sentencia y honorarios
 - **Fecha:** 2025-03-07
 - **Provincia:** Entre Ríos
-- **Materia:** PENAL
-- **Descriptores:** cláusula penal
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2175-800isoiramus
+- **Materia:** CIVIL-PENAL
+- **Descriptores:** intereses, modificación de la cláusula penal
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0175-800isoiramus
 
-Frente a la aplicación de una cláusula penal pactada por la partes que resulta desproporcionada por su excesiva onerosidad, resulta acorde y proporcional morigerar los intereses punitorios adoptando como tasa el porcentaje de inflación acumulada en...
-
----
-
-## Interés superior del niño, estereotipos de género, perspectiva de género, violencia de género, derecho a la convivencia familiar, derechos de las niñas, niños y adolescentes, acompañamiento terapéutico, tratamiento de las adicciones, cuidado de niños, parentalidad compartida
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086333
-- **Caratula:** B., B. c/ s/ Declaración Estado de Abandono y Guarda para futura Adopción
-- **Fecha:** 2025-02-28
-- **Provincia:** Entre Ríos
-- **Materia:** DERECHOS HUMANOS
-- **Descriptores:** interés superior del niño, estereotipos de género, perspectiva de género, violencia de género, derecho a la convivencia familiar, derechos del niño, acompañamiento terapéutico, tratamiento de las adicciones, cuidado de niños, cuidado personal, violencia contra la mujer
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3336-800isoiramus
-
-Los estudios sobre equidad de género en relación al tratamiento de las adicciones señalan la existencia de diferencias en la accesibilidad simbólica de las mujeres, en tanto las consumidoras de sustancias psicoactivas resultan socialmente...
-
----
-
-## Pacto de San José de Costa Rica, Corte Interamericana de Derechos Humanos, sistema interamericano de Derechos Humanos, protección internacional de los derechos humanos, obligaciones internacionales, interés superior del niño, protección a la familia, carácter excepcional, estado de adoptabilidad, ejercicio de la responsabilidad parental, interdependencia de los derechos humanos
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0086331
-- **Caratula:** B., B. c/ s/ Declaración Estado de Abandono y Guarda para futura Adopción
-- **Fecha:** 2025-02-28
-- **Provincia:** Entre Ríos
-- **Materia:** DERECHOS HUMANOS-INTERNACIONAL PUBLICO
-- **Descriptores:** Convención Americana sobre Derechos Humanos, Corte Interamericana de Derechos Humanos, sistema interamericano de Derechos Humanos, protección internacional de los derechos humanos, obligaciones internacionales, interés superior del niño, protección a la familia, carácter excepcional, estado de adoptabilidad, ejercicio de la responsabilidad parental, interdependencia de los derechos humanos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1336-800isoiramus
-
-Conforme lo establece el art. 17, apartado primero de la Convención Americana de Derechos Humanos la familia es el elemento natural y fundamental de la sociedad y como tal debe ser protegida por la sociedad y el Estado, habiendo resaltado en tal...
+La cláusula penal por medio de la estipulación de intereses punitorios, cuyo propósito es suplir la indemnización por daños ante el deudor que incurrió en mora, está sujeta a la facultad morigeradora de la autoridad judicial, aun cuando su...
 
 ---
 
@@ -11119,19 +11087,35 @@ Cabe rechazar el planteo vinculado a que el escrito de expresión de agravios qu
 
 ---
 
-## Pesificación, procedimiento monitorio, costas, regulación de honorarios
+## Pacto de San José de Costa Rica, Corte Interamericana de Derechos Humanos, sistema interamericano de Derechos Humanos, protección internacional de los derechos humanos, obligaciones internacionales, interés superior del niño, protección a la familia, carácter excepcional, estado de adoptabilidad, ejercicio de la responsabilidad parental, interdependencia de los derechos humanos
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085619
-- **Caratula:** Sellanes, Gabriel c/ Sellanes, Leonardo s/ monitorio
-- **Fecha:** 2025-02-27
+- **Numero:** I0086331
+- **Caratula:** B., B. c/ s/ Declaración Estado de Abandono y Guarda para futura Adopción
+- **Fecha:** 2025-02-28
 - **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** pesificación, procedimiento monitorio, costas, regulación de honorarios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9165-800isoiramus
+- **Materia:** DERECHOS HUMANOS-INTERNACIONAL PUBLICO
+- **Descriptores:** Convención Americana sobre Derechos Humanos, Corte Interamericana de Derechos Humanos, sistema interamericano de Derechos Humanos, protección internacional de los derechos humanos, obligaciones internacionales, interés superior del niño, protección a la familia, carácter excepcional, estado de adoptabilidad, ejercicio de la responsabilidad parental, interdependencia de los derechos humanos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1336-800isoiramus
 
-Si en la incidencia generada respecto a la forma de pesificar la moneda extranjera contenida en la sentencia monitoria, el ejecutado resulta ganador, frente a la diferencia entre el valor del dólar MEP y el oficial que redunda en el 0,88% no se...
+Conforme lo establece el art. 17, apartado primero de la Convención Americana de Derechos Humanos la familia es el elemento natural y fundamental de la sociedad y como tal debe ser protegida por la sociedad y el Estado, habiendo resaltado en tal...
+
+---
+
+## Interés superior del niño, estereotipos de género, perspectiva de género, violencia de género, derecho a la convivencia familiar, derechos de las niñas, niños y adolescentes, acompañamiento terapéutico, tratamiento de las adicciones, cuidado de niños, parentalidad compartida
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086333
+- **Caratula:** B., B. c/ s/ Declaración Estado de Abandono y Guarda para futura Adopción
+- **Fecha:** 2025-02-28
+- **Provincia:** Entre Ríos
+- **Materia:** DERECHOS HUMANOS
+- **Descriptores:** interés superior del niño, estereotipos de género, perspectiva de género, violencia de género, derecho a la convivencia familiar, derechos del niño, acompañamiento terapéutico, tratamiento de las adicciones, cuidado de niños, cuidado personal, violencia contra la mujer
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3336-800isoiramus
+
+Los estudios sobre equidad de género en relación al tratamiento de las adicciones señalan la existencia de diferencias en la accesibilidad simbólica de las mujeres, en tanto las consumidoras de sustancias psicoactivas resultan socialmente...
 
 ---
 
@@ -11151,6 +11135,22 @@ Si el ejecutado al oponerse a la sentencia monitoria resulta ganador solo en rel
 
 ---
 
+## Pesificación, procedimiento monitorio, costas, regulación de honorarios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085619
+- **Caratula:** Sellanes, Gabriel c/ Sellanes, Leonardo s/ monitorio
+- **Fecha:** 2025-02-27
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** pesificación, procedimiento monitorio, costas, regulación de honorarios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9165-800isoiramus
+
+Si en la incidencia generada respecto a la forma de pesificar la moneda extranjera contenida en la sentencia monitoria, el ejecutado resulta ganador, frente a la diferencia entre el valor del dólar MEP y el oficial que redunda en el 0,88% no se...
+
+---
+
 ## Concesión de corredores viales, valor vida
 
 - **Tipo:** Jurisprudencia
@@ -11164,22 +11164,6 @@ Si el ejecutado al oponerse a la sentencia monitoria resulta ganador solo en rel
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6065-800isoiramus
 
 En razón de que la prestación del servicio a cargo del cesionario de una ruta se encuentra vinculado a la vida como primer derecho de la persona humana, no es aventurado concluir que el usuario posee una confianza en que el concesionario se ha...
-
----
-
-## Concesión de corredores viales
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085607
-- **Caratula:** Rossi, Alejandro Luis c/ Caminos del Rio Uruguay S.A. de Construcciones y Concesiones Viales s/ sumarisimo (civil)
-- **Fecha:** 2025-02-26
-- **Provincia:** Entre Ríos
-- **Materia:** ADMINISTRATIVO
-- **Descriptores:** concesión de corredores viales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7065-800isoiramus
-
-Si la ruta concesionada resulta ser un camino por donde circulan miles de vehículos, muchos de ellos de carga, el hecho de que queden elementos que puedan dañar vehículos, que caigan, se desprendan, y estén sobre la calzada es algo previsiblemente...
 
 ---
 
@@ -11199,6 +11183,22 @@ Quien explota la concesión de una ruta, máxime cuando se trata de una vía de 
 
 ---
 
+## Concesión de corredores viales
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085607
+- **Caratula:** Rossi, Alejandro Luis c/ Caminos del Rio Uruguay S.A. de Construcciones y Concesiones Viales s/ sumarisimo (civil)
+- **Fecha:** 2025-02-26
+- **Provincia:** Entre Ríos
+- **Materia:** ADMINISTRATIVO
+- **Descriptores:** concesión de corredores viales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7065-800isoiramus
+
+Si la ruta concesionada resulta ser un camino por donde circulan miles de vehículos, muchos de ellos de carga, el hecho de que queden elementos que puedan dañar vehículos, que caigan, se desprendan, y estén sobre la calzada es algo previsiblemente...
+
+---
+
 ## Prioridad de paso, accidente de tránsito
 
 - **Tipo:** Jurisprudencia
@@ -11212,22 +11212,6 @@ Quien explota la concesión de una ruta, máxime cuando se trata de una vía de 
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4065-800isoiramus
 
 Si quien tenía prioridad de paso arriba a la intersección a una velocidad entre 22 y 27,35 km/h, esto es con un mínimo sobrepaso al límite de velocidad dispuesto por la Ordenanza local -20 km/h-, y el conductor que lo hacía por la izquierda contaba...
-
----
-
-## Cesación de la obligación alimentaria, abuelos, grupos vulnerables, jerarquía de los tratados internacionales de derechos humanos
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085576
-- **Caratula:** F., S. M. A. y F., F. M. A. c/ F.D.E. y F.E.E. s/ Alimentos
-- **Fecha:** 2025-02-24
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-CONSTITUCIONAL
-- **Descriptores:** cesación de la obligación alimentaria, abuelos, grupos vulnerables, jerarquía constitucional de los tratados de derechos humanos, obligación alimentaria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6755-800isoiramus
-
-En orden a los abuelos en general, tanto maternos cuanto paternos, será obligatorio prestar atención a la edad de cada uno de ellos, pues de existir alguno o algunos que posean 60 años o más, quedará relegado de la obligación alimentaria de su...
 
 ---
 
@@ -11263,6 +11247,22 @@ Si existen cuatro abuelos obligados en forma subsidiaria al pago de los alimento
 
 ---
 
+## Cesación de la obligación alimentaria, abuelos, grupos vulnerables, jerarquía de los tratados internacionales de derechos humanos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085576
+- **Caratula:** F., S. M. A. y F., F. M. A. c/ F.D.E. y F.E.E. s/ Alimentos
+- **Fecha:** 2025-02-24
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-CONSTITUCIONAL
+- **Descriptores:** cesación de la obligación alimentaria, abuelos, grupos vulnerables, jerarquía constitucional de los tratados de derechos humanos, obligación alimentaria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6755-800isoiramus
+
+En orden a los abuelos en general, tanto maternos cuanto paternos, será obligatorio prestar atención a la edad de cada uno de ellos, pues de existir alguno o algunos que posean 60 años o más, quedará relegado de la obligación alimentaria de su...
+
+---
+
 ## Phishing, obligación de seguridad
 
 - **Tipo:** Jurisprudencia
@@ -11276,6 +11276,22 @@ Si existen cuatro abuelos obligados en forma subsidiaria al pago de los alimento
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7955-800isoiramus
 
 En el marco de una estafa bancaria bajo la modalidad de "phishing", aun cuando se advierta un factor causal concurrente, originado en que la víctima se vió envuelta en el engaño de terceras personas desconocidas y que en su demanda dijo que...
+
+---
+
+## Obligaciones en moneda extranjera, intereses
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085623
+- **Caratula:** Badaracco García, Leonela Miguelina c/ Badaracco, Luciano Miguel s/ ordinario simulación
+- **Fecha:** 2025-02-21
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** obligaciones en moneda extranjera, intereses
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3265-800isoiramus
+
+Frente a una obligación establecida en dólares estadounidenses, corresponde aplicar una tasa de interés puro o rédito puro retributivo del valor del dinero y compensatorio de su privación, donde atento las particularidades del negocio, usos y la...
 
 ---
 
@@ -11295,35 +11311,35 @@ El hecho de que quien obtiene el beneficio de pobreza perciba la indemnización 
 
 ---
 
-## Intereses
+## Regulación de honorarios
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085621
-- **Caratula:** Badaracco García, Leonela Miguelina c/ Badaracco, Luciano Miguel s/ ordinario simulación
-- **Fecha:** 2025-02-21
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** intereses
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1265-800isoiramus
-
-Si la liquidación del capital condenado e intereses determinados por sentencia firme conduce a un resultado desmesurado, la grosera injusticia no puede tener sustento en el valor de la cosa juzgada, cuando el examen de la cuestión muestra evidente...
-
----
-
-## Honorarios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085630
+- **Numero:** I0085631
 - **Caratula:** Agronesi S.R.L. c/ s/ quiebra
 - **Fecha:** 2025-02-21
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
-- **Descriptores:** honorarios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0365-800isoiramus
+- **Descriptores:** regulación de honorarios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1365-800isoiramus
 
-Si las tareas del letrado del fallido posibilitan la conclusión de la quiebra por avenimiento, ninguna duda cabe que redunda en beneficio de la masa acreedora que al acordar con el fallido pudo satisfacer sus intereses. Ello determina que la labor...
+El tribunal de apelación sólo está habilitado a estimar los honorarios en el supuesto previsto en el art. 271 CPCC, con lo cual, si la instancia de grado omite una regulación corresponde su remisión a los fines de que proceda a una regulación...
+
+---
+
+## Honorarios, monto del juicio
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085628
+- **Caratula:** Hilt, Dominique Giovani Alfredo c/ San Cristobal Seguros y otro s/ ordinario daños y perjuicios
+- **Fecha:** 2025-02-21
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** honorarios, monto del juicio
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8265-800isoiramus
+
+Si la morigeración de honorarios es procedente en razón de que el monto del juicio es inferior a los honorarios mínimos a regular, es necesario analizar si merced a la inflación imperante y a los distintos métodos de actualización utilizados a...
 
 ---
 
@@ -11343,19 +11359,19 @@ Cuando la obligación judicialmente reconocida es debida en moneda extranjera, n
 
 ---
 
-## Regulación de honorarios
+## Honorarios
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085631
+- **Numero:** I0085630
 - **Caratula:** Agronesi S.R.L. c/ s/ quiebra
 - **Fecha:** 2025-02-21
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
-- **Descriptores:** regulación de honorarios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1365-800isoiramus
+- **Descriptores:** honorarios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0365-800isoiramus
 
-El tribunal de apelación sólo está habilitado a estimar los honorarios en el supuesto previsto en el art. 271 CPCC, con lo cual, si la instancia de grado omite una regulación corresponde su remisión a los fines de que proceda a una regulación...
+Si las tareas del letrado del fallido posibilitan la conclusión de la quiebra por avenimiento, ninguna duda cabe que redunda en beneficio de la masa acreedora que al acordar con el fallido pudo satisfacer sus intereses. Ello determina que la labor...
 
 ---
 
@@ -11391,83 +11407,19 @@ En lo que respecta a la retribución del letrado del fallido, tratándose de un 
 
 ---
 
-## Obligaciones en moneda extranjera, intereses
+## Intereses
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085623
+- **Numero:** I0085621
 - **Caratula:** Badaracco García, Leonela Miguelina c/ Badaracco, Luciano Miguel s/ ordinario simulación
 - **Fecha:** 2025-02-21
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** obligaciones en moneda extranjera, intereses
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3265-800isoiramus
+- **Descriptores:** intereses
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1265-800isoiramus
 
-Frente a una obligación establecida en dólares estadounidenses, corresponde aplicar una tasa de interés puro o rédito puro retributivo del valor del dinero y compensatorio de su privación, donde atento las particularidades del negocio, usos y la...
-
----
-
-## Honorarios, monto del juicio
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085628
-- **Caratula:** Hilt, Dominique Giovani Alfredo c/ San Cristobal Seguros y otro s/ ordinario daños y perjuicios
-- **Fecha:** 2025-02-21
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** honorarios, monto del juicio
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8265-800isoiramus
-
-Si la morigeración de honorarios es procedente en razón de que el monto del juicio es inferior a los honorarios mínimos a regular, es necesario analizar si merced a la inflación imperante y a los distintos métodos de actualización utilizados a...
-
----
-
-## Obligación de escriturar, amparo ambiental
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085599
-- **Caratula:** Chappe, Eduardo Javier c/ Altos de Unzue S.A. y otros s/ ordinario
-- **Fecha:** 2025-02-19
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-CONSTITUCIONAL
-- **Descriptores:** obligación de escriturar, amparo ambiental
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9955-800isoiramus
-
-La causal de incumplimiento de la obligación de escrituración invocada por la parte vendedora, referida a los inconvenientes judiciales como consecuencia de un amparo ambiental en la que resultare parte condenada, resulta completamente ajena al...
-
----
-
-## Efecto devolutivo, expediente electrónico
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085626
-- **Caratula:** Ibarra, Guillermo Francisco c/ Chamot, Maximiliano Luis Alfredo y otro s- interdicto de retener ( Expte 10549) s/ recurso de queja
-- **Fecha:** 2025-02-19
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** efecto devolutivo, expediente electrónico
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6265-800isoiramus
-
-A los fines de conformar el legajo de apelación como consecuencia del efecto devolutivo del recurso -art. 247 CPCC-, en lugar de solicitar al apelante las constancias que ya se encuentra digitalizadas para conformar un legajo bajo ese mismo formato,...
-
----
-
-## Deserción del recurso
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085625
-- **Caratula:** Ibarra, Guillermo Francisco c/ Chamot, Maximiliano Luis Alfredo y otro s- interdicto de retener ( Expte 10549) s/ recurso de queja
-- **Fecha:** 2025-02-19
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** deserción del recurso
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5265-800isoiramus
-
-La declaración de deserción del recurso decretada en primera instancia implica lisa y llanamente una denegatoria de la apelación, por ende, la vía de la queja resulta una herramienta procesal idónea para cuestionar su denegatoria.
+Si la liquidación del capital condenado e intereses determinados por sentencia firme conduce a un resultado desmesurado, la grosera injusticia no puede tener sustento en el valor de la cosa juzgada, cuando el examen de la cuestión muestra evidente...
 
 ---
 
@@ -11487,54 +11439,6 @@ Tratándose de una obligación de escrituración como de plazo tácito, si la pa
 
 ---
 
-## Restitución de sumas de dinero, dólares
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085603
-- **Caratula:** Chappe, Eduardo Javier c/ Altos de Unzue S.A. y otros s/ ordinario
-- **Fecha:** 2025-02-19
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** restitución de sumas de dinero, dólares
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3065-800isoiramus
-
-Frente a una obligación de restitución de una suma asumida en moneda extranjera -en el caso, dólares estadounidenses con motivo de una resolución contractual por la compra de un terreno-, la opción de cumplimiento por equivalente que contempla el...
-
----
-
-## Presentación electrónica
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085627
-- **Caratula:** Ibarra, Guillermo Francisco c/ Chamot, Maximiliano Luis Alfredo y otro s- interdicto de retener ( Expte 10549) s/ recurso de queja
-- **Fecha:** 2025-02-19
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** presentación electrónica
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7265-800isoiramus
-
-El art. 12 del Reglamento de Presentaciones Electrónicas, aun cuando esté destinado a la manera en que se debe formar los incidentes, su misma inteligencia puede ser aplicada en los casos de formación de legajos de apelación en los términos del art....
-
----
-
-## Obligación de escriturar
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085601
-- **Caratula:** Chappe, Eduardo Javier c/ Altos de Unzue S.A. y otros s/ ordinario
-- **Fecha:** 2025-02-19
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** obligación de escriturar
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1065-800isoiramus
-
-Tratándose de una obligación de escrituración como de plazo tácito, resulta acertado que el comprador emplace epistolarmente su cumplimiento, ello a los fines de su constitución en mora (cfr. art. 887 inc. a) CCC).
-
----
-
 ## Ley de defensa del consumidor, calificación jurídica
 
 - **Tipo:** Jurisprudencia
@@ -11548,6 +11452,22 @@ Tratándose de una obligación de escrituración como de plazo tácito, resulta 
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8955-800isoiramus
 
 La calificación jurídica del caso y la aplicación del estatuto consumeril en miras a la solución del asunto, resulta labor propia de la decisión fondal, sin exhibirse así en modo alguno condicionada por el tipo de trámite de sustanciación...
+
+---
+
+## Obligación de escriturar, amparo ambiental
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085599
+- **Caratula:** Chappe, Eduardo Javier c/ Altos de Unzue S.A. y otros s/ ordinario
+- **Fecha:** 2025-02-19
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-CONSTITUCIONAL
+- **Descriptores:** obligación de escriturar, amparo ambiental
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9955-800isoiramus
+
+La causal de incumplimiento de la obligación de escrituración invocada por la parte vendedora, referida a los inconvenientes judiciales como consecuencia de un amparo ambiental en la que resultare parte condenada, resulta completamente ajena al...
 
 ---
 
@@ -11567,35 +11487,83 @@ Resulta indiferente que el adquirente haya tenido conocimiento sobre la existenc
 
 ---
 
-## Ley de defensa del consumidor, acceso a la información, derechos del consumidor, relación de consumo, celebración del contrato
+## Restitución de sumas de dinero, dólares
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085580
-- **Caratula:** Sordi, Eduardo Martín c/ Alcides Arlettaz e Hijos SRL s/ Sumarísimo
-- **Fecha:** 2025-02-17
+- **Numero:** I0085603
+- **Caratula:** Chappe, Eduardo Javier c/ Altos de Unzue S.A. y otros s/ ordinario
+- **Fecha:** 2025-02-19
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** ley de defensa del consumidor, acceso a la información, derechos del consumidor, relación de consumo, celebración del contrato
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0855-800isoiramus
+- **Descriptores:** restitución de sumas de dinero, dólares
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3065-800isoiramus
 
-El deber de información como instrumento de tutela consagrado en el art. 4 de la LDC no se agota luego de la celebración del contrato; ella debe desplegarse durante toda la relación de consumo: desde las tratativas previas, durante su ejecución y,...
+Frente a una obligación de restitución de una suma asumida en moneda extranjera -en el caso, dólares estadounidenses con motivo de una resolución contractual por la compra de un terreno-, la opción de cumplimiento por equivalente que contempla el...
 
 ---
 
-## Prueba del contrato, compraventa, deberes del juez, clasificación de los contratos
+## Efecto devolutivo, expediente electrónico
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085582
-- **Caratula:** Sordi, Eduardo Martín c/ Alcides Arlettaz e Hijos SRL s/ Sumarísimo
-- **Fecha:** 2025-02-17
+- **Numero:** I0085626
+- **Caratula:** Ibarra, Guillermo Francisco c/ Chamot, Maximiliano Luis Alfredo y otro s- interdicto de retener ( Expte 10549) s/ recurso de queja
+- **Fecha:** 2025-02-19
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** efecto devolutivo, expediente electrónico
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6265-800isoiramus
+
+A los fines de conformar el legajo de apelación como consecuencia del efecto devolutivo del recurso -art. 247 CPCC-, en lugar de solicitar al apelante las constancias que ya se encuentra digitalizadas para conformar un legajo bajo ese mismo formato,...
+
+---
+
+## Obligación de escriturar
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085601
+- **Caratula:** Chappe, Eduardo Javier c/ Altos de Unzue S.A. y otros s/ ordinario
+- **Fecha:** 2025-02-19
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** prueba del contrato, compraventa, deberes del juez, clasificación de los contratos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2855-800isoiramus
+- **Descriptores:** obligación de escriturar
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1065-800isoiramus
 
-Cabe recordar que en materia de contratos la calificación resulta un quehacer fundamental: a) para clasificarlo entre las categorías jurídicas existentes, y b) para acertar en su interpretación. El nombre que las partes den a un contrato no lo...
+Tratándose de una obligación de escrituración como de plazo tácito, resulta acertado que el comprador emplace epistolarmente su cumplimiento, ello a los fines de su constitución en mora (cfr. art. 887 inc. a) CCC).
+
+---
+
+## Deserción del recurso
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085625
+- **Caratula:** Ibarra, Guillermo Francisco c/ Chamot, Maximiliano Luis Alfredo y otro s- interdicto de retener ( Expte 10549) s/ recurso de queja
+- **Fecha:** 2025-02-19
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** deserción del recurso
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5265-800isoiramus
+
+La declaración de deserción del recurso decretada en primera instancia implica lisa y llanamente una denegatoria de la apelación, por ende, la vía de la queja resulta una herramienta procesal idónea para cuestionar su denegatoria.
+
+---
+
+## Presentación electrónica
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085627
+- **Caratula:** Ibarra, Guillermo Francisco c/ Chamot, Maximiliano Luis Alfredo y otro s- interdicto de retener ( Expte 10549) s/ recurso de queja
+- **Fecha:** 2025-02-19
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** presentación electrónica
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7265-800isoiramus
+
+El art. 12 del Reglamento de Presentaciones Electrónicas, aun cuando esté destinado a la manera en que se debe formar los incidentes, su misma inteligencia puede ser aplicada en los casos de formación de legajos de apelación en los términos del art....
 
 ---
 
@@ -11615,19 +11583,19 @@ Los conflictos tramitados en el fuero de familia deben conducirse cumpliendo con
 
 ---
 
-## Medidas autosatisfactivas, defensor de menores, interés superior del niño, código penal, sitio web, derechos de las niñas, niños y adolescentes, derecho a la intimidad, publicación en redes, redes sociales
+## Regulación de honorarios, notificación
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085332
-- **Caratula:** Defensora Pública N° 15 en representación de FD c/ s/ Medida Cautelar Autosatisfactiva
+- **Numero:** I0085633
+- **Caratula:** Estape, Ruth c/ Poloni, Carlos Horacio s/ ejecución de honorarios
 - **Fecha:** 2025-02-17
 - **Provincia:** Entre Ríos
-- **Materia:** DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** medida cautelar autosatisfactiva, defensor de los derechos del niño, interés superior del niño, código penal, sitio web, protección integral del niño, derecho a la intimidad, publicación en redes, redes sociales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2335-800isoiramus
+- **Materia:** PROCESAL
+- **Descriptores:** regulación de honorarios, notificación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3365-800isoiramus
 
-Corresponde hacer lugar a la cautelar autosatisfactiva presentada por la defensora pública en representación de un niño cuyos padres se encuentran en conflicto con imputaciones mutuas que hicieron públicas en distintos medios, en resguardo de su...
+Salvo cuando corresponda la notificación del auto regulatorio en el domicilio real, en los demás casos la notificación se concreta al domicilio electrónico constituido en representación del deudor, conforme la implementación del sistema reglado por...
 
 ---
 
@@ -11647,35 +11615,19 @@ Como el proceso judicial no es un juego de ficciones, la notificación al mandan
 
 ---
 
-## Regulación de honorarios, notificación
+## Medidas autosatisfactivas, defensor de menores, interés superior del niño, código penal, sitio web, derechos de las niñas, niños y adolescentes, derecho a la intimidad, publicación en redes, redes sociales
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085633
-- **Caratula:** Estape, Ruth c/ Poloni, Carlos Horacio s/ ejecución de honorarios
+- **Numero:** I0085332
+- **Caratula:** Defensora Pública N° 15 en representación de FD c/ s/ Medida Cautelar Autosatisfactiva
 - **Fecha:** 2025-02-17
 - **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** regulación de honorarios, notificación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3365-800isoiramus
+- **Materia:** DERECHOS HUMANOS-PROCESAL
+- **Descriptores:** medida cautelar autosatisfactiva, defensor de los derechos del niño, interés superior del niño, código penal, sitio web, protección integral del niño, derecho a la intimidad, publicación en redes, redes sociales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2335-800isoiramus
 
-Salvo cuando corresponda la notificación del auto regulatorio en el domicilio real, en los demás casos la notificación se concreta al domicilio electrónico constituido en representación del deudor, conforme la implementación del sistema reglado por...
-
----
-
-## Ley de defensa del consumidor, derechos del consumidor, ejecución del contrato, contratos de ejecución diferida, lugar de cumplimiento del contrato, compraventa, prueba documental, prueba del contrato, clasificación de los contratos, plazo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085581
-- **Caratula:** Sordi, Eduardo Martín c/ Alcides Arlettaz e Hijos SRL s/ Sumarísimo
-- **Fecha:** 2025-02-17
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** ley de defensa del consumidor, derechos del consumidor, ejecución del contrato, contratos de ejecución diferida, lugar de ejecución del contrato, compraventa, prueba instrumental, prueba del contrato, clasificación de los contratos, plazo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1855-800isoiramus
-
-El art. 10 de la Ley de Defensa del Consumidor establece el contenido que debe consignarse en el documento de venta, y en su inciso d) expresamente se prevé que el proveedor debe indicar los plazos y condiciones de venta. En idéntica norma define...
+Corresponde hacer lugar a la cautelar autosatisfactiva presentada por la defensora pública en representación de un niño cuyos padres se encuentran en conflicto con imputaciones mutuas que hicieron públicas en distintos medios, en resguardo de su...
 
 ---
 
@@ -11695,6 +11647,54 @@ Conforme reiterada jurisprudencia de esta Sala, la interpretación de los contra
 
 ---
 
+## Prueba del contrato, compraventa, deberes del juez, clasificación de los contratos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085582
+- **Caratula:** Sordi, Eduardo Martín c/ Alcides Arlettaz e Hijos SRL s/ Sumarísimo
+- **Fecha:** 2025-02-17
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** prueba del contrato, compraventa, deberes del juez, clasificación de los contratos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2855-800isoiramus
+
+Cabe recordar que en materia de contratos la calificación resulta un quehacer fundamental: a) para clasificarlo entre las categorías jurídicas existentes, y b) para acertar en su interpretación. El nombre que las partes den a un contrato no lo...
+
+---
+
+## Ley de defensa del consumidor, derechos del consumidor, ejecución del contrato, contratos de ejecución diferida, lugar de cumplimiento del contrato, compraventa, prueba documental, prueba del contrato, clasificación de los contratos, plazo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085581
+- **Caratula:** Sordi, Eduardo Martín c/ Alcides Arlettaz e Hijos SRL s/ Sumarísimo
+- **Fecha:** 2025-02-17
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** ley de defensa del consumidor, derechos del consumidor, ejecución del contrato, contratos de ejecución diferida, lugar de ejecución del contrato, compraventa, prueba instrumental, prueba del contrato, clasificación de los contratos, plazo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1855-800isoiramus
+
+El art. 10 de la Ley de Defensa del Consumidor establece el contenido que debe consignarse en el documento de venta, y en su inciso d) expresamente se prevé que el proveedor debe indicar los plazos y condiciones de venta. En idéntica norma define...
+
+---
+
+## Ley de defensa del consumidor, acceso a la información, derechos del consumidor, relación de consumo, celebración del contrato
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085580
+- **Caratula:** Sordi, Eduardo Martín c/ Alcides Arlettaz e Hijos SRL s/ Sumarísimo
+- **Fecha:** 2025-02-17
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** ley de defensa del consumidor, acceso a la información, derechos del consumidor, relación de consumo, celebración del contrato
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0855-800isoiramus
+
+El deber de información como instrumento de tutela consagrado en el art. 4 de la LDC no se agota luego de la celebración del contrato; ella debe desplegarse durante toda la relación de consumo: desde las tratativas previas, durante su ejecución y,...
+
+---
+
 ## Cesación de cuota alimentaria
 
 - **Tipo:** Jurisprudencia
@@ -11708,70 +11708,6 @@ Conforme reiterada jurisprudencia de esta Sala, la interpretación de los contra
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0955-800isoiramus
 
 La muerte del alimentante provoca el cese de la obligación alimentaria -art. 554 inc. b) del CCC-, y no se transmite a sus ascendientes, abuelos del alimentado, sino que se traslada en toda su extensión al otro progenitor, y si bien la obligación...
-
----
-
-## Designación de tutor, privación de la responsabilidad parental, interés superior del niño
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085588
-- **Caratula:** C., I. T c/ s/ tutela (expte. electrónico)
-- **Fecha:** 2025-02-13
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-DERECHOS HUMANOS
-- **Descriptores:** designación de tutor, privación de la responsabilidad parental, interés superior del niño
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8855-800isoiramus
-
-Ante la designación de un tutor a favor de un adolescente -art. 104 CCC-, si se configura el presupuesto previsto en el art. 700 inc. b) CCC -abandono del progenitor dejándolo en un total estado de desprotección-, corresponde aplicar lo dispuesto...
-
----
-
-## Acción de amparo, tutela sindical, derechos sindicales, revocación de sentencia, falta de legitimación para obrar, vacaciones, juicio sumarísimo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085329
-- **Caratula:** Jacob, Carina c/ Gobierno de Entre Ríos y Ministerio de Salud de Entre Ríos s/ Amparo sindical s/sentencias definitivas sumarísimo
-- **Fecha:** 2025-02-13
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL
-- **Descriptores:** acción de amparo, tutela sindical, derechos sindicales, revocación de sentencia, falta de legitimación, licencia anual ordinaria, proceso sumarísimo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9235-800isoiramus
-
-La trabajadora carece de legitimación activa, cesado su mandato gremial, para intentar la acción de amparo sindical, solicitando se le reconozcan licencia ordinaria, por cuanto esta vía no puede ser ejercitada por todo trabajador.
-
----
-
-## Privación de la responsabilidad parental
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085589
-- **Caratula:** C., I. T c/ s/ tutela (expte. electrónico)
-- **Fecha:** 2025-02-13
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** privación de la responsabilidad parental
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9855-800isoiramus
-
-La declaración de privación de la responsabilidad parental en los supuestos enunciados en el art. 700 CCC, resulta fundamental para garantizar la adecuada protección jurídica del adolescente, evitando situaciones que puedan obstaculizar su...
-
----
-
-## Juicio ejecutivo, abstracción cambiaria
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085624
-- **Caratula:** Repetto, Giovanni c/ Marasco, Brian Nahuel s/ monitorio
-- **Fecha:** 2025-02-13
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-COMERCIAL
-- **Descriptores:** juicio ejecutivo, abstracción cambiaria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4265-800isoiramus
-
-En los juicios ejecutivos, la ausencia de contestación a la oposición no implica un reconocimiento de los hechos en relación a la causa de la deuda, tal como sí lo prevé el inc. 1 del art. 342 del CPCC para los juicios de conocimiento. En materia...
 
 ---
 
@@ -11791,51 +11727,67 @@ La negativa del empleador -SGPER- a reconocerle a la trabajadora, cesado el mand
 
 ---
 
-## Violencia moral, desplazamiento de la competencia
+## Juicio ejecutivo, abstracción cambiaria
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085615
-- **Caratula:** Superintendencia de Tribunales-Gualeguay c/ Reggiardo, Carlos Guillermo -Violencia de Genero- s/ incidente recusación
-- **Fecha:** 2025-02-12
+- **Numero:** I0085624
+- **Caratula:** Repetto, Giovanni c/ Marasco, Brian Nahuel s/ monitorio
+- **Fecha:** 2025-02-13
 - **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** violencia moral, desplazamiento de la competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5165-800isoiramus
+- **Materia:** PROCESAL-COMERCIAL
+- **Descriptores:** juicio ejecutivo, abstracción cambiaria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4265-800isoiramus
 
-Una solución permisiva sobre la causa de violencia moral invocada por el juez como consecuencia de la denuncia formulada ante el tribunal de enjuiciamiento de magistrados, conllevaría el riesgo de posibilitar el uso de aquél tipo de denuncias de...
+En los juicios ejecutivos, la ausencia de contestación a la oposición no implica un reconocimiento de los hechos en relación a la causa de la deuda, tal como sí lo prevé el inc. 1 del art. 342 del CPCC para los juicios de conocimiento. En materia...
 
 ---
 
-## Caducidad, compensación, uniones convivenciales
+## Designación de tutor, privación de la responsabilidad parental, interés superior del niño
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085594
-- **Caratula:** R., M. D. L. A. c/ M., N. A. s/ ordinario compensación económica (digital)
-- **Fecha:** 2025-02-12
+- **Numero:** I0085588
+- **Caratula:** C., I. T c/ s/ tutela (expte. electrónico)
+- **Fecha:** 2025-02-13
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** caducidad, compensación, uniones convivenciales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4955-800isoiramus
+- **Materia:** CIVIL-DERECHOS HUMANOS
+- **Descriptores:** designación de tutor, privación de la responsabilidad parental, interés superior del niño
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8855-800isoiramus
 
-El lapso de seis meses de caducidad para el reclamo de la compensación económica posterior al cese de la unión convivencial, debe computarse desde que se hubiera producido cualquiera de las causas de finalización de la convivencia enumeradas en el...
+Ante la designación de un tutor a favor de un adolescente -art. 104 CCC-, si se configura el presupuesto previsto en el art. 700 inc. b) CCC -abandono del progenitor dejándolo en un total estado de desprotección-, corresponde aplicar lo dispuesto...
 
 ---
 
-## Caducidad, compensación, uniones convivenciales
+## Privación de la responsabilidad parental
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085595
-- **Caratula:** R., M. D. L. A. c/ M., N. A. s/ ordinario compensación económica (digital)
-- **Fecha:** 2025-02-12
+- **Numero:** I0085589
+- **Caratula:** C., I. T c/ s/ tutela (expte. electrónico)
+- **Fecha:** 2025-02-13
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** caducidad, compensación, uniones convivenciales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5955-800isoiramus
+- **Descriptores:** privación de la responsabilidad parental
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9855-800isoiramus
 
-En materia de compensación económica en uniones convivenciales, la determinación de una fecha concreta que dé inicio al cómputo del plazo caducitario resulta una aspecto trascendente, pues la caducidad extingue el derecho no ejercido, y el plazo...
+La declaración de privación de la responsabilidad parental en los supuestos enunciados en el art. 700 CCC, resulta fundamental para garantizar la adecuada protección jurídica del adolescente, evitando situaciones que puedan obstaculizar su...
+
+---
+
+## Acción de amparo, tutela sindical, derechos sindicales, revocación de sentencia, falta de legitimación para obrar, vacaciones, juicio sumarísimo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085329
+- **Caratula:** Jacob, Carina c/ Gobierno de Entre Ríos y Ministerio de Salud de Entre Ríos s/ Amparo sindical s/sentencias definitivas sumarísimo
+- **Fecha:** 2025-02-13
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL
+- **Descriptores:** acción de amparo, tutela sindical, derechos sindicales, revocación de sentencia, falta de legitimación, licencia anual ordinaria, proceso sumarísimo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9235-800isoiramus
+
+La trabajadora carece de legitimación activa, cesado su mandato gremial, para intentar la acción de amparo sindical, solicitando se le reconozcan licencia ordinaria, por cuanto esta vía no puede ser ejercitada por todo trabajador.
 
 ---
 
@@ -11875,38 +11827,6 @@ La interpretación sobre el inicio del plazo de caducidad de la acción por comp
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085592
-- **Caratula:** R., M. D. L. A. c/ M., N. A. s/ ordinario compensación económica (digital)
-- **Fecha:** 2025-02-12
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** caducidad, compensación, mediación obligatoria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2955-800isoiramus
-
-Teniendo en cuenta que el plazo de caducidad de la acción de compensación económica se encuentra alcanzado por la mediación previa obligatoria, los alcances variarán según se trate de la mediación por acuerdo de partes, por sorteo, o a propuesta del...
-
----
-
-## Caducidad, compensación, mediación obligatoria
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085593
-- **Caratula:** R., M. D. L. A. c/ M., N. A. s/ ordinario compensación económica (digital)
-- **Fecha:** 2025-02-12
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** caducidad, compensación, mediación obligatoria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3955-800isoiramus
-
-Teniendo en cuenta que el plazo de caducidad de la acción de compensación económica se encuentra alcanzado por la mediación previa obligatoria, en el supuesto particular de la mediación a propuesta o elección del requirente, la suspensión opera...
-
----
-
-## Caducidad, compensación, mediación obligatoria
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0085591
 - **Caratula:** R., M. D. L. A. c/ M., N. A. s/ ordinario compensación económica (digital)
 - **Fecha:** 2025-02-12
@@ -11935,67 +11855,83 @@ Frente a la denuncia formulada por un letrado ante el tribunal de enjuiciamiento
 
 ---
 
-## Derecho de habitación, cónyuge supérstite
+## Caducidad, compensación, mediación obligatoria
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085611
-- **Caratula:** Manzanares, Candido Julian - Sucesorio Ab Intestato c/ s/ incidente habitación viudal
-- **Fecha:** 2025-02-10
+- **Numero:** I0085593
+- **Caratula:** R., M. D. L. A. c/ M., N. A. s/ ordinario compensación económica (digital)
+- **Fecha:** 2025-02-12
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** derecho de habitación, cónyuge supérstite
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1165-800isoiramus
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** caducidad, compensación, mediación obligatoria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3955-800isoiramus
 
-El derecho de habitación viudal es un derecho real que asiste al cónyuge supérstite en las condiciones determinadas por ley y en relación a otros coherederos, pero no opera en los casos en los cuales el inmueble estuviera en condominio con terceros,...
+Teniendo en cuenta que el plazo de caducidad de la acción de compensación económica se encuentra alcanzado por la mediación previa obligatoria, en el supuesto particular de la mediación a propuesta o elección del requirente, la suspensión opera...
 
 ---
 
-## Derecho de habitación, cónyuge supérstite, condominio
+## Caducidad, compensación, uniones convivenciales
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085613
-- **Caratula:** Manzanares, Candido Julian - Sucesorio Ab Intestato c/ s/ incidente habitación viudal
-- **Fecha:** 2025-02-10
+- **Numero:** I0085595
+- **Caratula:** R., M. D. L. A. c/ M., N. A. s/ ordinario compensación económica (digital)
+- **Fecha:** 2025-02-12
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** derecho de habitación, cónyuge supérstite, condominio
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3165-800isoiramus
+- **Descriptores:** caducidad, compensación, uniones convivenciales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5955-800isoiramus
 
-Aun cuando el porcentaje que le corresponde a la cónyuge supérstite sobre el inmueble sea de naturaleza propia, si el restante porcentaje lo es en favor de terceros personas a raíz de diferentes cesiones y adquisiciones en subasta pública de los...
+En materia de compensación económica en uniones convivenciales, la determinación de una fecha concreta que dé inicio al cómputo del plazo caducitario resulta una aspecto trascendente, pues la caducidad extingue el derecho no ejercido, y el plazo...
 
 ---
 
-## Apertura de la sucesión, condominio
+## Violencia moral, desplazamiento de la competencia
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085612
-- **Caratula:** Manzanares, Candido Julian - Sucesorio Ab Intestato c/ s/ incidente habitación viudal
-- **Fecha:** 2025-02-10
+- **Numero:** I0085615
+- **Caratula:** Superintendencia de Tribunales-Gualeguay c/ Reggiardo, Carlos Guillermo -Violencia de Genero- s/ incidente recusación
+- **Fecha:** 2025-02-12
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** apertura de la sucesión, condominio
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2165-800isoiramus
+- **Materia:** PROCESAL
+- **Descriptores:** violencia moral, desplazamiento de la competencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5165-800isoiramus
 
-Si bien el art. 2383 del CCC hace mención específica a que el inmueble no se encuentre en condominio al momento de la apertura de la sucesión, la hipótesis es extensible a aquellos casos en los que el bien integre una comunidad...
+Una solución permisiva sobre la causa de violencia moral invocada por el juez como consecuencia de la denuncia formulada ante el tribunal de enjuiciamiento de magistrados, conllevaría el riesgo de posibilitar el uso de aquél tipo de denuncias de...
 
 ---
 
-## Derecho de habitación, condominio, cónyuge supérstite
+## Caducidad, compensación, uniones convivenciales
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085608
-- **Caratula:** Manzanares, Candido Julian - Sucesorio Ab Intestato c/ s/ incidente habitación viudal
-- **Fecha:** 2025-02-10
+- **Numero:** I0085594
+- **Caratula:** R., M. D. L. A. c/ M., N. A. s/ ordinario compensación económica (digital)
+- **Fecha:** 2025-02-12
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** derecho de habitación, condominio, cónyuge supérstite
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8065-800isoiramus
+- **Descriptores:** caducidad, compensación, uniones convivenciales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4955-800isoiramus
 
-La limitación del derecho real de habitación viudal se configura cuando el inmueble del causante se encuentre en condominio a la apertura de la sucesión, o cuando en ejercicio de ese derecho, se altere la materia, forma o destino del inmueble objeto...
+El lapso de seis meses de caducidad para el reclamo de la compensación económica posterior al cese de la unión convivencial, debe computarse desde que se hubiera producido cualquiera de las causas de finalización de la convivencia enumeradas en el...
+
+---
+
+## Caducidad, compensación, mediación obligatoria
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085592
+- **Caratula:** R., M. D. L. A. c/ M., N. A. s/ ordinario compensación económica (digital)
+- **Fecha:** 2025-02-12
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** caducidad, compensación, mediación obligatoria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2955-800isoiramus
+
+Teniendo en cuenta que el plazo de caducidad de la acción de compensación económica se encuentra alcanzado por la mediación previa obligatoria, los alcances variarán según se trate de la mediación por acuerdo de partes, por sorteo, o a propuesta del...
 
 ---
 
@@ -12015,6 +11951,38 @@ A los fines de poder ejercer el derecho real de habitación viudal, el inmueble 
 
 ---
 
+## Derecho de habitación, cónyuge supérstite
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085611
+- **Caratula:** Manzanares, Candido Julian - Sucesorio Ab Intestato c/ s/ incidente habitación viudal
+- **Fecha:** 2025-02-10
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** derecho de habitación, cónyuge supérstite
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1165-800isoiramus
+
+El derecho de habitación viudal es un derecho real que asiste al cónyuge supérstite en las condiciones determinadas por ley y en relación a otros coherederos, pero no opera en los casos en los cuales el inmueble estuviera en condominio con terceros,...
+
+---
+
+## Derecho de habitación, condominio, cónyuge supérstite
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085608
+- **Caratula:** Manzanares, Candido Julian - Sucesorio Ab Intestato c/ s/ incidente habitación viudal
+- **Fecha:** 2025-02-10
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** derecho de habitación, condominio, cónyuge supérstite
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8065-800isoiramus
+
+La limitación del derecho real de habitación viudal se configura cuando el inmueble del causante se encuentre en condominio a la apertura de la sucesión, o cuando en ejercicio de ese derecho, se altere la materia, forma o destino del inmueble objeto...
+
+---
+
 ## Derecho de habitación, condominio
 
 - **Tipo:** Jurisprudencia
@@ -12031,35 +11999,35 @@ La norma contenida en el art. 2383 del CCC especialmente excluye la posibilidad 
 
 ---
 
-## Compatibilidad previsional, abogados, ejercicio profesional
+## Apertura de la sucesión, condominio
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086324
-- **Caratula:** Castrillon, Emilio Aroldo Eduardo c/ Colegio de la Abogacía de Entre Ríos s/ acción de amparo
-- **Fecha:** 2025-01-07
+- **Numero:** I0085612
+- **Caratula:** Manzanares, Candido Julian - Sucesorio Ab Intestato c/ s/ incidente habitación viudal
+- **Fecha:** 2025-02-10
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-SEGURIDAD SOCIAL
-- **Descriptores:** compatibilidad previsional, abogados, ejercicio profesional
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4236-800isoiramus
+- **Materia:** CIVIL
+- **Descriptores:** apertura de la sucesión, condominio
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2165-800isoiramus
 
-El argumento expuesto por el CAER en defensa de la incompatibilidad prevista por la norma, esgrimiendo que la mayoría de los regímenes laborales especiales o estatutarios así lo prevén, resulta manifiestamente inatendible, toda vez que la ley...
+Si bien el art. 2383 del CCC hace mención específica a que el inmueble no se encuentre en condominio al momento de la apertura de la sucesión, la hipótesis es extensible a aquellos casos en los que el bien integre una comunidad...
 
 ---
 
-## Declaración de inconstitucionalidad, acción de amparo, impugnación del acto administrativo
+## Derecho de habitación, cónyuge supérstite, condominio
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086328
-- **Caratula:** Castrillon, Emilio Aroldo Eduardo c/ Colegio de la Abogacía de Entre Ríos s/ acción de amparo
-- **Fecha:** 2025-01-07
+- **Numero:** I0085613
+- **Caratula:** Manzanares, Candido Julian - Sucesorio Ab Intestato c/ s/ incidente habitación viudal
+- **Fecha:** 2025-02-10
 - **Provincia:** Entre Ríos
-- **Materia:** ADMINISTRATIVO-CONSTITUCIONAL
-- **Descriptores:** declaración de inconstitucionalidad, acción de amparo, impugnación del acto administrativo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8236-800isoiramus
+- **Materia:** CIVIL
+- **Descriptores:** derecho de habitación, cónyuge supérstite, condominio
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3165-800isoiramus
 
-Si a la falta de urgencia, le sumamos la necesidad de perforar el sistema jurídico a través de una declaración de inconstitucionalidad (requisito indispensable para hacer lugar a lo pretendido), es evidente que el amparo no es la vía procesal...
+Aun cuando el porcentaje que le corresponde a la cónyuge supérstite sobre el inmueble sea de naturaleza propia, si el restante porcentaje lo es en favor de terceros personas a raíz de diferentes cesiones y adquisiciones en subasta pública de los...
 
 ---
 
@@ -12079,19 +12047,19 @@ El modo normal y habitual para enjuiciar cualquier actuación de un colegio prof
 
 ---
 
-## Ejercicio profesional, abogados, compatibilidad previsional, igualdad ante la ley
+## Declaración de inconstitucionalidad, acción de amparo, impugnación del acto administrativo
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0086326
+- **Numero:** I0086328
 - **Caratula:** Castrillon, Emilio Aroldo Eduardo c/ Colegio de la Abogacía de Entre Ríos s/ acción de amparo
 - **Fecha:** 2025-01-07
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-CONSTITUCIONAL-SEGURIDAD SOCIAL
-- **Descriptores:** ejercicio profesional, abogados, compatibilidad previsional, igualdad ante la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6236-800isoiramus
+- **Materia:** ADMINISTRATIVO-CONSTITUCIONAL
+- **Descriptores:** declaración de inconstitucionalidad, acción de amparo, impugnación del acto administrativo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8236-800isoiramus
 
-La Resolución 32667 del CAER debe ser anulada por ser una arbitraria limitación al ejercicio de la profesión de la abogacía del actor y por ende, configura la negativa manifiestamente ilegítima prevista por los arts. 1 y 2 de la LPC, máxime la...
+Si a la falta de urgencia, le sumamos la necesidad de perforar el sistema jurídico a través de una declaración de inconstitucionalidad (requisito indispensable para hacer lugar a lo pretendido), es evidente que el amparo no es la vía procesal...
 
 ---
 
@@ -12108,6 +12076,54 @@ La Resolución 32667 del CAER debe ser anulada por ser una arbitraria limitació
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7236-800isoiramus
 
 La sola circunstancia de que se trate de una cuestión de puro derecho no es suficiente para admitir formalmente la vía del amparo. De lo contrario, el amparo sería receptáculo de cuanta cuestión sencilla de resolver, se proponga a la judicatura....
+
+---
+
+## Compatibilidad previsional, abogados, ejercicio profesional
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086324
+- **Caratula:** Castrillon, Emilio Aroldo Eduardo c/ Colegio de la Abogacía de Entre Ríos s/ acción de amparo
+- **Fecha:** 2025-01-07
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-SEGURIDAD SOCIAL
+- **Descriptores:** compatibilidad previsional, abogados, ejercicio profesional
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4236-800isoiramus
+
+El argumento expuesto por el CAER en defensa de la incompatibilidad prevista por la norma, esgrimiendo que la mayoría de los regímenes laborales especiales o estatutarios así lo prevén, resulta manifiestamente inatendible, toda vez que la ley...
+
+---
+
+## Ejercicio profesional, abogados, compatibilidad previsional, igualdad ante la ley
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0086326
+- **Caratula:** Castrillon, Emilio Aroldo Eduardo c/ Colegio de la Abogacía de Entre Ríos s/ acción de amparo
+- **Fecha:** 2025-01-07
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-CONSTITUCIONAL-SEGURIDAD SOCIAL
+- **Descriptores:** ejercicio profesional, abogados, compatibilidad previsional, igualdad ante la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6236-800isoiramus
+
+La Resolución 32667 del CAER debe ser anulada por ser una arbitraria limitación al ejercicio de la profesión de la abogacía del actor y por ende, configura la negativa manifiestamente ilegítima prevista por los arts. 1 y 2 de la LPC, máxime la...
+
+---
+
+## Violencia familiar, defensa en juicio, plazos procesales
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085544
+- **Caratula:** B., E. S. c/ O., F. s/ violencia de genero
+- **Fecha:** 2024-12-27
+- **Provincia:** Entre Ríos
+- **Materia:** DERECHOS HUMANOS-PROCESAL
+- **Descriptores:** violencia familiar, defensa en juicio, plazos procesales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4455-800isoiramus
+
+Si la magistratura no observa el procedimiento básico en materia de violencia familiar -consulta al Registro Judicial de Causas y Antecedentes de Violencia, informe de riesgo y situación a cargo del ETI-, como los plazos establecidos normativamente...
 
 ---
 
@@ -12143,22 +12159,6 @@ El procedimiento reglado legalmente en materia de violencia familiar no es meram
 
 ---
 
-## Violencia familiar, defensa en juicio, plazos procesales
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085544
-- **Caratula:** B., E. S. c/ O., F. s/ violencia de genero
-- **Fecha:** 2024-12-27
-- **Provincia:** Entre Ríos
-- **Materia:** DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** violencia familiar, defensa en juicio, plazos procesales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4455-800isoiramus
-
-Si la magistratura no observa el procedimiento básico en materia de violencia familiar -consulta al Registro Judicial de Causas y Antecedentes de Violencia, informe de riesgo y situación a cargo del ETI-, como los plazos establecidos normativamente...
-
----
-
 ## Violencia familiar
 
 - **Tipo:** Jurisprudencia
@@ -12175,22 +12175,6 @@ La falta de declaración de los denunciados los expone a un evidente estado de i
 
 ---
 
-## Incidentes, notificación, defensa en juicio
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085558
-- **Caratula:** P., A. c/ C., J. A. y otra s/ incidente aumento cuota alimentaria
-- **Fecha:** 2024-12-26
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** incidentes, notificación, defensa en juicio
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8555-800isoiramus
-
-Pretender la notificación de un incidente al domicilio real conllevaría, por un lado, la creación de una excepción legal no admitida vía reglamentaria y, por otro, habilitaría la notificación de esa forma con el pretexto de contemplar una mera...
-
----
-
 ## Incidentes, insuficiencia del agravio
 
 - **Tipo:** Jurisprudencia
@@ -12204,6 +12188,22 @@ Pretender la notificación de un incidente al domicilio real conllevaría, por u
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7555-800isoiramus
 
 La decisión de vincular al letrado patrocinante para la notificación de un incidente a formarse, en modo alguno vulnera el derecho del patrocinado a elegir con libertad cuál profesional lo representará en ese trámite incidental, por tanto, lo...
+
+---
+
+## Incidentes, notificación, defensa en juicio
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085558
+- **Caratula:** P., A. c/ C., J. A. y otra s/ incidente aumento cuota alimentaria
+- **Fecha:** 2024-12-26
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** incidentes, notificación, defensa en juicio
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8555-800isoiramus
+
+Pretender la notificación de un incidente al domicilio real conllevaría, por un lado, la creación de una excepción legal no admitida vía reglamentaria y, por otro, habilitaría la notificación de esa forma con el pretexto de contemplar una mera...
 
 ---
 
@@ -12243,15 +12243,15 @@ En materia de alimentos, la pretensión de compensar la deuda en dinero con el v
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085562
+- **Numero:** I0085563
 - **Caratula:** Ascar, Francisco Antonio c/ Sarasola, Hipólito José y otros s/ ejecutivo
 - **Fecha:** 2024-12-18
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
 - **Descriptores:** juicio ejecutivo, pagaré, mandato especial
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2655-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3655-800isoiramus
 
-El Decreto-Ley N° 5.965, en su art. 9, no brinda mayores precisiones sobre el alcance del exigido "mandato especial" para que una persona firme un pagaré en representación de otra, ante lo cual es necesario recurrir a la legislación civil sustancial...
+A raíz de lo normado por la legislación civil sustancial en materia de representación voluntaria, se puede concluir que cuando la legislación cambiaria especial exige "mandato especial" para que una persona pueda firmar un pagaré en representación...
 
 ---
 
@@ -12291,15 +12291,15 @@ Conforme lo dispone el art. 9 del Decreto-Ley N° 5.965, quien firma un pagaré 
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085563
+- **Numero:** I0085562
 - **Caratula:** Ascar, Francisco Antonio c/ Sarasola, Hipólito José y otros s/ ejecutivo
 - **Fecha:** 2024-12-18
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
 - **Descriptores:** juicio ejecutivo, pagaré, mandato especial
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3655-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2655-800isoiramus
 
-A raíz de lo normado por la legislación civil sustancial en materia de representación voluntaria, se puede concluir que cuando la legislación cambiaria especial exige "mandato especial" para que una persona pueda firmar un pagaré en representación...
+El Decreto-Ley N° 5.965, en su art. 9, no brinda mayores precisiones sobre el alcance del exigido "mandato especial" para que una persona firme un pagaré en representación de otra, ante lo cual es necesario recurrir a la legislación civil sustancial...
 
 ---
 
@@ -12335,19 +12335,19 @@ En el marco de una denuncia de violencia de género, la fijación de alimentos p
 
 ---
 
-## Medios de prueba, hechos nuevos, apertura a prueba, exceso ritual manifiesto
+## Daño punitivo, intereses
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085564
-- **Caratula:** Olivera, María Claudia c/ Nuevo Banco de Entre Ríos S.A. s/ sumarísimo (civil)
+- **Numero:** I0085556
+- **Caratula:** Tonon, Diana y otro c/ Banco BBVA ARGENTINA S.A.C. s/ sumarísimo (civil) (Ley Defensa del Consumidor)
 - **Fecha:** 2024-12-12
 - **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** medios de prueba, hechos nuevos, apertura a prueba, exceso ritual manifiesto
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4655-800isoiramus
+- **Materia:** CIVIL
+- **Descriptores:** daño punitivo, intereses
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6555-800isoiramus
 
-Si bien desde lo estrictamente formal no procede recibir nuevos elementos de juicio en la Alzada como tampoco la alegación de hechos nuevos ni la apertura a prueba, en determinadas situaciones la aplicación sin cortapisas de la normativa procesal...
+El daño punitivo es un instituto de tipo disuasorio y sancionatorio más no resarcitorio. Partiendo de esa diferenciación, resulta improcedente aplicar intereses al monto condenado por tal concepto, los que en su caso, solo se devengan en el supuesto...
 
 ---
 
@@ -12367,51 +12367,19 @@ Aun cuando se comprenda que el diseño procesal tiende, en principio, a no conve
 
 ---
 
-## Daño punitivo, intereses
+## Medios de prueba, hechos nuevos, apertura a prueba, exceso ritual manifiesto
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085556
-- **Caratula:** Tonon, Diana y otro c/ Banco BBVA ARGENTINA S.A.C. s/ sumarísimo (civil) (Ley Defensa del Consumidor)
+- **Numero:** I0085564
+- **Caratula:** Olivera, María Claudia c/ Nuevo Banco de Entre Ríos S.A. s/ sumarísimo (civil)
 - **Fecha:** 2024-12-12
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** daño punitivo, intereses
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6555-800isoiramus
-
-El daño punitivo es un instituto de tipo disuasorio y sancionatorio más no resarcitorio. Partiendo de esa diferenciación, resulta improcedente aplicar intereses al monto condenado por tal concepto, los que en su caso, solo se devengan en el supuesto...
-
----
-
-## Beneficio de litigar sin gastos, remisión del expediente
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085560
-- **Caratula:** Cevey, María Raquel y Cevey, Rosana Marisa c/ s/ beneficio de litigar sin gastos
-- **Fecha:** 2024-12-11
-- **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
-- **Descriptores:** beneficio de litigar sin gastos, remisión del expediente
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0655-800isoiramus
+- **Descriptores:** medios de prueba, hechos nuevos, apertura a prueba, exceso ritual manifiesto
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4655-800isoiramus
 
-El criterio expuesto por esta Sala, en cuanto a que las actuaciones realizadas entre los juzgados y con motivo de la radicación definitiva del proceso -beneficio de litigar sin gastos-, no constituyen actos que signifiquen un impulso, es trasladable...
-
----
-
-## Regulación de honorarios, acciones de filiación, prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085573
-- **Caratula:** G., M. D. c/ R., A. M. s/ ordinario filiación
-- **Fecha:** 2024-12-11
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** regulación de honorarios, acciones de filiación, prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3755-800isoiramus
-
-El mínimo de 100 juristas previstos en el art. 100 de la ley 7046 para las acciones de filiación, lo fue en una época en la que no existía la posibilidad de cotejar pericialmente el ADN, por lo que los procesos para ese entonces exigían otros...
+Si bien desde lo estrictamente formal no procede recibir nuevos elementos de juicio en la Alzada como tampoco la alegación de hechos nuevos ni la apertura a prueba, en determinadas situaciones la aplicación sin cortapisas de la normativa procesal...
 
 ---
 
@@ -12444,6 +12412,38 @@ El mínimo de 100 juristas previstos en el art. 100 de la ley 7046 para las acci
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9555-800isoiramus
 
 Cuando el trámite para obtener el beneficio de litigar sin gastos se sustancia en forma separada del juicio principal, constituye un incidente susceptible de caducidad pues no se trata de un proceso voluntario sino contencioso en el cual la...
+
+---
+
+## Beneficio de litigar sin gastos, remisión del expediente
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085560
+- **Caratula:** Cevey, María Raquel y Cevey, Rosana Marisa c/ s/ beneficio de litigar sin gastos
+- **Fecha:** 2024-12-11
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** beneficio de litigar sin gastos, remisión del expediente
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0655-800isoiramus
+
+El criterio expuesto por esta Sala, en cuanto a que las actuaciones realizadas entre los juzgados y con motivo de la radicación definitiva del proceso -beneficio de litigar sin gastos-, no constituyen actos que signifiquen un impulso, es trasladable...
+
+---
+
+## Regulación de honorarios, acciones de filiación, prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085573
+- **Caratula:** G., M. D. c/ R., A. M. s/ ordinario filiación
+- **Fecha:** 2024-12-11
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** regulación de honorarios, acciones de filiación, prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3755-800isoiramus
+
+El mínimo de 100 juristas previstos en el art. 100 de la ley 7046 para las acciones de filiación, lo fue en una época en la que no existía la posibilidad de cotejar pericialmente el ADN, por lo que los procesos para ese entonces exigían otros...
 
 ---
 
@@ -12495,19 +12495,19 @@ Frente al reclamo dinerario de una prestación reconocida pero impaga articulado
 
 ---
 
-## Acción de amparo
+## Acción de amparo, exceso ritual manifiesto
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085570
+- **Numero:** I0085569
 - **Caratula:** M., M. G. c/ Instituto de Obra Social de la Provincia de Entre Ríos (IOSPER) s/ acción de amparo
 - **Fecha:** 2024-12-08
 - **Provincia:** Entre Ríos
 - **Materia:** CONSTITUCIONAL
-- **Descriptores:** acción de amparo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0755-800isoiramus
+- **Descriptores:** acción de amparo, exceso ritual manifiesto
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9655-800isoiramus
 
-Frente al reclamo dinerario de una prestación reconocida pero impaga articulado por vía del amparo de salud, corresponde adecuar las formas procesales por el mandato de nivelación que emana del art. 75 inc. 23 CN, con lo cual dentro de las 48 hs. la...
+Si la obra social frente al reclamo dinerario de una prestación de salud reconocida pero impaga, señala que el amparista tiene "otros resortes procesales adecuados" para resguardar derechos urgentes y fundamentales vinculados al efectivo goce de los...
 
 ---
 
@@ -12527,115 +12527,19 @@ El reclamo dinerario de una prestación reconocida pero impaga articulado por v�
 
 ---
 
-## Acción de amparo, exceso ritual manifiesto
+## Acción de amparo
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085569
+- **Numero:** I0085570
 - **Caratula:** M., M. G. c/ Instituto de Obra Social de la Provincia de Entre Ríos (IOSPER) s/ acción de amparo
 - **Fecha:** 2024-12-08
 - **Provincia:** Entre Ríos
 - **Materia:** CONSTITUCIONAL
-- **Descriptores:** acción de amparo, exceso ritual manifiesto
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9655-800isoiramus
+- **Descriptores:** acción de amparo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0755-800isoiramus
 
-Si la obra social frente al reclamo dinerario de una prestación de salud reconocida pero impaga, señala que el amparista tiene "otros resortes procesales adecuados" para resguardar derechos urgentes y fundamentales vinculados al efectivo goce de los...
-
----
-
-## Relaciones de familia, homologación del acuerdo, cosa juzgada
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085538
-- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
-- **Fecha:** 2024-12-05
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** relaciones de familia, homologación del acuerdo, cosa juzgada
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8355-800isoiramus
-
-La sentencia que homologa un acuerdo tiene autoridad de cosa juzgada y ejecutiva a lo transado. Si bien su revisión tiene basamento constitucional cuando se trata de rescatar la verdad material u objetiva ante una cosa juzgada nula o írrita, las...
-
----
-
-## Derecho de las niñas, niños y adolescentes a ser oídos, actos y diligencias procesales
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085529
-- **Caratula:** G. C., G. c/ V., M. D. s/ régimen de comunicación
-- **Fecha:** 2024-12-05
-- **Provincia:** Entre Ríos
-- **Materia:** DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** derecho de las niñas, niños y adolescentes a ser oídos, actos y diligencias procesales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9255-800isoiramus
-
-La escucha del niño no es un medio de prueba, sino un acto procesal atípico a partir del cual se garantiza un derecho suyo -arts. 12 CDN, arts. 3 inc.b) de la ley 26.061, 707 CCC, 6 LPF-, para que el juez o tribunal conozcan su voluntad o...
-
----
-
-## Relaciones de familia, homologación judicial, transacción
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085539
-- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
-- **Fecha:** 2024-12-05
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** relaciones de familia, homologación judicial, transacción
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9355-800isoiramus
-
-La homologación judicial de un convenio, lo es siempre en cuanto hubiere lugar por derecho. Esto es en cuanto no se hayan violentado normas básicas de cualquier procedimiento legal. Para su dictado se exige un juicio previo acerca de "la...
-
----
-
-## Cámara Gesell, defensa en juicio
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085532
-- **Caratula:** G. C., G. c/ V., M. D. s/ régimen de comunicación
-- **Fecha:** 2024-12-05
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL
-- **Descriptores:** cámara Gesell, defensa en juicio
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2355-800isoiramus
-
-La denegación del acceso al registro videograbado de la audiencia de escucha del niño está vinculada al "principio de reserva reforzada", que debe prevalecer para el resguardo de esa audiencia por sobre el derecho de defensa de los adultos o de sus...
-
----
-
-## Relaciones de familia, homologación del acuerdo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085536
-- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
-- **Fecha:** 2024-12-05
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** relaciones de familia, homologación del acuerdo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6355-800isoiramus
-
-Si no se niega la firma de un convenio que luego fue homologado judicialmente, y no se alega y prueba alguna objeción jurídica intrínseca, como el abuso de derecho, vicios de la voluntad, o la afectación del derecho de terceros, lo pactado entre los...
-
----
-
-## Homologación del acuerdo, relaciones de familia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085534
-- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
-- **Fecha:** 2024-12-05
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** homologación del acuerdo, relaciones de familia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4355-800isoiramus
-
-Aun cuando el juez en la homologación del convenio sobre las relaciones de familia de índole patrimonial no saneó la ausencia del doble patrocinio, como tampoco se observó el procedimiento previsto en el art. 3 del Reglamento de Presentaciones...
+Frente al reclamo dinerario de una prestación reconocida pero impaga articulado por vía del amparo de salud, corresponde adecuar las formas procesales por el mandato de nivelación que emana del art. 75 inc. 23 CN, con lo cual dentro de las 48 hs. la...
 
 ---
 
@@ -12655,99 +12559,35 @@ Si el convenio sobre las relaciones de familia es homologado pero el instrumento
 
 ---
 
-## Derecho de las niñas, niños y adolescentes a ser oídos, apreciación del juez
+## Relaciones de familia, homologación judicial, transacción
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085533
+- **Numero:** I0085539
+- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
+- **Fecha:** 2024-12-05
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** relaciones de familia, homologación judicial, transacción
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9355-800isoiramus
+
+La homologación judicial de un convenio, lo es siempre en cuanto hubiere lugar por derecho. Esto es en cuanto no se hayan violentado normas básicas de cualquier procedimiento legal. Para su dictado se exige un juicio previo acerca de "la...
+
+---
+
+## Derecho de las niñas, niños y adolescentes a ser oídos, actos y diligencias procesales
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085529
 - **Caratula:** G. C., G. c/ V., M. D. s/ régimen de comunicación
 - **Fecha:** 2024-12-05
 - **Provincia:** Entre Ríos
 - **Materia:** DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** derecho de las niñas, niños y adolescentes a ser oídos, apreciación del juez
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3355-800isoiramus
+- **Descriptores:** derecho de las niñas, niños y adolescentes a ser oídos, actos y diligencias procesales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9255-800isoiramus
 
-Los jueces no deben decidir en base a lo que el niño verbalice, aunque lo atiendan con primordial importancia, sino a la luz de lo que sea más conveniente para él, esto es, evaluando en función de una proyección a futuro y en base a qué es lo más...
-
----
-
-## Relaciones de familia, homologación del acuerdo, uniones convivenciales
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085535
-- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
-- **Fecha:** 2024-12-05
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** relaciones de familia, homologación del acuerdo, uniones convivenciales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5355-800isoiramus
-
-Si bien el juez en la homologación del convenio sobre las relaciones de familia de índole patrimonial no saneó la ausencia del doble patrocinio como tampoco se observó el procedimiento previsto en el art. 3 del Reglamento de Presentaciones...
-
----
-
-## Relaciones de familia, transacción, cosa juzgada
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085537
-- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
-- **Fecha:** 2024-12-05
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** relaciones de familia, transacción, cosa juzgada
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7355-800isoiramus
-
-Según el art. 1642 CCC, la transacción produce los efectos de la cosa juzgada sin necesidad de homologación judicial, y sin bien esto es de interpretación restrictiva, y el art. 1644 establece prohibiciones sobre lo que puede transigirse, esa misma...
-
----
-
-## Relaciones de familia, homologación del acuerdo, derechos y garantías constitucionales
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085541
-- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
-- **Fecha:** 2024-12-05
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-CONSTITUCIONAL
-- **Descriptores:** relaciones de familia, homologación del acuerdo, derechos y garantías constitucionales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1455-800isoiramus
-
-Si en la homologación del convenio sobre las relaciones de familia se infringió la exigencia del del doble patrocinio, cabe presumir que los celebrantes no recibieron un asesoramiento legal adecuado. Por tratarse de una garantía y derecho de índole...
-
----
-
-## Relaciones de familia, homologación del acuerdo, falta de firma
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085543
-- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
-- **Fecha:** 2024-12-05
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** relaciones de familia, homologación del acuerdo, falta de firma
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3455-800isoiramus
-
-Si el convenio sobre las relaciones de familia mereció homologación judicial pero incumple con lo normado por el art. 167 LPF primer párrafo que exige un abogado por cada parte, y tampoco contiene las firmas ológrafas de las partes ni se las convocó...
-
----
-
-## Resoluciones inapelables, cámara Gesell
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085531
-- **Caratula:** G. C., G. c/ V., M. D. s/ régimen de comunicación
-- **Fecha:** 2024-12-05
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** resoluciones inapelables, cámara Gesell
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1355-800isoiramus
-
-La denegación del acceso al registro videograbado de la audiencia de escucha del niño, resulta consecuencia de una expresa atribución o facultad ordenatoria del juez de familia -punto 8 "Confidencialidad", del "Protocolo de Buenas Prácticas para la...
+La escucha del niño no es un medio de prueba, sino un acto procesal atípico a partir del cual se garantiza un derecho suyo -arts. 12 CDN, arts. 3 inc.b) de la ley 26.061, 707 CCC, 6 LPF-, para que el juez o tribunal conozcan su voluntad o...
 
 ---
 
@@ -12767,6 +12607,54 @@ Frente a un pedido de homologación de un acuerdo, el primero de los juicios a f
 
 ---
 
+## Relaciones de familia, homologación del acuerdo, uniones convivenciales
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085535
+- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
+- **Fecha:** 2024-12-05
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** relaciones de familia, homologación del acuerdo, uniones convivenciales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5355-800isoiramus
+
+Si bien el juez en la homologación del convenio sobre las relaciones de familia de índole patrimonial no saneó la ausencia del doble patrocinio como tampoco se observó el procedimiento previsto en el art. 3 del Reglamento de Presentaciones...
+
+---
+
+## Relaciones de familia, homologación del acuerdo, falta de firma
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085543
+- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
+- **Fecha:** 2024-12-05
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** relaciones de familia, homologación del acuerdo, falta de firma
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3455-800isoiramus
+
+Si el convenio sobre las relaciones de familia mereció homologación judicial pero incumple con lo normado por el art. 167 LPF primer párrafo que exige un abogado por cada parte, y tampoco contiene las firmas ológrafas de las partes ni se las convocó...
+
+---
+
+## Relaciones de familia, homologación del acuerdo, derechos y garantías constitucionales
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085541
+- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
+- **Fecha:** 2024-12-05
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-CONSTITUCIONAL
+- **Descriptores:** relaciones de familia, homologación del acuerdo, derechos y garantías constitucionales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1455-800isoiramus
+
+Si en la homologación del convenio sobre las relaciones de familia se infringió la exigencia del del doble patrocinio, cabe presumir que los celebrantes no recibieron un asesoramiento legal adecuado. Por tratarse de una garantía y derecho de índole...
+
+---
+
 ## Derecho de las niñas, niños y adolescentes a ser oídos, interés superior del niño
 
 - **Tipo:** Jurisprudencia
@@ -12780,6 +12668,118 @@ Frente a un pedido de homologación de un acuerdo, el primero de los juicios a f
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0355-800isoiramus
 
 En la audiencia especial de escucha del niño deben operar las garantías específicas que enuncia el "Protocolo de Buenas Prácticas para la Escucha de Niños, Niñas y Adolescentes en los Procesos de Familia" (Ac. Gral. N° 01/19 del 12/02/19, punto...
+
+---
+
+## Resoluciones inapelables, cámara Gesell
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085531
+- **Caratula:** G. C., G. c/ V., M. D. s/ régimen de comunicación
+- **Fecha:** 2024-12-05
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** resoluciones inapelables, cámara Gesell
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1355-800isoiramus
+
+La denegación del acceso al registro videograbado de la audiencia de escucha del niño, resulta consecuencia de una expresa atribución o facultad ordenatoria del juez de familia -punto 8 "Confidencialidad", del "Protocolo de Buenas Prácticas para la...
+
+---
+
+## Relaciones de familia, transacción, cosa juzgada
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085537
+- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
+- **Fecha:** 2024-12-05
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** relaciones de familia, transacción, cosa juzgada
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7355-800isoiramus
+
+Según el art. 1642 CCC, la transacción produce los efectos de la cosa juzgada sin necesidad de homologación judicial, y sin bien esto es de interpretación restrictiva, y el art. 1644 establece prohibiciones sobre lo que puede transigirse, esa misma...
+
+---
+
+## Cámara Gesell, defensa en juicio
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085532
+- **Caratula:** G. C., G. c/ V., M. D. s/ régimen de comunicación
+- **Fecha:** 2024-12-05
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL
+- **Descriptores:** cámara Gesell, defensa en juicio
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2355-800isoiramus
+
+La denegación del acceso al registro videograbado de la audiencia de escucha del niño está vinculada al "principio de reserva reforzada", que debe prevalecer para el resguardo de esa audiencia por sobre el derecho de defensa de los adultos o de sus...
+
+---
+
+## Relaciones de familia, homologación del acuerdo, cosa juzgada
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085538
+- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
+- **Fecha:** 2024-12-05
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** relaciones de familia, homologación del acuerdo, cosa juzgada
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8355-800isoiramus
+
+La sentencia que homologa un acuerdo tiene autoridad de cosa juzgada y ejecutiva a lo transado. Si bien su revisión tiene basamento constitucional cuando se trata de rescatar la verdad material u objetiva ante una cosa juzgada nula o írrita, las...
+
+---
+
+## Derecho de las niñas, niños y adolescentes a ser oídos, apreciación del juez
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085533
+- **Caratula:** G. C., G. c/ V., M. D. s/ régimen de comunicación
+- **Fecha:** 2024-12-05
+- **Provincia:** Entre Ríos
+- **Materia:** DERECHOS HUMANOS-PROCESAL
+- **Descriptores:** derecho de las niñas, niños y adolescentes a ser oídos, apreciación del juez
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3355-800isoiramus
+
+Los jueces no deben decidir en base a lo que el niño verbalice, aunque lo atiendan con primordial importancia, sino a la luz de lo que sea más conveniente para él, esto es, evaluando en función de una proyección a futuro y en base a qué es lo más...
+
+---
+
+## Homologación del acuerdo, relaciones de familia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085534
+- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
+- **Fecha:** 2024-12-05
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** homologación del acuerdo, relaciones de familia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4355-800isoiramus
+
+Aun cuando el juez en la homologación del convenio sobre las relaciones de familia de índole patrimonial no saneó la ausencia del doble patrocinio, como tampoco se observó el procedimiento previsto en el art. 3 del Reglamento de Presentaciones...
+
+---
+
+## Relaciones de familia, homologación del acuerdo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085536
+- **Caratula:** S., N. B. y I., J. C. c/ s/ homologación de convenio (civil)
+- **Fecha:** 2024-12-05
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** relaciones de familia, homologación del acuerdo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6355-800isoiramus
+
+Si no se niega la firma de un convenio que luego fue homologado judicialmente, y no se alega y prueba alguna objeción jurídica intrínseca, como el abuso de derecho, vicios de la voluntad, o la afectación del derecho de terceros, lo pactado entre los...
 
 ---
 
@@ -12799,22 +12799,6 @@ Si la indemnización por los daños materiales sufridos en el automotor son supe
 
 ---
 
-## Violencia de género, medidas cautelares, interés superior del niño, plan de parentalidad
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085553
-- **Caratula:** J., W. T. c/ D., F. s/ violencia de genero
-- **Fecha:** 2024-12-02
-- **Provincia:** Entre Ríos
-- **Materia:** DERECHOS HUMANOS-PROCESAL
-- **Descriptores:** violencia de género, medidas cautelares, interés superior del niño, plan de parentalidad
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3555-800isoiramus
-
-En el marco de una denuncia por violencia de género, la medida provisional que condiciona la reanudación de la comunicación filial a que el progenitor denunciado acredite su participación en un espacio psicoterapéutico con resultados favorables,...
-
----
-
 ## Violencia de género, medidas cautelares, plan de parentalidad
 
 - **Tipo:** Jurisprudencia
@@ -12828,6 +12812,22 @@ En el marco de una denuncia por violencia de género, la medida provisional que 
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4555-800isoiramus
 
 En el marco de una denuncia por violencia de género, aun cuando deba mantenerse la medida provisional que dispone la participación del denunciado en un tratamiento terapéutico, el juez de oficio tiene que enderezar las actuaciones dirigidas a...
+
+---
+
+## Violencia de género, medidas cautelares, interés superior del niño, plan de parentalidad
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085553
+- **Caratula:** J., W. T. c/ D., F. s/ violencia de genero
+- **Fecha:** 2024-12-02
+- **Provincia:** Entre Ríos
+- **Materia:** DERECHOS HUMANOS-PROCESAL
+- **Descriptores:** violencia de género, medidas cautelares, interés superior del niño, plan de parentalidad
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3555-800isoiramus
+
+En el marco de una denuncia por violencia de género, la medida provisional que condiciona la reanudación de la comunicación filial a que el progenitor denunciado acredite su participación en un espacio psicoterapéutico con resultados favorables,...
 
 ---
 
@@ -12867,15 +12867,15 @@ El art. 321 CPCC resguarda la posibilidad de expedirse y ofrecer prueba cuando e
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085475
+- **Numero:** I0085476
 - **Caratula:** F., G. c/ s/ internación
 - **Fecha:** 2024-10-29
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
 - **Descriptores:** salud mental, internación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5745-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6745-800isoiramus
 
-Si no se brindan los tratamientos acordes con la naturaleza del cuadro de salud mental, se puede poner en peligro al paciente y a terceras personas; de allí la posibilidad excepcional legalmente contemplada de la internación involuntaria, destinada...
+Si de la opinión de los profesionales surge que las chances de la persona de sostener una vida digna y su inserción en la comunidad, se encuentran atadas a la posibilidad de afrontar una fase de mantenimiento del tratamiento al que hasta ahora no ha...
 
 ---
 
@@ -12899,15 +12899,47 @@ La internación involuntaria implica una restricción a un derecho humano fundam
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085476
+- **Numero:** I0085475
 - **Caratula:** F., G. c/ s/ internación
 - **Fecha:** 2024-10-29
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
 - **Descriptores:** salud mental, internación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6745-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5745-800isoiramus
 
-Si de la opinión de los profesionales surge que las chances de la persona de sostener una vida digna y su inserción en la comunidad, se encuentran atadas a la posibilidad de afrontar una fase de mantenimiento del tratamiento al que hasta ahora no ha...
+Si no se brindan los tratamientos acordes con la naturaleza del cuadro de salud mental, se puede poner en peligro al paciente y a terceras personas; de allí la posibilidad excepcional legalmente contemplada de la internación involuntaria, destinada...
+
+---
+
+## Pariente colateral, investidura de la calidad de heredero, cesión de derechos hereditarios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085516
+- **Caratula:** Milani, Silvia Rosa c/ s/ sucesorio ab intestato
+- **Fecha:** 2024-10-24
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** pariente colateral, investidura de la calidad de heredero, cesión de derechos hereditarios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6155-800isoiramus
+
+Si los cedentes de derecho hereditarios hacia un tercero son herederos colaterales de la causante, antes de decir sobre la partición resulta necesario que sus investiduras sean reconocidas judicialmente mediante el dictado de la declaratoria de...
+
+---
+
+## Violencia de género, responsabilidad internacional del Estado, medidas cautelares
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085479
+- **Caratula:** P., M. M. c/ G., N. A. s/ violencia de género
+- **Fecha:** 2024-10-24
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** violencia de género, responsabilidad internacional del Estado, medidas cautelares
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9745-800isoiramus
+
+El despliegue del Estado en torno a la violencia de género tiene suma prioridad como política pública y en su eficacia se encuentra comprometida su responsabilidad internacional y los derechos fundamentales de las personas protegidas. Frente a ello,...
 
 ---
 
@@ -12927,22 +12959,6 @@ Para que el Estado, que se sostiene con los impuestos que aporta la población y
 
 ---
 
-## Violencia de género, prórroga de la medida cautelar, restricción de acercamiento
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085478
-- **Caratula:** P., M. M. c/ G., N. A. s/ violencia de género
-- **Fecha:** 2024-10-24
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** violencia de género, prórroga de la medida cautelar, restricción de acercamiento
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8745-800isoiramus
-
-Si el Juez no brinda motivos valederos para el sostenimiento de las medidas de protección que implican la prohibición de acercamiento sucesivamente prorrogadas, y en el contexto de los arts. 275 y 276 LPC y por el lapso temporal transcurrido no es...
-
----
-
 ## Pariente colateral, investidura de la calidad de heredero
 
 - **Tipo:** Jurisprudencia
@@ -12959,19 +12975,19 @@ Conforme lo previsto por los arts. 2337 y 2338 CCC, los parientes colaterales de
 
 ---
 
-## Pariente colateral, investidura de la calidad de heredero, cesión de derechos hereditarios
+## Medidas cautelares, cuestión abstracta
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085516
-- **Caratula:** Milani, Silvia Rosa c/ s/ sucesorio ab intestato
+- **Numero:** I0085480
+- **Caratula:** P., M. M. c/ G., N. A. s/ violencia de género
 - **Fecha:** 2024-10-24
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** pariente colateral, investidura de la calidad de heredero, cesión de derechos hereditarios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6155-800isoiramus
+- **Materia:** PROCESAL
+- **Descriptores:** medidas cautelares, cuestión abstracta
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0845-800isoiramus
 
-Si los cedentes de derecho hereditarios hacia un tercero son herederos colaterales de la causante, antes de decir sobre la partición resulta necesario que sus investiduras sean reconocidas judicialmente mediante el dictado de la declaratoria de...
+Si las medidas de protección objeto de la apelación ya no se encuentran vigentes, el recurso que se tiene para resolver deviene de abstracto tratamiento y, por tal motivo, no corresponde emitir un pronunciamiento, que en todo caso se convertiría en...
 
 ---
 
@@ -13007,35 +13023,19 @@ Para que el Estado esté obligado a proveer una vivienda es necesario la existen
 
 ---
 
-## Medidas cautelares, cuestión abstracta
+## Violencia de género, prórroga de la medida cautelar, restricción de acercamiento
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085480
+- **Numero:** I0085478
 - **Caratula:** P., M. M. c/ G., N. A. s/ violencia de género
 - **Fecha:** 2024-10-24
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
-- **Descriptores:** medidas cautelares, cuestión abstracta
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0845-800isoiramus
+- **Descriptores:** violencia de género, prórroga de la medida cautelar, restricción de acercamiento
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8745-800isoiramus
 
-Si las medidas de protección objeto de la apelación ya no se encuentran vigentes, el recurso que se tiene para resolver deviene de abstracto tratamiento y, por tal motivo, no corresponde emitir un pronunciamiento, que en todo caso se convertiría en...
-
----
-
-## Violencia de género, responsabilidad internacional del Estado, medidas cautelares
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085479
-- **Caratula:** P., M. M. c/ G., N. A. s/ violencia de género
-- **Fecha:** 2024-10-24
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** violencia de género, responsabilidad internacional del Estado, medidas cautelares
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9745-800isoiramus
-
-El despliegue del Estado en torno a la violencia de género tiene suma prioridad como política pública y en su eficacia se encuentra comprometida su responsabilidad internacional y los derechos fundamentales de las personas protegidas. Frente a ello,...
+Si el Juez no brinda motivos valederos para el sostenimiento de las medidas de protección que implican la prohibición de acercamiento sucesivamente prorrogadas, y en el contexto de los arts. 275 y 276 LPC y por el lapso temporal transcurrido no es...
 
 ---
 
@@ -13087,19 +13087,19 @@ Si el Defensor de Ausentes contestó demanda en representación del ausente, per
 
 ---
 
-## Accidente de tránsito, concesionario vial, relación de consumo, obligación de seguridad, responsabilidad objetiva, animales sueltos en la vía pública
+## Accidente de tránsito, concesionario vial, animales sueltos en la vía pública, obligación de seguridad
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085494
+- **Numero:** I0085497
 - **Caratula:** Contreras, Dino c/ Caminos Del Rio Uruguay S.A. de Construcciones y Concesiones Viales s/ sumarísimo (civil)
 - **Fecha:** 2024-10-18
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** accidente de tránsito, concesionario vial, relación de consumo, obligación de seguridad, responsabilidad objetiva, animales sueltos en la vía pública
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4945-800isoiramus
+- **Descriptores:** accidente de tránsito, concesionario vial, animales sueltos en la vía pública, obligación de seguridad
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7945-800isoiramus
 
-Frente a un accidente vial en una ruta concesionada con motivo de la presencia de un animal suelto, es de remarcar que entre el concesionario y el usuario existe una relación de consumo, que torna aplicable las normas del estatuto especial de...
+Frente a un accidente vial en una ruta concesionada con motivo de la presencia de un animal suelto, el argumento de la concesionaria respecto a que las medidas de prevención tienen un elevados costos con afectación de la rentabilidad, pone en...
 
 ---
 
@@ -13119,19 +13119,19 @@ Frente a un accidente vial en una ruta concesionada con motivo de la presencia d
 
 ---
 
-## Accidente de tránsito, concesionario vial, animales sueltos en la vía pública, obligación de seguridad
+## Accidente de tránsito, concesionario vial, relación de consumo, obligación de seguridad, responsabilidad objetiva, animales sueltos en la vía pública
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085497
+- **Numero:** I0085494
 - **Caratula:** Contreras, Dino c/ Caminos Del Rio Uruguay S.A. de Construcciones y Concesiones Viales s/ sumarísimo (civil)
 - **Fecha:** 2024-10-18
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** accidente de tránsito, concesionario vial, animales sueltos en la vía pública, obligación de seguridad
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7945-800isoiramus
+- **Descriptores:** accidente de tránsito, concesionario vial, relación de consumo, obligación de seguridad, responsabilidad objetiva, animales sueltos en la vía pública
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4945-800isoiramus
 
-Frente a un accidente vial en una ruta concesionada con motivo de la presencia de un animal suelto, el argumento de la concesionaria respecto a que las medidas de prevención tienen un elevados costos con afectación de la rentabilidad, pone en...
+Frente a un accidente vial en una ruta concesionada con motivo de la presencia de un animal suelto, es de remarcar que entre el concesionario y el usuario existe una relación de consumo, que torna aplicable las normas del estatuto especial de...
 
 ---
 
@@ -13151,6 +13151,38 @@ Frente a un accidente vial en una ruta concesionada con motivo de la presencia d
 
 ---
 
+## División en especie, división de condominio
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085517
+- **Caratula:** Alazard, Marta Silvia Raquel y otros c/ Alazard, Federico Francisco y otro s/ división de condominio
+- **Fecha:** 2024-10-17
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** división en especie, división de condominio
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7155-800isoiramus
+
+La división en especie es el principio y la opción que debe preferirse si es posible y no antieconómica, pero su imposibilidad surge de un informe de catastro municipal, organismo que en definitiva vela por la correcta aplicación de la legislación...
+
+---
+
+## Accidente de tránsito, costas al vencido
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085509
+- **Caratula:** Nieva, Leonardo Sebastián y otro c/ Moreno, María Belén y otros s/ ordinario daños y perjuicios (vinc. 9333)
+- **Fecha:** 2024-10-17
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** accidente de tránsito, costas al vencido
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9055-800isoiramus
+
+El tercero damnificado de un accidente de tránsito en el que han intervenido dos o más vehículos, no tiene que averiguar la mecánica del hecho, pudiendo dirigir su demanda contra quienes considere responsables. En tales condiciones, las costas deben...
+
+---
+
 ## Astreintes, notificación, cuota alimentaria
 
 - **Tipo:** Jurisprudencia
@@ -13164,6 +13196,70 @@ Frente a un accidente vial en una ruta concesionada con motivo de la presencia d
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3745-800isoiramus
 
 La notificación que aplica astreintes -en el caso a un organismo nacional que incumple un embargo y depósito de un porcentaje de una pensión no contributiva para satisfacer una cuota alimentaria- debe ser cursada de manera gratuita por el telegrama...
+
+---
+
+## Ejecución hipotecaria, obligaciones en moneda extranjera
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085493
+- **Caratula:** Bustamante, Oscar Alfredo y otros c/ Martín, Diego y otra s/ ejecución hipotecaria
+- **Fecha:** 2024-10-17
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** ejecución hipotecaria, obligaciones en moneda extranjera
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3945-800isoiramus
+
+Frente a una ejecución de hipoteca que se pactó en dólares estadounidenses billetes, si a dicho monto se aplica el equivalente en pesos según cotización del dólar oficial, tal situación pone en evidencia una alteración de la ecuación inicial de las...
+
+---
+
+## Ejecución hipotecaria, obligaciones en moneda extranjera, intereses moratorios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085492
+- **Caratula:** Bustamante, Oscar Alfredo y otros c/ Martín, Diego y otra s/ ejecución hipotecaria
+- **Fecha:** 2024-10-17
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** ejecución hipotecaria, obligaciones en moneda extranjera, intereses moratorios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2945-800isoiramus
+
+Frente a una ejecución de hipoteca cuyo cumplimiento se pactó en dólares estadounidenses billetes, es de remarcar que los acreedores tienen una expectativa, totalmente lícita, de percibir su crédito de manera íntegra. Obligarlos a recibir el...
+
+---
+
+## Ejecución hipotecaria, obligaciones en moneda extranjera
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085490
+- **Caratula:** Bustamante, Oscar Alfredo y otros c/ Martín, Diego y otra s/ ejecución hipotecaria
+- **Fecha:** 2024-10-17
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** ejecución hipotecaria, obligaciones en moneda extranjera
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0945-800isoiramus
+
+En la discusión sobre la forma de cumplimiento de un pacto en dólares estadounidenses billetes -en el caso, ejecución de hipoteca pactada en aquélla moneda-, es necesario advertir que los arts. 765 y 766 del CCC fueron modificadas por los arts. 250...
+
+---
+
+## Astreintes, notificación, cuota alimentaria
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085472
+- **Caratula:** Z., A. V. c/ M., A. R. S. s/ medida cautelar alimentos provisorios (N° 12450) s/ recurso de queja
+- **Fecha:** 2024-10-17
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** astreintes, notificación, cuota alimentaria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2745-800isoiramus
+
+La jurisdicción familiar tiene la obligación de derribar las barreras que obstaculicen o frustren la continuidad del trámite, utilizando los recursos que el propio sistema legal ha establecido en tutela de los derechos de personas estructuralmente...
 
 ---
 
@@ -13187,86 +13283,6 @@ Cuando quien demanda por división de condominio se ve obligado a recurrir a la 
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085493
-- **Caratula:** Bustamante, Oscar Alfredo y otros c/ Martín, Diego y otra s/ ejecución hipotecaria
-- **Fecha:** 2024-10-17
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** ejecución hipotecaria, obligaciones en moneda extranjera
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3945-800isoiramus
-
-Frente a una ejecución de hipoteca que se pactó en dólares estadounidenses billetes, si a dicho monto se aplica el equivalente en pesos según cotización del dólar oficial, tal situación pone en evidencia una alteración de la ecuación inicial de las...
-
----
-
-## Accidente de tránsito, costas al vencido
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085509
-- **Caratula:** Nieva, Leonardo Sebastián y otro c/ Moreno, María Belén y otros s/ ordinario daños y perjuicios (vinc. 9333)
-- **Fecha:** 2024-10-17
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** accidente de tránsito, costas al vencido
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9055-800isoiramus
-
-El tercero damnificado de un accidente de tránsito en el que han intervenido dos o más vehículos, no tiene que averiguar la mecánica del hecho, pudiendo dirigir su demanda contra quienes considere responsables. En tales condiciones, las costas deben...
-
----
-
-## Ejecución hipotecaria, obligaciones en moneda extranjera
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085490
-- **Caratula:** Bustamante, Oscar Alfredo y otros c/ Martín, Diego y otra s/ ejecución hipotecaria
-- **Fecha:** 2024-10-17
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** ejecución hipotecaria, obligaciones en moneda extranjera
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0945-800isoiramus
-
-En la discusión sobre la forma de cumplimiento de un pacto en dólares estadounidenses billetes -en el caso, ejecución de hipoteca pactada en aquélla moneda-, es necesario advertir que los arts. 765 y 766 del CCC fueron modificadas por los arts. 250...
-
----
-
-## División en especie, división de condominio
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085517
-- **Caratula:** Alazard, Marta Silvia Raquel y otros c/ Alazard, Federico Francisco y otro s/ división de condominio
-- **Fecha:** 2024-10-17
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** división en especie, división de condominio
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7155-800isoiramus
-
-La división en especie es el principio y la opción que debe preferirse si es posible y no antieconómica, pero su imposibilidad surge de un informe de catastro municipal, organismo que en definitiva vela por la correcta aplicación de la legislación...
-
----
-
-## Astreintes, notificación, cuota alimentaria
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085472
-- **Caratula:** Z., A. V. c/ M., A. R. S. s/ medida cautelar alimentos provisorios (N° 12450) s/ recurso de queja
-- **Fecha:** 2024-10-17
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** astreintes, notificación, cuota alimentaria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2745-800isoiramus
-
-La jurisdicción familiar tiene la obligación de derribar las barreras que obstaculicen o frustren la continuidad del trámite, utilizando los recursos que el propio sistema legal ha establecido en tutela de los derechos de personas estructuralmente...
-
----
-
-## Ejecución hipotecaria, obligaciones en moneda extranjera
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0085491
 - **Caratula:** Bustamante, Oscar Alfredo y otros c/ Martín, Diego y otra s/ ejecución hipotecaria
 - **Fecha:** 2024-10-17
@@ -13276,102 +13292,6 @@ La jurisdicción familiar tiene la obligación de derribar las barreras que obst
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1945-800isoiramus
 
 Si bajo el principio de autonomía de la voluntad se pactó el cumplimiento de una obligación en dólares estadounidenses billetes conforme a la práctica del mercado inmobiliario -en el caso, ejecución de hipoteca pactada en aquélla moneda- cuando ya...
-
----
-
-## Ejecución hipotecaria, obligaciones en moneda extranjera, intereses moratorios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085492
-- **Caratula:** Bustamante, Oscar Alfredo y otros c/ Martín, Diego y otra s/ ejecución hipotecaria
-- **Fecha:** 2024-10-17
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** ejecución hipotecaria, obligaciones en moneda extranjera, intereses moratorios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2945-800isoiramus
-
-Frente a una ejecución de hipoteca cuyo cumplimiento se pactó en dólares estadounidenses billetes, es de remarcar que los acreedores tienen una expectativa, totalmente lícita, de percibir su crédito de manera íntegra. Obligarlos a recibir el...
-
----
-
-## Regulación de honorarios, depreciación monetaria
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085520
-- **Caratula:** Gualeguay Cereales S.A. c/ Ten S.R.L. s/ ejecutivo
-- **Fecha:** 2024-10-15
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** regulación de honorarios, depreciación monetaria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0255-800isoiramus
-
-La inflación y la depreciación del valor del dinero es una realidad de público y notorio en este país, y no podría serlo de otro modo con una inflación interanual del 236,7% para agosto de 2024, según el IPC en datos de septiembre suministrados por...
-
----
-
-## Honorarios, control de razonabilidad
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085525
-- **Caratula:** Gualeguay Cereales S.A. c/ Ten S.R.L. s/ ejecutivo
-- **Fecha:** 2024-10-15
-- **Provincia:** Entre Ríos
-- **Materia:** ADMINISTRATIVO-PROCESAL
-- **Descriptores:** honorarios, control de razonabilidad
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5255-800isoiramus
-
-El art. 4 de la Ley N° 25.561, que sustituyó el art. 7 de la Ley N° 23.928, no supera el control de razonabilidad de ley, cuyo análisis exige que deba cuidarse especialmente que los preceptos mantengan coherencia con las reglas constitucionales...
-
----
-
-## Honorarios, actualización monetaria
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085523
-- **Caratula:** Gualeguay Cereales S.A. c/ Ten S.R.L. s/ ejecutivo
-- **Fecha:** 2024-10-15
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** honorarios, actualización monetaria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3255-800isoiramus
-
-Las relaciones jurídicas no son ajenas a los severos trastornos ocasionados por el constante proceso inflacionario, lo que sin dudas repercute en la adecuada composición y realización de los derechos afectados. De seguir imperando el esquema que...
-
----
-
-## Honorarios, actualización monetaria
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085524
-- **Caratula:** Gualeguay Cereales S.A. c/ Ten S.R.L. s/ ejecutivo
-- **Fecha:** 2024-10-15
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** honorarios, actualización monetaria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4255-800isoiramus
-
-A raíz del constante proceso inflacionario sufrido por nuestro país, resulta necesario volver a un régimen de actualización a través de la corrección de los importes dinerarios bajo la aplicación de índices o fórmulas que reflejen adecuadamente el...
-
----
-
-## Honorarios, intereses moratorios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085521
-- **Caratula:** Gualeguay Cereales S.A. c/ Ten S.R.L. s/ ejecutivo
-- **Fecha:** 2024-10-15
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** honorarios, intereses moratorios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1255-800isoiramus
-
-En la liquidación de los honorarios regulados, para establecer una equitativa actualización del crédito no corresponde aplicar intereses TABN desde la mora sino la inflación acumulada según IPC del INDEC. A su vez, corroborada la mora del obligado...
 
 ---
 
@@ -13391,6 +13311,22 @@ Por distintos motivos, ciertas normas, consideradas legítimas en su origen, pue
 
 ---
 
+## Honorarios, intereses moratorios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085521
+- **Caratula:** Gualeguay Cereales S.A. c/ Ten S.R.L. s/ ejecutivo
+- **Fecha:** 2024-10-15
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** honorarios, intereses moratorios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1255-800isoiramus
+
+En la liquidación de los honorarios regulados, para establecer una equitativa actualización del crédito no corresponde aplicar intereses TABN desde la mora sino la inflación acumulada según IPC del INDEC. A su vez, corroborada la mora del obligado...
+
+---
+
 ## Regulación de honorarios, intereses moratorios
 
 - **Tipo:** Jurisprudencia
@@ -13407,35 +13343,67 @@ A raíz de la inflación acumulada informada en base al IPC del INDEC, si a la l
 
 ---
 
-## Vivienda única, menores
+## Honorarios, actualización monetaria
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085482
-- **Caratula:** F., A. N. c/ E., I. A. s/ compensación económica (y atribución de vivienda)
-- **Fecha:** 2024-10-09
+- **Numero:** I0085524
+- **Caratula:** Gualeguay Cereales S.A. c/ Ten S.R.L. s/ ejecutivo
+- **Fecha:** 2024-10-15
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** vivienda única, menores
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2845-800isoiramus
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** honorarios, actualización monetaria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4255-800isoiramus
 
-La atribución de la vivienda familiar es una tutela limitada en el tiempo por imposición normativa, que la jurisprudencia ha morigerado en algunos supuestos especiales y a modo de excepción, tal el caso en que existan hijos menores de edad o con...
+A raíz del constante proceso inflacionario sufrido por nuestro país, resulta necesario volver a un régimen de actualización a través de la corrección de los importes dinerarios bajo la aplicación de índices o fórmulas que reflejen adecuadamente el...
 
 ---
 
-## Vivienda única, derecho de propiedad
+## Regulación de honorarios, depreciación monetaria
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085481
-- **Caratula:** F., A. N. c/ E., I. A. s/ compensación económica (y atribución de vivienda)
-- **Fecha:** 2024-10-09
+- **Numero:** I0085520
+- **Caratula:** Gualeguay Cereales S.A. c/ Ten S.R.L. s/ ejecutivo
+- **Fecha:** 2024-10-15
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** vivienda única, derecho de propiedad
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1845-800isoiramus
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** regulación de honorarios, depreciación monetaria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0255-800isoiramus
 
-La atribución de la vivienda familiar es una restricción al derecho de propiedad por una razón de mayor peso: el principio de solidaridad familiar. Se trata de una afectación a soportar por el cónyuge o miembro de la unión convivencial a quien no le...
+La inflación y la depreciación del valor del dinero es una realidad de público y notorio en este país, y no podría serlo de otro modo con una inflación interanual del 236,7% para agosto de 2024, según el IPC en datos de septiembre suministrados por...
+
+---
+
+## Honorarios, actualización monetaria
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085523
+- **Caratula:** Gualeguay Cereales S.A. c/ Ten S.R.L. s/ ejecutivo
+- **Fecha:** 2024-10-15
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** honorarios, actualización monetaria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3255-800isoiramus
+
+Las relaciones jurídicas no son ajenas a los severos trastornos ocasionados por el constante proceso inflacionario, lo que sin dudas repercute en la adecuada composición y realización de los derechos afectados. De seguir imperando el esquema que...
+
+---
+
+## Honorarios, control de razonabilidad
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085525
+- **Caratula:** Gualeguay Cereales S.A. c/ Ten S.R.L. s/ ejecutivo
+- **Fecha:** 2024-10-15
+- **Provincia:** Entre Ríos
+- **Materia:** ADMINISTRATIVO-PROCESAL
+- **Descriptores:** honorarios, control de razonabilidad
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5255-800isoiramus
+
+El art. 4 de la Ley N° 25.561, que sustituyó el art. 7 de la Ley N° 23.928, no supera el control de razonabilidad de ley, cuyo análisis exige que deba cuidarse especialmente que los preceptos mantengan coherencia con las reglas constitucionales...
 
 ---
 
@@ -13471,6 +13439,38 @@ Frente a la articulación de un incidente dentro del marco de las actuaciones pr
 
 ---
 
+## Vivienda única, derecho de propiedad
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085481
+- **Caratula:** F., A. N. c/ E., I. A. s/ compensación económica (y atribución de vivienda)
+- **Fecha:** 2024-10-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** vivienda única, derecho de propiedad
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1845-800isoiramus
+
+La atribución de la vivienda familiar es una restricción al derecho de propiedad por una razón de mayor peso: el principio de solidaridad familiar. Se trata de una afectación a soportar por el cónyuge o miembro de la unión convivencial a quien no le...
+
+---
+
+## Vivienda única, menores
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085482
+- **Caratula:** F., A. N. c/ E., I. A. s/ compensación económica (y atribución de vivienda)
+- **Fecha:** 2024-10-09
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** vivienda única, menores
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2845-800isoiramus
+
+La atribución de la vivienda familiar es una tutela limitada en el tiempo por imposición normativa, que la jurisprudencia ha morigerado en algunos supuestos especiales y a modo de excepción, tal el caso en que existan hijos menores de edad o con...
+
+---
+
 ## Alimentos, modificación de cuota alimentaria, cesación de cuota alimentaria
 
 - **Tipo:** Jurisprudencia
@@ -13484,6 +13484,22 @@ Frente a la articulación de un incidente dentro del marco de las actuaciones pr
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7845-800isoiramus
 
 En el proceso de alimentos, así como en la instancia incidental de aumento o disminución de la cuota asignada, las costas son a cargo de la parte alimentante salvo los supuestos enunciados por el art. 138 LPF (no en forma total, sino parcial) o...
+
+---
+
+## Daños y perjuicios, monto del juicio, depreciación monetaria
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085501
+- **Caratula:** Callero, Osvaldo Alberto y otros c/ Rodríguez, Elsa Carmen y otra s/ ordinario daños y perjuicios
+- **Fecha:** 2024-10-03
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** daños y perjuicios, monto de la condena, depreciación monetaria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1055-800isoiramus
+
+Cuando se condena por un monto superior al originalmente peticionado, a raíz de que en el intervalo se ha despreciado la moneda y con el objetivo de preservar el poder adquisitivo de la suma resarcitoria, no se produce una infracción al principio de...
 
 ---
 
@@ -13503,22 +13519,6 @@ Aun cuando la previa intimación extrajudicial no es un requisito o presupuesto 
 
 ---
 
-## Daños y perjuicios, indemnización, intereses, depreciación monetaria
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085502
-- **Caratula:** Callero, Osvaldo Alberto y otros c/ Rodríguez, Elsa Carmen y otra s/ ordinario daños y perjuicios
-- **Fecha:** 2024-10-03
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** daños y perjuicios, indemnización, intereses, depreciación monetaria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2055-800isoiramus
-
-Si a la suma reconocida por una indemnización se aplican intereses según TABNA desde la fecha del hecho y hasta su efectivo pago, el cálculo muestra que los importes nominales no representan la ideación del daño expuesta en la demanda, por efecto de...
-
----
-
 ## Daños y perjuicios, indemnización, depreciación monetaria, intereses compensatorios
 
 - **Tipo:** Jurisprudencia
@@ -13532,22 +13532,6 @@ Si a la suma reconocida por una indemnización se aplican intereses según TABNA
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3055-800isoiramus
 
 A raíz de inflación y la depreciación del valor del dinero habida, debe contemplarse el reclamo indemnizatorio introducido en la demanda pero a valores actuales según el índice de inflación reconocido por el IPC que informa el INDEC a la fecha del...
-
----
-
-## Confirmación de sentencia, seguros, cobertura
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085498
-- **Caratula:** Ricalde, Carmen Cristina y otra c/ Morales, Claudio Marcelo s/ ordinario daños y perjuicios
-- **Fecha:** 2024-10-03
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** confirmación de sentencia, seguros, cobertura
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8945-800isoiramus
-
-La adecuación del límite de cobertura oportunamente contratado a los montos dispuestos por la Superintendencia de Seguros de la Nación a la fecha de efectivo pago, resulta coincidente con el criterio sostenido por la Sala CyC del STJER en la causa...
 
 ---
 
@@ -13567,19 +13551,35 @@ La Ley provincial N° 8554 que faculta a la Caja de previsión social para médi
 
 ---
 
-## Daños y perjuicios, monto del juicio, depreciación monetaria
+## Daños y perjuicios, indemnización, intereses, depreciación monetaria
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085501
+- **Numero:** I0085502
 - **Caratula:** Callero, Osvaldo Alberto y otros c/ Rodríguez, Elsa Carmen y otra s/ ordinario daños y perjuicios
 - **Fecha:** 2024-10-03
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** daños y perjuicios, monto de la condena, depreciación monetaria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1055-800isoiramus
+- **Descriptores:** daños y perjuicios, indemnización, intereses, depreciación monetaria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2055-800isoiramus
 
-Cuando se condena por un monto superior al originalmente peticionado, a raíz de que en el intervalo se ha despreciado la moneda y con el objetivo de preservar el poder adquisitivo de la suma resarcitoria, no se produce una infracción al principio de...
+Si a la suma reconocida por una indemnización se aplican intereses según TABNA desde la fecha del hecho y hasta su efectivo pago, el cálculo muestra que los importes nominales no representan la ideación del daño expuesta en la demanda, por efecto de...
+
+---
+
+## Confirmación de sentencia, seguros, cobertura
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085498
+- **Caratula:** Ricalde, Carmen Cristina y otra c/ Morales, Claudio Marcelo s/ ordinario daños y perjuicios
+- **Fecha:** 2024-10-03
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** confirmación de sentencia, seguros, cobertura
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8945-800isoiramus
+
+La adecuación del límite de cobertura oportunamente contratado a los montos dispuestos por la Superintendencia de Seguros de la Nación a la fecha de efectivo pago, resulta coincidente con el criterio sostenido por la Sala CyC del STJER en la causa...
 
 ---
 
@@ -13603,22 +13603,6 @@ En la acción de colación que a la par motivó una reconvención, a los fines d
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085526
-- **Caratula:** Baggio, Rufino Pablo c/ Baggio, Juan Alejandro s/ ordinario acción de colación
-- **Fecha:** 2024-10-02
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** colación, regulación de honorarios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6255-800isoiramus
-
-El valor de la acción de colación constituye el importe contemplado para determinar la base económica del litigio a los fines arancelarios.
-
----
-
-## Colación, regulación de honorarios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0085527
 - **Caratula:** Baggio, Rufino Pablo c/ Baggio, Juan Alejandro s/ ordinario acción de colación
 - **Fecha:** 2024-10-02
@@ -13631,35 +13615,19 @@ A los fines de la base económica de regulación, la acción de colación que a 
 
 ---
 
-## Relación de consumo, indemnización, pasaje aéreo, competencia ordinaria
+## Colación, regulación de honorarios
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085506
-- **Caratula:** Irigoytia, Julieta c/ ALMUNDO.COM SRL y otro s sumarísimo (civil) s/
-- **Fecha:** 2024-10-01
+- **Numero:** I0085526
+- **Caratula:** Baggio, Rufino Pablo c/ Baggio, Juan Alejandro s/ ordinario acción de colación
+- **Fecha:** 2024-10-02
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-COMERCIAL
-- **Descriptores:** relación de consumo, indemnización, pasaje aéreo, competencia ordinaria
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6055-800isoiramus
+- **Materia:** PROCESAL
+- **Descriptores:** colación, regulación de honorarios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6255-800isoiramus
 
-Si la pretensión consiste en una indemnización igual al precio del pasaje aéreo internacional abonado por el consumidor como consecuencia de haber ejercido un derecho de revocación, y por tratarse de una relación contractual de consumo regida por la...
-
----
-
-## Competencia ordinaria, indemnización, pasaje aéreo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085507
-- **Caratula:** Irigoytia, Julieta c/ ALMUNDO.COM SRL y otro s sumarísimo (civil) s/
-- **Fecha:** 2024-10-01
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** competencia ordinaria, indemnización, pasaje aéreo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7055-800isoiramus
-
-Cuando el contrato tiene un punto de contacto internacional -en el caso reclamo de una indemnización igual al precio del pasaje aéreo internacional abonado-, el consumidor puede elegir entre interponer la demanda ante los jueces del lugar de...
+El valor de la acción de colación constituye el importe contemplado para determinar la base económica del litigio a los fines arancelarios.
 
 ---
 
@@ -13679,6 +13647,54 @@ Frente al reclamo de una indemnización igual al precio del pasaje aéreo intern
 
 ---
 
+## Competencia ordinaria, indemnización, pasaje aéreo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085507
+- **Caratula:** Irigoytia, Julieta c/ ALMUNDO.COM SRL y otro s sumarísimo (civil) s/
+- **Fecha:** 2024-10-01
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** competencia ordinaria, indemnización, pasaje aéreo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7055-800isoiramus
+
+Cuando el contrato tiene un punto de contacto internacional -en el caso reclamo de una indemnización igual al precio del pasaje aéreo internacional abonado-, el consumidor puede elegir entre interponer la demanda ante los jueces del lugar de...
+
+---
+
+## Relación de consumo, indemnización, pasaje aéreo, competencia ordinaria
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085506
+- **Caratula:** Irigoytia, Julieta c/ ALMUNDO.COM SRL y otro s sumarísimo (civil) s/
+- **Fecha:** 2024-10-01
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-COMERCIAL
+- **Descriptores:** relación de consumo, indemnización, pasaje aéreo, competencia ordinaria
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6055-800isoiramus
+
+Si la pretensión consiste en una indemnización igual al precio del pasaje aéreo internacional abonado por el consumidor como consecuencia de haber ejercido un derecho de revocación, y por tratarse de una relación contractual de consumo regida por la...
+
+---
+
+## Derecho laboral, legitimación activa, muerte del trabajador, enfermedad profesional
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085454
+- **Caratula:** Migueles, Juan Daniel c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL
+- **Descriptores:** Derecho laboral, legitimación activa, muerte del trabajador, enfermedad profesional
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4545-800isoiramus
+
+La exclusión que hace el sistema de la ley de riesgos del trabajo ante la presencia de otros legitimados de grado anterior, no inhabilita a los actores -padres del trabajador fallecido-, para peticionar tal como lo efectuaron en juicio, las...
+
+---
+
 ## Vivienda única, canon locativo
 
 - **Tipo:** Jurisprudencia
@@ -13692,22 +13708,6 @@ Frente al reclamo de una indemnización igual al precio del pasaje aéreo intern
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4845-800isoiramus
 
 En el uso o atribución provisoria de la vivienda familiar, la fijación del valor de la renta compensatoria no depende necesariamente del valor locativo de mercado sino de las circunstancias de hecho de cada supuesto, donde corresponde evaluar la...
-
----
-
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085410
-- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0145-800isoiramus
-
-Analizó el STJER que, resguardado por la norma el valor real de la indemnización a través del mecanismo implementado para la actualización del ingreso base mensual -aplicación del decreto 669/19-, se debe atender al perjuicio ocasionado por el...
 
 ---
 
@@ -13727,6 +13727,54 @@ La acción entablada en los presentes autos encuentra sustento en la vía civil 
 
 ---
 
+## Accidentes de trabajo, Derecho laboral, incapacidad, prueba, aplicación de la ley
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085398
+- **Caratula:** Abreu, Lucas Mateo c/ Asociart Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-CIVIL-PROCESAL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, incapacidad, prueba, aplicación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8935-800isoiramus
+
+Si se intenta una acción con basamento en la LRT, es de aplicación la normativa que rige dicho sistema -dec. 49/14-, el cual no contempla como incapacitante y por ende indemnizable, a una cicatriz en un pie o tobillo. El accionante interpuso la...
+
+---
+
+## Derecho laboral, apreciación de la prueba, pericia médica, accidentes de trabajo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085411
+- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL
+- **Descriptores:** Derecho laboral, apreciación de la prueba, pericia médica, accidentes de trabajo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1145-800isoiramus
+
+Esta Sala, en general -si bien ésto no es absoluto-, le ha otorgado preponderancia a la pericia judicial sobre las demás existentes en la litis -en el siguiente orden de primacía: por sobre el dictamen de comisión médica, la pericia del perito...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085409
+- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9045-800isoiramus
+
+Relativo a la aplicación de intereses compensatorios (12% anual), por el tiempo transcurrido desde el evento dañoso hasta la finalización del proceso, ello corresponde porque el actor se vio privado de su crédito, lo contrario permitiría un...
+
+---
+
 ## Vivienda única, canon locativo
 
 - **Tipo:** Jurisprudencia
@@ -13743,19 +13791,115 @@ En el uso o atribución provisoria de la vivienda familiar, la fijación del val
 
 ---
 
-## Vivienda única, canon locativo
+## Accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085486
-- **Caratula:** B., H. D. C. C- A., A. L. c/ s/ divorcio, Expte. N° 10714.- s/ incidente de fijación de canon locativo
+- **Numero:** I0085405
+- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
 - **Fecha:** 2024-09-30
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** vivienda única, canon locativo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6845-800isoiramus
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5045-800isoiramus
 
-En el uso o atribución provisoria de la vivienda familiar, quien alegue la imposibilidad de afrontar el pago del canon pretendido debe acreditar tal circunstancia; mientras que contando con asistencia profesional, las consecuencia que ello apareja...
+En el caso, la contingencia sufrida por el actor, no se ha tratado de un gran trauma, y ni se aproxima a ello, ya que ni siquiera necesitó de una intervención quirúrgica, y además recuerdo que estamos ante una persona que se cayó de su propia moto,...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085406
+- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6045-800isoiramus
+
+Tal como lo señala concretamente el Baremo de ley (Tabla de evaluación de incapacidades laborales), en estos casos, donde se expresa por parte del perito actuante que el actor presenta "reacciones vivenciales anormales neuróticas (neurosis), "hay...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085408
+- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8045-800isoiramus
+
+La Sala del Trabajo del STJER en doctrina que resulta de aplicación obligatoria (art. 284 y 285 del CPCC), es quien estableció que el análisis de la validez de la norma debía efectuarse, para cada caso concreto evaluando si la misma resultaba...
+
+---
+
+## Derecho laboral, recurso de apelación (procesal), facultades de la alzada, accidentes de trabajo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085401
+- **Caratula:** Abreu, Lucas Mateo c/ Asociart Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL
+- **Descriptores:** Derecho laboral, recurso de apelación (procesal), facultades de la alzada, accidentes de trabajo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1045-800isoiramus
+
+La competencia funcional del tribunal de alzada en cuanto órgano revisor, está sujeta a una doble limitación en orden a su necesaria congruencia, pues: a) por un lado, sólo puede examinar el foco litigioso planteado en primera instancia, y que no es...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085402
+- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2045-800isoiramus
+
+El daño psíquico es una entidad nosológica de origen mixto: psicológico y jurídico; que se aplica en los fueros Civil, Comercial y Laboral. En el fuero Penal, el daño psíquico es funcionalmente asimilable a las Lesiones Graves, en el sentido de...
+
+---
+
+## Derecho laboral, legitimación activa, muerte del trabajador, enfermedad profesional
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085455
+- **Caratula:** Migueles, Juan Daniel c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL
+- **Descriptores:** Derecho laboral, legitimación activa, muerte del trabajador, enfermedad profesional
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5545-800isoiramus
+
+No puede invocar la ART una cuestión extraña o no previsible en el caso, cuando la enfermedad que nos ocupa -hantavirus- fue incorporada como enfermedad profesional dentro de la misma Ley de Riesgos del Trabajo, a través del decreto 1167/2003, que...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085410
+- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0145-800isoiramus
+
+Analizó el STJER que, resguardado por la norma el valor real de la indemnización a través del mecanismo implementado para la actualización del ingreso base mensual -aplicación del decreto 669/19-, se debe atender al perjuicio ocasionado por el...
 
 ---
 
@@ -13772,6 +13916,38 @@ En el uso o atribución provisoria de la vivienda familiar, quien alegue la impo
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4045-800isoiramus
 
 Cuando se utiliza un criterio 'amplio' para establecer el Daño Psíquico tienden a incluirse en esta nosografía cuestiones tan imprecisas y difusas como la 'aptitud para el goce', el 'disconfort', una 'disminución del hedonismo', un tenue 'incremento...
+
+---
+
+## Derecho laboral, legitimación activa, muerte del trabajador, enfermedad profesional
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085456
+- **Caratula:** Migueles, Juan Daniel c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL
+- **Descriptores:** Derecho laboral, legitimación activa, muerte del trabajador, enfermedad profesional
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6545-800isoiramus
+
+Al accionante de autos no se lo capacitó en estas cuestiones, (solo al resto del personal una vez este fallecido), y por ende se lo privó de tener una mínima chance de evitar el daño, por lo que la ART es responsable dentro del ámbito civil. El...
+
+---
+
+## Vivienda única, canon locativo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085483
+- **Caratula:** B., H. D. C. C- A., A. L. c/ s/ divorcio, Expte. N° 10714.- s/ incidente de fijación de canon locativo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** vivienda única, canon locativo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3845-800isoiramus
+
+Quien no goza del uso o atribución provisoria de la vivienda familiar está habilitado legalmente para solicitar una renta compensatoria por esa atribución. Conforme la redacción del art. 444 CCC, el juez puede incluso denegar la renta, de acuerdo...
 
 ---
 
@@ -13795,63 +13971,15 @@ El cumplimiento de la "carga de explicitación", que pesa tanto sobre el actor c
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085483
+- **Numero:** I0085486
 - **Caratula:** B., H. D. C. C- A., A. L. c/ s/ divorcio, Expte. N° 10714.- s/ incidente de fijación de canon locativo
 - **Fecha:** 2024-09-30
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
 - **Descriptores:** vivienda única, canon locativo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3845-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6845-800isoiramus
 
-Quien no goza del uso o atribución provisoria de la vivienda familiar está habilitado legalmente para solicitar una renta compensatoria por esa atribución. Conforme la redacción del art. 444 CCC, el juez puede incluso denegar la renta, de acuerdo...
-
----
-
-## Accidentes de trabajo, Derecho laboral, incapacidad, prueba, aplicación de la ley
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085399
-- **Caratula:** Abreu, Lucas Mateo c/ Asociart Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-CIVIL-PROCESAL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, incapacidad, prueba, aplicación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9935-800isoiramus
-
-La intención del legislador en lo que concierne a las incapacidades laborales, fue sobre todo indemnizar o reparar las limitaciones funcionales de los distintos órganos, miembros o segmentos corporales del trabajador siniestrado, excluyendo en...
-
----
-
-## Derecho laboral, recurso de apelación (procesal), facultades de la alzada, accidentes de trabajo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085401
-- **Caratula:** Abreu, Lucas Mateo c/ Asociart Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL
-- **Descriptores:** Derecho laboral, recurso de apelación (procesal), facultades de la alzada, accidentes de trabajo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1045-800isoiramus
-
-La competencia funcional del tribunal de alzada en cuanto órgano revisor, está sujeta a una doble limitación en orden a su necesaria congruencia, pues: a) por un lado, sólo puede examinar el foco litigioso planteado en primera instancia, y que no es...
-
----
-
-## Derecho laboral, legitimación activa, muerte del trabajador, enfermedad profesional
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085454
-- **Caratula:** Migueles, Juan Daniel c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL
-- **Descriptores:** Derecho laboral, legitimación activa, muerte del trabajador, enfermedad profesional
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4545-800isoiramus
-
-La exclusión que hace el sistema de la ley de riesgos del trabajo ante la presencia de otros legitimados de grado anterior, no inhabilita a los actores -padres del trabajador fallecido-, para peticionar tal como lo efectuaron en juicio, las...
+En el uso o atribución provisoria de la vivienda familiar, quien alegue la imposibilidad de afrontar el pago del canon pretendido debe acreditar tal circunstancia; mientras que contando con asistencia profesional, las consecuencia que ello apareja...
 
 ---
 
@@ -13868,6 +13996,22 @@ La exclusión que hace el sistema de la ley de riesgos del trabajo ante la prese
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7045-800isoiramus
 
 Si bien la pericia psiquiátrica tiene autonomía por sí misma, debo decir que en estos casos donde las conclusiones a las que se arriban se basan en manifestaciones que el accionante le realiza a la profesional, y quien a partir de ellas y tomando a...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, incapacidad, prueba, aplicación de la ley
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085400
+- **Caratula:** Abreu, Lucas Mateo c/ Asociart Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-CIVIL-PROCESAL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, incapacidad, prueba, aplicación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0045-800isoiramus
+
+El baremo previsto para una acción sistémica -hoy regulado en el decreto 49/14-, es obligatorio. Es que, el Baremo no es una mera "tabla indicativa", sino una herramienta obligatoria para garantizar el trato igualitario de los siniestros laborales,...
 
 ---
 
@@ -13903,182 +14047,6 @@ La carga de explicitación respecto de posibles enfermedades o accidentes que el
 
 ---
 
-## Accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085403
-- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3045-800isoiramus
-
-La enfermedad psíquica que el perito diagnostique debe dañar de manera perdurable una o varias de las siguientes funciones del sujeto: incapacidad para desempeñar sus tareas habituales, incapacidad para acceder al trabajo, incapacidad para ganar...
-
----
-
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085408
-- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8045-800isoiramus
-
-La Sala del Trabajo del STJER en doctrina que resulta de aplicación obligatoria (art. 284 y 285 del CPCC), es quien estableció que el análisis de la validez de la norma debía efectuarse, para cada caso concreto evaluando si la misma resultaba...
-
----
-
-## Accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085406
-- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6045-800isoiramus
-
-Tal como lo señala concretamente el Baremo de ley (Tabla de evaluación de incapacidades laborales), en estos casos, donde se expresa por parte del perito actuante que el actor presenta "reacciones vivenciales anormales neuróticas (neurosis), "hay...
-
----
-
-## Derecho laboral, apreciación de la prueba, pericia médica, accidentes de trabajo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085411
-- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL
-- **Descriptores:** Derecho laboral, apreciación de la prueba, pericia médica, accidentes de trabajo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1145-800isoiramus
-
-Esta Sala, en general -si bien ésto no es absoluto-, le ha otorgado preponderancia a la pericia judicial sobre las demás existentes en la litis -en el siguiente orden de primacía: por sobre el dictamen de comisión médica, la pericia del perito...
-
----
-
-## Derecho laboral, legitimación activa, muerte del trabajador, enfermedad profesional
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085455
-- **Caratula:** Migueles, Juan Daniel c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL
-- **Descriptores:** Derecho laboral, legitimación activa, muerte del trabajador, enfermedad profesional
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5545-800isoiramus
-
-No puede invocar la ART una cuestión extraña o no previsible en el caso, cuando la enfermedad que nos ocupa -hantavirus- fue incorporada como enfermedad profesional dentro de la misma Ley de Riesgos del Trabajo, a través del decreto 1167/2003, que...
-
----
-
-## Derecho laboral, legitimación activa, muerte del trabajador, enfermedad profesional
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085456
-- **Caratula:** Migueles, Juan Daniel c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL
-- **Descriptores:** Derecho laboral, legitimación activa, muerte del trabajador, enfermedad profesional
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6545-800isoiramus
-
-Al accionante de autos no se lo capacitó en estas cuestiones, (solo al resto del personal una vez este fallecido), y por ende se lo privó de tener una mínima chance de evitar el daño, por lo que la ART es responsable dentro del ámbito civil. El...
-
----
-
-## Accidentes de trabajo, Derecho laboral, incapacidad, prueba, aplicación de la ley
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085400
-- **Caratula:** Abreu, Lucas Mateo c/ Asociart Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-CIVIL-PROCESAL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, incapacidad, prueba, aplicación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0045-800isoiramus
-
-El baremo previsto para una acción sistémica -hoy regulado en el decreto 49/14-, es obligatorio. Es que, el Baremo no es una mera "tabla indicativa", sino una herramienta obligatoria para garantizar el trato igualitario de los siniestros laborales,...
-
----
-
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085409
-- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9045-800isoiramus
-
-Relativo a la aplicación de intereses compensatorios (12% anual), por el tiempo transcurrido desde el evento dañoso hasta la finalización del proceso, ello corresponde porque el actor se vio privado de su crédito, lo contrario permitiría un...
-
----
-
-## Accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085402
-- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2045-800isoiramus
-
-El daño psíquico es una entidad nosológica de origen mixto: psicológico y jurídico; que se aplica en los fueros Civil, Comercial y Laboral. En el fuero Penal, el daño psíquico es funcionalmente asimilable a las Lesiones Graves, en el sentido de...
-
----
-
-## Accidentes de trabajo, Derecho laboral, incapacidad, prueba, aplicación de la ley
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085398
-- **Caratula:** Abreu, Lucas Mateo c/ Asociart Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-CIVIL-PROCESAL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, incapacidad, prueba, aplicación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8935-800isoiramus
-
-Si se intenta una acción con basamento en la LRT, es de aplicación la normativa que rige dicho sistema -dec. 49/14-, el cual no contempla como incapacitante y por ende indemnizable, a una cicatriz en un pie o tobillo. El accionante interpuso la...
-
----
-
-## Accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085405
-- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-30
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5045-800isoiramus
-
-En el caso, la contingencia sufrida por el actor, no se ha tratado de un gran trauma, y ni se aproxima a ello, ya que ni siquiera necesitó de una intervención quirúrgica, y además recuerdo que estamos ante una persona que se cayó de su propia moto,...
-
----
-
 ## Riesgos del trabajo, prestaciones sistémicas, accidentes de trabajo, asistencia médica
 
 - **Tipo:** Jurisprudencia
@@ -14111,6 +14079,38 @@ En relación de las conclusiones de la pericia médica es pacífico el criterio 
 
 ---
 
+## Accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085403
+- **Caratula:** Capurro, Marcelo Daniel c/ Experta Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, prueba pericial, daño psíquico
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3045-800isoiramus
+
+La enfermedad psíquica que el perito diagnostique debe dañar de manera perdurable una o varias de las siguientes funciones del sujeto: incapacidad para desempeñar sus tareas habituales, incapacidad para acceder al trabajo, incapacidad para ganar...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, incapacidad, prueba, aplicación de la ley
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085399
+- **Caratula:** Abreu, Lucas Mateo c/ Asociart Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-30
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-CIVIL-PROCESAL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, incapacidad, prueba, aplicación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9935-800isoiramus
+
+La intención del legislador en lo que concierne a las incapacidades laborales, fue sobre todo indemnizar o reparar las limitaciones funcionales de los distintos órganos, miembros o segmentos corporales del trabajador siniestrado, excluyendo en...
+
+---
+
 ## Recurso de apelación (procesal), cómputo del plazo, aplicación de la ley
 
 - **Tipo:** Jurisprudencia
@@ -14124,6 +14124,38 @@ En relación de las conclusiones de la pericia médica es pacífico el criterio 
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6345-800isoiramus
 
 La apelación de honorarios se rige por un sistema autónomo e independiente de la sentencia principal, de allí que contiene sus propios plazos -5 días art. 109 ley 7046- el cual se encuentra vencido al ser articulada la apelación recién con la...
+
+---
+
+## Derecho laboral, regla de prorrata, improcedencia del recurso, constitucionalidad, limitación de costas
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085438
+- **Caratula:** Machuca, Alejandro Marcelo c/ Experta Art. S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-28
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL
+- **Descriptores:** Derecho laboral, regla de prorrata, improcedencia del recurso, constitucionalidad, limitación de costas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8345-800isoiramus
+
+El art. 277 de la LCT en su parte pertinente y el art. 730 del C. Civil, no superan para el presente caso el test de constitucionalidad, pues violentan el principio protectorio consagrado en el art. 14 bis de la Constitución Nacional, como también...
+
+---
+
+## Derecho laboral, regla de prorrata, improcedencia del recurso, constitucionalidad, limitación de costas
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085439
+- **Caratula:** Machuca, Alejandro Marcelo c/ Experta Art. S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-28
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL
+- **Descriptores:** Derecho laboral, regla de prorrata, improcedencia del recurso, constitucionalidad, limitación de costas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9345-800isoiramus
+
+El art. 277 de la LCT en su parte pertinente y el art. 730 del C. Civil, no superan para el presente caso el test de constitucionalidad, pues violentan el principio protectorio consagrado en el art. 14 bis de la Constitución Nacional, como también...
 
 ---
 
@@ -14159,38 +14191,6 @@ En el caso, corresponde desestimar la pretensión de la recurrente del prorrateo
 
 ---
 
-## Derecho laboral, regla de prorrata, improcedencia del recurso, constitucionalidad, limitación de costas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085439
-- **Caratula:** Machuca, Alejandro Marcelo c/ Experta Art. S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-28
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL
-- **Descriptores:** Derecho laboral, regla de prorrata, improcedencia del recurso, constitucionalidad, limitación de costas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9345-800isoiramus
-
-El art. 277 de la LCT en su parte pertinente y el art. 730 del C. Civil, no superan para el presente caso el test de constitucionalidad, pues violentan el principio protectorio consagrado en el art. 14 bis de la Constitución Nacional, como también...
-
----
-
-## Derecho laboral, regla de prorrata, improcedencia del recurso, constitucionalidad, limitación de costas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085438
-- **Caratula:** Machuca, Alejandro Marcelo c/ Experta Art. S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-28
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL
-- **Descriptores:** Derecho laboral, regla de prorrata, improcedencia del recurso, constitucionalidad, limitación de costas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8345-800isoiramus
-
-El art. 277 de la LCT en su parte pertinente y el art. 730 del C. Civil, no superan para el presente caso el test de constitucionalidad, pues violentan el principio protectorio consagrado en el art. 14 bis de la Constitución Nacional, como también...
-
----
-
 ## Derecho laboral, cobro de sumas de dinero, expresión de agravios, valores criterio
 
 - **Tipo:** Jurisprudencia
@@ -14204,134 +14204,6 @@ El art. 277 de la LCT en su parte pertinente y el art. 730 del C. Civil, no supe
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4645-800isoiramus
 
 En el caso, la apelante no dedica más que unos breves párrafos a manifestar su disgusto y discrepancia con la solución dada al caso por el Juez de grado, y en esta escases brilla por su ausencia el rastro de alguna crítica razonada y concreta, como...
-
----
-
-## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085393
-- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-LABORAL-PROCESAL
-- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3935-800isoiramus
-
-El art. 1° de la Ley 27.348, en cuanto impone la instancia administrativa previa ante las C.M. como "obligatoria", resulta inconstitucional porque cercena el derecho de los trabajadores afectados por un infortunio laboral a un rápido y expedito...
-
----
-
-## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085392
-- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-LABORAL-PROCESAL
-- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2935-800isoiramus
-
-Resulta inconstitucional sustraer de la competencia de los jueces naturales para atribuir a un tribunal médico, vgr., el determinar la existencia y características de un hecho para calificarlo como accidente de trabajo (lo cual implica ponderar...
-
----
-
-## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085383
-- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-LABORAL-PROCESAL
-- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3835-800isoiramus
-
-En relación a lo procedimental, advierto que con la adhesión en cuestión -materializada a través de la ley provincial n° 10.532-, no se ha trasladado a la Nación la potestad de los jueces provinciales de conocer y decidir en relación a situaciones...
-
----
-
-## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085387
-- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-LABORAL-PROCESAL
-- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7835-800isoiramus
-
-Los trabajadores deberán cumplir el siguiente trámite: 1) Recurrir a la CM para que ésta se expida sobre la existencia de la contingencia, y/o naturaleza laboral o no de la contingencia denunciada, y a efectos de que se pronuncie sobre el porcentaje...
-
----
-
-## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085391
-- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-LABORAL-PROCESAL
-- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1935-800isoiramus
-
-El principio de "razonabilidad" es el que no supera el art. 1° de la Ley 27.348 dado que cualquier persona del pueblo, lega en materia de Derecho, puede advertir lo ridículo que resulta que un médico "juzgue". Esto se evidencia tan disparatado como...
-
----
-
-## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085384
-- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-LABORAL-PROCESAL
-- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4835-800isoiramus
-
-La revisión de lo decidido por las Comisiones Médicas queda en manos en definitiva del Poder Judicial de la Pcia. de Entre Ríos, y solo se obliga al trabajador siniestrado a que previamente transite su reclamo ante las Comisiones Médicas...
-
----
-
-## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085388
-- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-LABORAL-PROCESAL
-- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8835-800isoiramus
-
-La decisión de las leyes 27.348 y 10.532, al establecer que un conflicto de índole privada, que involucra a un sujeto doblemente hiposuficiente (un trabajador siniestrado, o que alega serlo), sea abordado por profesionales de la medicina, a quienes...
-
----
-
-## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085381
-- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-LABORAL-PROCESAL
-- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1835-800isoiramus
-
-Las Comisiones Médicas fueron creadas por ley 24.241 -art. 51-. La independencia e imparcialidad de sus miembros, se ve garantizada en principio porque los profesionales que la integran deben lógicamente contar con título médico, matrícula y ser...
 
 ---
 
@@ -14355,15 +14227,15 @@ El argumento central que invalida constitucionalmente el art. 1° de la Ley 27.3
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085385
+- **Numero:** I0085384
 - **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
 - **Fecha:** 2024-09-26
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-LABORAL-PROCESAL
 - **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5835-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4835-800isoiramus
 
-El Estado Provincial Entrerriano no está cediendo ni delegando nada, pues la decisión final a través del conocimiento amplio de la situación sigue en manos de los jueces laborales provinciales. Es que, a la luz de las disposiciones específicas de la...
+La revisión de lo decidido por las Comisiones Médicas queda en manos en definitiva del Poder Judicial de la Pcia. de Entre Ríos, y solo se obliga al trabajador siniestrado a que previamente transite su reclamo ante las Comisiones Médicas...
 
 ---
 
@@ -14371,15 +14243,15 @@ El Estado Provincial Entrerriano no está cediendo ni delegando nada, pues la de
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085382
+- **Numero:** I0085391
 - **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
 - **Fecha:** 2024-09-26
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-LABORAL-PROCESAL
 - **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2835-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1935-800isoiramus
 
-El criterio vertido por la magistrada de grado luce impecable en mi opinión a la luz de las circunstancias actuales, y concuerda con mi postura acerca de esta problemática, por lo que entiendo al igual que la misma, que debía el demandante incoar el...
+El principio de "razonabilidad" es el que no supera el art. 1° de la Ley 27.348 dado que cualquier persona del pueblo, lega en materia de Derecho, puede advertir lo ridículo que resulta que un médico "juzgue". Esto se evidencia tan disparatado como...
 
 ---
 
@@ -14387,15 +14259,31 @@ El criterio vertido por la magistrada de grado luce impecable en mi opinión a l
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085390
+- **Numero:** I0085381
 - **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
 - **Fecha:** 2024-09-26
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-LABORAL-PROCESAL
 - **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0935-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1835-800isoiramus
 
-Al disponer el art. 1 de la Ley 27.348, que la actuación de las Comisiones Médicas jurisdiccionales, creadas por el artículo 51 de la Ley N° 24.241, constituirá una instancia administrativa previa a la que el trabajador afectado por un infortunio...
+Las Comisiones Médicas fueron creadas por ley 24.241 -art. 51-. La independencia e imparcialidad de sus miembros, se ve garantizada en principio porque los profesionales que la integran deben lógicamente contar con título médico, matrícula y ser...
+
+---
+
+## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085388
+- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-LABORAL-PROCESAL
+- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8835-800isoiramus
+
+La decisión de las leyes 27.348 y 10.532, al establecer que un conflicto de índole privada, que involucra a un sujeto doblemente hiposuficiente (un trabajador siniestrado, o que alega serlo), sea abordado por profesionales de la medicina, a quienes...
 
 ---
 
@@ -14419,6 +14307,70 @@ Considero que corresponde que el juez laboral de grado se avoque al tratamiento 
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
+- **Numero:** I0085382
+- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-LABORAL-PROCESAL
+- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2835-800isoiramus
+
+El criterio vertido por la magistrada de grado luce impecable en mi opinión a la luz de las circunstancias actuales, y concuerda con mi postura acerca de esta problemática, por lo que entiendo al igual que la misma, que debía el demandante incoar el...
+
+---
+
+## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085385
+- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-LABORAL-PROCESAL
+- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5835-800isoiramus
+
+El Estado Provincial Entrerriano no está cediendo ni delegando nada, pues la decisión final a través del conocimiento amplio de la situación sigue en manos de los jueces laborales provinciales. Es que, a la luz de las disposiciones específicas de la...
+
+---
+
+## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085392
+- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-LABORAL-PROCESAL
+- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2935-800isoiramus
+
+Resulta inconstitucional sustraer de la competencia de los jueces naturales para atribuir a un tribunal médico, vgr., el determinar la existencia y características de un hecho para calificarlo como accidente de trabajo (lo cual implica ponderar...
+
+---
+
+## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085390
+- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-LABORAL-PROCESAL
+- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0935-800isoiramus
+
+Al disponer el art. 1 de la Ley 27.348, que la actuación de las Comisiones Médicas jurisdiccionales, creadas por el artículo 51 de la Ley N° 24.241, constituirá una instancia administrativa previa a la que el trabajador afectado por un infortunio...
+
+---
+
+## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
 - **Numero:** I0085386
 - **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
 - **Fecha:** 2024-09-26
@@ -14428,6 +14380,102 @@ Considero que corresponde que el juez laboral de grado se avoque al tratamiento 
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6835-800isoiramus
 
 En el marco de la distribución de competencias entre la Nación y las provincias, estas últimas conservan todo el poder no delegado (art. 121, Const. nac.), en cuyo contexto se encuentra la facultad de organización y aseguramiento de su...
+
+---
+
+## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085383
+- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-LABORAL-PROCESAL
+- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3835-800isoiramus
+
+En relación a lo procedimental, advierto que con la adhesión en cuestión -materializada a través de la ley provincial n° 10.532-, no se ha trasladado a la Nación la potestad de los jueces provinciales de conocer y decidir en relación a situaciones...
+
+---
+
+## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085393
+- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-LABORAL-PROCESAL
+- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3935-800isoiramus
+
+El art. 1° de la Ley 27.348, en cuanto impone la instancia administrativa previa ante las C.M. como "obligatoria", resulta inconstitucional porque cercena el derecho de los trabajadores afectados por un infortunio laboral a un rápido y expedito...
+
+---
+
+## Aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085387
+- **Caratula:** Provera, Silvia Cristina c/ Berkley International Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-LABORAL-PROCESAL
+- **Descriptores:** aplicación de la ley, accidentes de trabajo, comisiones médicas, enfermedad profesional, competencia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7835-800isoiramus
+
+Los trabajadores deberán cumplir el siguiente trámite: 1) Recurrir a la CM para que ésta se expida sobre la existencia de la contingencia, y/o naturaleza laboral o no de la contingencia denunciada, y a efectos de que se pronuncie sobre el porcentaje...
+
+---
+
+## Relación de consumo, asociaciones de consumidores, medicina prepaga, sociedades mutuales, cuota mensual, consentimiento informado, derechos del consumidor, contrato por escrito, aceptación expresa, prueba documental
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085066
+- **Caratula:** Asociación Protección consumidores del Mercado Común del Sur c/ Asoc. Mutual personal jerárquico de bancos oficiales nacionales s/ ordinario
+- **Fecha:** 2024-09-25
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** relación de consumo, asociaciones de consumidores, medicina prepaga, asociaciones mutuales, cuota mensual, consentimiento informado, derechos del consumidor, contrato por escrito, aceptación expresa, prueba documental
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6605-800isoiramus
+
+Si bien el vínculo jurídico existente entre la agrupación de consumidores demandante y la mutual accionada en el caso en que la primera solicita se ordene a la demandada cesar con el débito que realiza mensualmente se enmarca en una relación de...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085423
+- **Caratula:** Benitez, María Isabel c/ Instituto Autárquico Provincial del Seguro de Entre Rios Art s/ ejecución de sentencia
+- **Fecha:** 2024-09-25
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3245-800isoiramus
+
+En autos, la liquidación, debe practicarse actualizando el crédito desde que es debido hasta la fecha que adquirió firmeza la sentencia, esto es en el caso, desde la fecha en que se denegó el recurso de inaplicabilidad de Ley, interpuesto por la...
+
+---
+
+## Ley de defensa del consumidor, relación de consumo, asociaciones de consumidores, medicina prepaga, sociedades mutuales, ley de orden público, derechos y garantías constitucionales, cuota mensual, derechos del consumidor, grupos vulnerables
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085064
+- **Caratula:** Asociación Protección consumidores del Mercado Común del Sur c/ Asoc. Mutual personal jerárquico de bancos oficiales nacionales s/ ordinario
+- **Fecha:** 2024-09-25
+- **Provincia:** Entre Ríos
+- **Materia:** COMERCIAL
+- **Descriptores:** ley de defensa del consumidor, defensa del consumidor, relación de consumo, asociaciones de consumidores, medicina prepaga, asociaciones mutuales, ley de orden público, derechos y garantías constitucionales, cuota mensual, derechos del consumidor, grupos vulnerables
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4605-800isoiramus
+
+La relación entre la agrupación de consumidores demandante y la mutual accionada en el caso en que la primera solicita se ordene a la demandada cesar con el débito que realiza mensualmente, debe encuadrarse en una relación de consumo en la cual los...
 
 ---
 
@@ -14467,47 +14515,31 @@ Conforme ha sostenido la jurisprudencia sobre los cambios introducidos en la nor
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085423
-- **Caratula:** Benitez, María Isabel c/ Instituto Autárquico Provincial del Seguro de Entre Rios Art s/ ejecución de sentencia
-- **Fecha:** 2024-09-25
+- **Numero:** I0085427
+- **Caratula:** Castro, Gastón Exequiel c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ accidente de trabajo
+- **Fecha:** 2024-09-24
 - **Provincia:** Entre Ríos
 - **Materia:** LABORAL-PROCESAL-CIVIL
 - **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3245-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7245-800isoiramus
 
-En autos, la liquidación, debe practicarse actualizando el crédito desde que es debido hasta la fecha que adquirió firmeza la sentencia, esto es en el caso, desde la fecha en que se denegó el recurso de inaplicabilidad de Ley, interpuesto por la...
-
----
-
-## Relación de consumo, asociaciones de consumidores, medicina prepaga, sociedades mutuales, cuota mensual, consentimiento informado, derechos del consumidor, contrato por escrito, aceptación expresa, prueba documental
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085066
-- **Caratula:** Asociación Protección consumidores del Mercado Común del Sur c/ Asoc. Mutual personal jerárquico de bancos oficiales nacionales s/ ordinario
-- **Fecha:** 2024-09-25
-- **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** relación de consumo, asociaciones de consumidores, medicina prepaga, asociaciones mutuales, cuota mensual, consentimiento informado, derechos del consumidor, contrato por escrito, aceptación expresa, prueba documental
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6605-800isoiramus
-
-Si bien el vínculo jurídico existente entre la agrupación de consumidores demandante y la mutual accionada en el caso en que la primera solicita se ordene a la demandada cesar con el débito que realiza mensualmente se enmarca en una relación de...
+Ya sea mediante la aplicación de un índice o mediante una tasa de interés la "actualización" del capital indemnizatorio que toca a la víctima de un siniestro laboral debe extenderse entre la fecha en que acaeció el siniestro hasta el día de la...
 
 ---
 
-## Ley de defensa del consumidor, relación de consumo, asociaciones de consumidores, medicina prepaga, sociedades mutuales, ley de orden público, derechos y garantías constitucionales, cuota mensual, derechos del consumidor, grupos vulnerables
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085064
-- **Caratula:** Asociación Protección consumidores del Mercado Común del Sur c/ Asoc. Mutual personal jerárquico de bancos oficiales nacionales s/ ordinario
-- **Fecha:** 2024-09-25
+- **Numero:** I0085428
+- **Caratula:** Castro, Gastón Exequiel c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ accidente de trabajo
+- **Fecha:** 2024-09-24
 - **Provincia:** Entre Ríos
-- **Materia:** COMERCIAL
-- **Descriptores:** ley de defensa del consumidor, defensa del consumidor, relación de consumo, asociaciones de consumidores, medicina prepaga, asociaciones mutuales, ley de orden público, derechos y garantías constitucionales, cuota mensual, derechos del consumidor, grupos vulnerables
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4605-800isoiramus
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8245-800isoiramus
 
-La relación entre la agrupación de consumidores demandante y la mutual accionada en el caso en que la primera solicita se ordene a la demandada cesar con el débito que realiza mensualmente, debe encuadrarse en una relación de consumo en la cual los...
+La solución de combatir inflación mediante tasa de interés puede tener cierta utilidad en contextos inflacionarios de baja intensidad, pero cuando la depreciación monetaria aumenta, la elevación de la tasa encuentra límites en el instituto de la...
 
 ---
 
@@ -14531,22 +14563,6 @@ A los fines de liquidar el crédito debido al trabajador, debe tomarse la fecha 
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085427
-- **Caratula:** Castro, Gastón Exequiel c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ accidente de trabajo
-- **Fecha:** 2024-09-24
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7245-800isoiramus
-
-Ya sea mediante la aplicación de un índice o mediante una tasa de interés la "actualización" del capital indemnizatorio que toca a la víctima de un siniestro laboral debe extenderse entre la fecha en que acaeció el siniestro hasta el día de la...
-
----
-
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0085429
 - **Caratula:** Castro, Gastón Exequiel c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ accidente de trabajo
 - **Fecha:** 2024-09-24
@@ -14556,22 +14572,6 @@ Ya sea mediante la aplicación de un índice o mediante una tasa de interés la 
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9245-800isoiramus
 
 La "actualización" del crédito reconocido en la sentencia de condena laboral, sea mediante un índice o mediante una tasa de interés, debe llevarse hasta el momento de liquidación de la sentencia. Sin embargo puede verse que en esta causa no se...
-
----
-
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085428
-- **Caratula:** Castro, Gastón Exequiel c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ accidente de trabajo
-- **Fecha:** 2024-09-24
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8245-800isoiramus
-
-La solución de combatir inflación mediante tasa de interés puede tener cierta utilidad en contextos inflacionarios de baja intensidad, pero cuando la depreciación monetaria aumenta, la elevación de la tasa encuentra límites en el instituto de la...
 
 ---
 
@@ -14611,22 +14611,6 @@ En el ámbito judicial, o sea frente a los pleitos sucedidos reclamándose las p
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085443
-- **Caratula:** Marín, Sol Marina c/ Instituto Obra Social de la Provincia de Entre Ríos (IOSPER) s/ acción de amparo
-- **Fecha:** 2024-09-23
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** acción de amparo, derecho a la salud, procedencia del recurso, alcance de la cobertura
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3445-800isoiramus
-
-En lo atinente al reintegro, la afiliada obró de acuerdo a lo que la obra social exige, presentación de facturas, sin embargo surge que la autorización data del 22-4-2024, y a la fecha, hoy a 23-9-2024, es decir cinco meses después la afiliada, que...
-
----
-
-## Acción de amparo, derecho a la salud, procedencia del recurso, alcance de la cobertura
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0085442
 - **Caratula:** Marín, Sol Marina c/ Instituto Obra Social de la Provincia de Entre Ríos (IOSPER) s/ acción de amparo
 - **Fecha:** 2024-09-23
@@ -14639,51 +14623,35 @@ Cabe analizar en el presente si efectivamente los plazos denunciados en autos re
 
 ---
 
-## Enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
+## Acción de amparo, derecho a la salud, procedencia del recurso, alcance de la cobertura
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085448
-- **Caratula:** Fiorotto, Benito Manuel Andrés c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ enfermedad profesional
-- **Fecha:** 2024-09-19
+- **Numero:** I0085443
+- **Caratula:** Marín, Sol Marina c/ Instituto Obra Social de la Provincia de Entre Ríos (IOSPER) s/ acción de amparo
+- **Fecha:** 2024-09-23
 - **Provincia:** Entre Ríos
-- **Materia:** LABORAL-CIVIL-PROCESAL
-- **Descriptores:** enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8445-800isoiramus
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** acción de amparo, derecho a la salud, procedencia del recurso, alcance de la cobertura
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3445-800isoiramus
 
-La ausencia de tales exámenes sirve conforme al art. 6 de la LRT, como un elemento de exoneración en favor de la dadora de trabajo, en relación a la patologías allí constatadas, y no como un instrumento de imputación sin mas hacia la misma frente a...
+En lo atinente al reintegro, la afiliada obró de acuerdo a lo que la obra social exige, presentación de facturas, sin embargo surge que la autorización data del 22-4-2024, y a la fecha, hoy a 23-9-2024, es decir cinco meses después la afiliada, que...
 
 ---
 
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+## Derecho laboral, prueba, doctrina, constitucionalidad
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085430
-- **Caratula:** Ortiz, Roberto Marcelo c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
+- **Numero:** I0085452
+- **Caratula:** Fiorotto, Benito Manuel Andrés c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ enfermedad profesional
 - **Fecha:** 2024-09-19
 - **Provincia:** Entre Ríos
 - **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0345-800isoiramus
+- **Descriptores:** Derecho laboral, prueba, doctrina, constitucionalidad
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2545-800isoiramus
 
-La Sala del Trabajo del STJER estableció en "Crettaz" que las consideraciones allí vertidas constituye doctrina que resulta de aplicación obligatoria (art. 284 y 285 del CPCC), al disponer que el análisis de la validez de la norma -en la especie el...
-
----
-
-## Enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085446
-- **Caratula:** Fiorotto, Benito Manuel Andrés c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ enfermedad profesional
-- **Fecha:** 2024-09-19
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-CIVIL-PROCESAL
-- **Descriptores:** enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6445-800isoiramus
-
-Esta Sala tiene reiterado que el hecho de que una patología no se encuentre "listada" en la tabla de evaluación de incapacidades laborales no resulta óbice para el reconocimiento de la lesión columnaria del actor como enfermedad profesional, y por...
+Las precitadas disposiciones procesales no resultan inconstitucionales. La casación tiene por finalidad establecer una interpretación uniforme, que sea conocida por todos y con carácter de obligatoria, evitándose así la diáspora jurisprudencial o...
 
 ---
 
@@ -14707,63 +14675,15 @@ Si bien hoy, en el caso de autos, se aplica Ripte por ser mas beneficioso para e
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085445
+- **Numero:** I0085448
 - **Caratula:** Fiorotto, Benito Manuel Andrés c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ enfermedad profesional
 - **Fecha:** 2024-09-19
 - **Provincia:** Entre Ríos
 - **Materia:** LABORAL-CIVIL-PROCESAL
 - **Descriptores:** enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5445-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8445-800isoiramus
 
-El baremo de aplicación obligatoria vigente en materia -dec. 49/14-, no contempla a la hernia de disco cervical como enfermedad profesional, -solo refiere a la lesión lumbo sacra y con períodos mínimos de tres años de exposición-, por lo que en...
-
----
-
-## Enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085451
-- **Caratula:** Fiorotto, Benito Manuel Andrés c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ enfermedad profesional
-- **Fecha:** 2024-09-19
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1545-800isoiramus
-
-Conforme al principio de adquisición de la prueba, la teoría de la carga dinámica, el deber de colaboración para con el proceso, y por resultar de su propio interés jurídico, tocaba a la accionada acreditar la naturaleza extra laboral de la...
-
----
-
-## Enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085447
-- **Caratula:** Fiorotto, Benito Manuel Andrés c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ enfermedad profesional
-- **Fecha:** 2024-09-19
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-CIVIL-PROCESAL
-- **Descriptores:** enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7445-800isoiramus
-
-En lo relativo a los exámenes de ingreso o preocupacionales, - a cargo del empleador-, el artículo 2 de la resolución 37/2010 de la SRT no establece como obligatorio el estudio de diagnóstico de la RMN, (Resonancia Magnética Nuclear, que es el que...
-
----
-
-## Derecho laboral, prueba, doctrina, constitucionalidad
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085452
-- **Caratula:** Fiorotto, Benito Manuel Andrés c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ enfermedad profesional
-- **Fecha:** 2024-09-19
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** Derecho laboral, prueba, doctrina, constitucionalidad
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2545-800isoiramus
-
-Las precitadas disposiciones procesales no resultan inconstitucionales. La casación tiene por finalidad establecer una interpretación uniforme, que sea conocida por todos y con carácter de obligatoria, evitándose así la diáspora jurisprudencial o...
+La ausencia de tales exámenes sirve conforme al art. 6 de la LRT, como un elemento de exoneración en favor de la dadora de trabajo, en relación a la patologías allí constatadas, y no como un instrumento de imputación sin mas hacia la misma frente a...
 
 ---
 
@@ -14815,6 +14735,86 @@ La lesión en las cervicales que padece el actor -hernias de discos-, no son atr
 
 ---
 
+## Enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085445
+- **Caratula:** Fiorotto, Benito Manuel Andrés c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ enfermedad profesional
+- **Fecha:** 2024-09-19
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-CIVIL-PROCESAL
+- **Descriptores:** enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5445-800isoiramus
+
+El baremo de aplicación obligatoria vigente en materia -dec. 49/14-, no contempla a la hernia de disco cervical como enfermedad profesional, -solo refiere a la lesión lumbo sacra y con períodos mínimos de tres años de exposición-, por lo que en...
+
+---
+
+## Enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085447
+- **Caratula:** Fiorotto, Benito Manuel Andrés c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ enfermedad profesional
+- **Fecha:** 2024-09-19
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-CIVIL-PROCESAL
+- **Descriptores:** enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7445-800isoiramus
+
+En lo relativo a los exámenes de ingreso o preocupacionales, - a cargo del empleador-, el artículo 2 de la resolución 37/2010 de la SRT no establece como obligatorio el estudio de diagnóstico de la RMN, (Resonancia Magnética Nuclear, que es el que...
+
+---
+
+## Enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085446
+- **Caratula:** Fiorotto, Benito Manuel Andrés c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ enfermedad profesional
+- **Fecha:** 2024-09-19
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-CIVIL-PROCESAL
+- **Descriptores:** enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6445-800isoiramus
+
+Esta Sala tiene reiterado que el hecho de que una patología no se encuentre "listada" en la tabla de evaluación de incapacidades laborales no resulta óbice para el reconocimiento de la lesión columnaria del actor como enfermedad profesional, y por...
+
+---
+
+## Enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085451
+- **Caratula:** Fiorotto, Benito Manuel Andrés c/ Instituto Autárquico Provincial del Seguro de Entre Ríos s/ enfermedad profesional
+- **Fecha:** 2024-09-19
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** enfermedad profesional, afección lumbar, hernia de disco, decretos, aplicación de la ley, prueba testimonial, baremo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1545-800isoiramus
+
+Conforme al principio de adquisición de la prueba, la teoría de la carga dinámica, el deber de colaboración para con el proceso, y por resultar de su propio interés jurídico, tocaba a la accionada acreditar la naturaleza extra laboral de la...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085430
+- **Caratula:** Ortiz, Roberto Marcelo c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
+- **Fecha:** 2024-09-19
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0345-800isoiramus
+
+La Sala del Trabajo del STJER estableció en "Crettaz" que las consideraciones allí vertidas constituye doctrina que resulta de aplicación obligatoria (art. 284 y 285 del CPCC), al disponer que el análisis de la validez de la norma -en la especie el...
+
+---
+
 ## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
 
 - **Tipo:** Jurisprudencia
@@ -14828,70 +14828,6 @@ La lesión en las cervicales que padece el actor -hernias de discos-, no son atr
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2345-800isoiramus
 
 A partir de que adquiere firmeza la sentencia, -en consonancia esto con el art. 11 de la ley 27348 "momento de la liquidación" que es cuando está firme-, se realiza el corte y se debe comparar si se aplica al IMB el ripte o la tasa activa conforme...
-
----
-
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085433
-- **Caratula:** Campostrini, Nicolás Jesús c/ Prevención Art S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-13
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3345-800isoiramus
-
-Lo que surge del veredicto dictado en la instancia de mérito y que fuera avalado por esta alzada, es que corresponde seguir la doctrina "Crettaz" del STJER, que recuerdo no es que manda a aplicar si o si ripte más 12% en todos los casos, sino que se...
-
----
-
-## Derecho laboral, dictamen pericial, apreciación de la prueba, accidentes de trabajo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085463
-- **Caratula:** Moreyra, Facundo Gabriel c/ Experta S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-13
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL
-- **Descriptores:** Derecho laboral, dictamen pericial, apreciación de la prueba, accidentes de trabajo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3645-800isoiramus
-
-En el caso de autos, el auxiliar médico interviniente forma parte del equipo médico forense de esta jurisdicción, es decir de un cuerpo especialmente elegido y entrenado para colaborar con los jueces, y por esa razón cabe reconocer autoridad...
-
----
-
-## Derecho laboral, cobro de sumas de dinero, certificado de servicios, prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085466
-- **Caratula:** Fernandez, Joaquin Alberto c/ Hierro Max S.R.L. s/ cobro de pesos y entrega de certificación laboral
-- **Fecha:** 2024-09-13
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-CIVIL-PROCESAL
-- **Descriptores:** Derecho laboral, cobro de sumas de dinero, certificado de servicios, prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6645-800isoiramus
-
-El fundamento del fallo de grado, según el cual el actor no era acreedor a diferencias de haberes por haber trabajado en una categoría más alta o en horas suplementarias; ni se encontraba de licencia médica cuando recibió las dos intimaciones a...
-
----
-
-## Derecho laboral, dictamen pericial, apreciación de la prueba, accidentes de trabajo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085462
-- **Caratula:** Moreyra, Facundo Gabriel c/ Experta S.A. s/ accidente de trabajo
-- **Fecha:** 2024-09-13
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL
-- **Descriptores:** Derecho laboral, dictamen pericial, apreciación de la prueba, accidentes de trabajo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2645-800isoiramus
-
-Ha dicho la CSJN que queda satisfecha la labor del perito como auxiliar de la justicia si sus afirmaciones obedecen a elementos de juicio que tuvo en cuenta y se apoyan suficientemente en los antecedentes de la causa y en sus conocimientos técnicos...
 
 ---
 
@@ -14931,6 +14867,38 @@ Es visible en el caso la ausencia de crítica "razonada y concreta" por parte de
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
+- **Numero:** I0085466
+- **Caratula:** Fernandez, Joaquin Alberto c/ Hierro Max S.R.L. s/ cobro de pesos y entrega de certificación laboral
+- **Fecha:** 2024-09-13
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-CIVIL-PROCESAL
+- **Descriptores:** Derecho laboral, cobro de sumas de dinero, certificado de servicios, prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6645-800isoiramus
+
+El fundamento del fallo de grado, según el cual el actor no era acreedor a diferencias de haberes por haber trabajado en una categoría más alta o en horas suplementarias; ni se encontraba de licencia médica cuando recibió las dos intimaciones a...
+
+---
+
+## Derecho laboral, dictamen pericial, apreciación de la prueba, accidentes de trabajo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085463
+- **Caratula:** Moreyra, Facundo Gabriel c/ Experta S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-13
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL
+- **Descriptores:** Derecho laboral, dictamen pericial, apreciación de la prueba, accidentes de trabajo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3645-800isoiramus
+
+En el caso de autos, el auxiliar médico interviniente forma parte del equipo médico forense de esta jurisdicción, es decir de un cuerpo especialmente elegido y entrenado para colaborar con los jueces, y por esa razón cabe reconocer autoridad...
+
+---
+
+## Derecho laboral, cobro de sumas de dinero, certificado de servicios, prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
 - **Numero:** I0085465
 - **Caratula:** Fernandez, Joaquin Alberto c/ Hierro Max S.R.L. s/ cobro de pesos y entrega de certificación laboral
 - **Fecha:** 2024-09-13
@@ -14940,6 +14908,38 @@ Es visible en el caso la ausencia de crítica "razonada y concreta" por parte de
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5645-800isoiramus
 
 En el caso, la fundamentación del memorial recursivo del actor dista enormemente de lo que técnicamente se espera de una expresión de agravios. No obstante, y como siempre repetimos, esta Sala tiene sentado un criterio harto amplio sobre el punto y...
+
+---
+
+## Derecho laboral, dictamen pericial, apreciación de la prueba, accidentes de trabajo
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085462
+- **Caratula:** Moreyra, Facundo Gabriel c/ Experta S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-13
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL
+- **Descriptores:** Derecho laboral, dictamen pericial, apreciación de la prueba, accidentes de trabajo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2645-800isoiramus
+
+Ha dicho la CSJN que queda satisfecha la labor del perito como auxiliar de la justicia si sus afirmaciones obedecen a elementos de juicio que tuvo en cuenta y se apoyan suficientemente en los antecedentes de la causa y en sus conocimientos técnicos...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085433
+- **Caratula:** Campostrini, Nicolás Jesús c/ Prevención Art S.A. s/ accidente de trabajo
+- **Fecha:** 2024-09-13
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3345-800isoiramus
+
+Lo que surge del veredicto dictado en la instancia de mérito y que fuera avalado por esta alzada, es que corresponde seguir la doctrina "Crettaz" del STJER, que recuerdo no es que manda a aplicar si o si ripte más 12% en todos los casos, sino que se...
 
 ---
 
@@ -14991,22 +14991,6 @@ La accionada al contestar demanda, negó la categoría de playera alegada por la
 
 ---
 
-## Derecho laboral, prueba del contrato, presunciones, cobro de sumas de dinero
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085441
-- **Caratula:** Gall Marino, Ramón c/ Arellano, Alberto Domingo s/ accidente de trabajo (y cobro de pesos)
-- **Fecha:** 2024-09-06
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-CIVIL-PROCESAL
-- **Descriptores:** Derecho laboral, prueba del contrato, presunciones, cobro de sumas de dinero
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1445-800isoiramus
-
-Para que la presunción del art. 23 resulte operante, es menester dos presupuestos: a) probar el cumplimiento de una prestación de servicios; b) que dicha prestación haya sido en beneficio de aquel a quien se le atribuye la calidad de empleador....
-
----
-
 ## Derecho laboral, contratos, empleo no registrado, apreciación de la prueba, accidentes de trabajo, riesgos del trabajo
 
 - **Tipo:** Jurisprudencia
@@ -15023,147 +15007,19 @@ De la historia clínica agregada por el Hospital Centenario, surge que la lesió
 
 ---
 
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+## Derecho laboral, prueba del contrato, presunciones, cobro de sumas de dinero
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085421
-- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
-- **Fecha:** 2024-09-03
+- **Numero:** I0085441
+- **Caratula:** Gall Marino, Ramón c/ Arellano, Alberto Domingo s/ accidente de trabajo (y cobro de pesos)
+- **Fecha:** 2024-09-06
 - **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1245-800isoiramus
+- **Materia:** LABORAL-CIVIL-PROCESAL
+- **Descriptores:** Derecho laboral, prueba del contrato, presunciones, cobro de sumas de dinero
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1445-800isoiramus
 
-Recurrir al citado DNU como herramienta apta para paliar el flagelo inflacionario, resulta inapropiado. Esto porque la aplicación que se realiza en "Crettaz" indudablemente contraría los fines que movieron al "decretador" dado que conforme...
-
----
-
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085413
-- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
-- **Fecha:** 2024-09-03
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3145-800isoiramus
-
-La doctrina del precedente "Crettaz" no ha sido debidamente seguida por el a quo al momento de practicar la planilla de liquidación de autos, lo que amerita su corrección teniendo en consideración los siguientes lineamientos. Según se explicó en...
-
----
-
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085412
-- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
-- **Fecha:** 2024-09-03
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2145-800isoiramus
-
-Lo que el STJER decidió en "Crettaz" fue "actualizar" monetariamente la variable remuneratoria que se utiliza como "ingreso base" para calcular la prestación dineraria que la ART debe abonar para reparar el daño sufrido por la víctima de un...
-
----
-
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085414
-- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
-- **Fecha:** 2024-09-03
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4145-800isoiramus
-
-Lo que el STJER decidió en "Crettaz" fue "actualizar" monetariamente la variable remuneratoria que se utiliza como "ingreso base" para calcular la prestación dineraria que la ART debe abonar para reparar el daño sufrido por la víctima de un...
-
----
-
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085422
-- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
-- **Fecha:** 2024-09-03
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2245-800isoiramus
-
-Dicho DNU no supera el test de constitucionalidad porque desde su origen nació inválido debido a que, conforme nuestra Carta Magna "El Poder Ejecutivo no podrá en ningún caso bajo pena de nulidad absoluta e insanable, emitir disposiciones de...
-
----
-
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085417
-- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
-- **Fecha:** 2024-09-03
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7145-800isoiramus
-
-El principio de reparación plena consiste en la restitución de la situación del damnificado al estado anterior al hecho dañoso, sea por el pago en dinero o en especie (art. 1740 CCC). Queda claro, entonces, que la restitutio in integrum abarca no...
-
----
-
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085415
-- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
-- **Fecha:** 2024-09-03
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5145-800isoiramus
-
-No es posible predicar la existencia de doctrina legal de obligatorio seguimiento dictada por el STJER en ejercicio de su función monofiláctica respecto de los intereses aplicables a una deuda motivada en una indemnización laboral impaga. Y esto por...
-
----
-
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085420
-- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
-- **Fecha:** 2024-09-03
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0245-800isoiramus
-
-Consideramos que no se encontraban dados en el momento del dictado del decreto los extremos necesarios que habiliten su dictado y ello, no me parece cuestión menor, pues es el poder judicial quien debe velar por la división de poderes, y el respeto...
-
----
-
-## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085416
-- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
-- **Fecha:** 2024-09-03
-- **Provincia:** Entre Ríos
-- **Materia:** LABORAL-PROCESAL-CIVIL
-- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6145-800isoiramus
-
-No soslayo la loable intención que mueve a los Sres. Vocales al intentar, mediante la aplicación del "mecanismo de actualización del DNU 669/19", beneficiar a la parte que se presenta en una situación de doblemente débilis (trabajador, siniestrado y...
+Para que la presunción del art. 23 resulte operante, es menester dos presupuestos: a) probar el cumplimiento de una prestación de servicios; b) que dicha prestación haya sido en beneficio de aquel a quien se le atribuye la calidad de empleador....
 
 ---
 
@@ -15187,6 +15043,86 @@ Analizó el STJER que, resguardado por la norma el valor real de la indemnizaci�
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
+- **Numero:** I0085422
+- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
+- **Fecha:** 2024-09-03
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2245-800isoiramus
+
+Dicho DNU no supera el test de constitucionalidad porque desde su origen nació inválido debido a que, conforme nuestra Carta Magna "El Poder Ejecutivo no podrá en ningún caso bajo pena de nulidad absoluta e insanable, emitir disposiciones de...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085416
+- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
+- **Fecha:** 2024-09-03
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6145-800isoiramus
+
+No soslayo la loable intención que mueve a los Sres. Vocales al intentar, mediante la aplicación del "mecanismo de actualización del DNU 669/19", beneficiar a la parte que se presenta en una situación de doblemente débilis (trabajador, siniestrado y...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085413
+- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
+- **Fecha:** 2024-09-03
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3145-800isoiramus
+
+La doctrina del precedente "Crettaz" no ha sido debidamente seguida por el a quo al momento de practicar la planilla de liquidación de autos, lo que amerita su corrección teniendo en consideración los siguientes lineamientos. Según se explicó en...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085420
+- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
+- **Fecha:** 2024-09-03
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0245-800isoiramus
+
+Consideramos que no se encontraban dados en el momento del dictado del decreto los extremos necesarios que habiliten su dictado y ello, no me parece cuestión menor, pues es el poder judicial quien debe velar por la división de poderes, y el respeto...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085421
+- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
+- **Fecha:** 2024-09-03
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1245-800isoiramus
+
+Recurrir al citado DNU como herramienta apta para paliar el flagelo inflacionario, resulta inapropiado. Esto porque la aplicación que se realiza en "Crettaz" indudablemente contraría los fines que movieron al "decretador" dado que conforme...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
 - **Numero:** I0085418
 - **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
 - **Fecha:** 2024-09-03
@@ -15196,6 +15132,102 @@ Analizó el STJER que, resguardado por la norma el valor real de la indemnizaci�
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8145-800isoiramus
 
 Relativo a la aplicación de intereses compensatorios (12% anual), por el tiempo transcurrido desde el evento dañoso hasta la finalización del proceso, ello corresponde porque el actor se vio privado de su crédito, lo contrario permitiría un...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085412
+- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
+- **Fecha:** 2024-09-03
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2145-800isoiramus
+
+Lo que el STJER decidió en "Crettaz" fue "actualizar" monetariamente la variable remuneratoria que se utiliza como "ingreso base" para calcular la prestación dineraria que la ART debe abonar para reparar el daño sufrido por la víctima de un...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085415
+- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
+- **Fecha:** 2024-09-03
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5145-800isoiramus
+
+No es posible predicar la existencia de doctrina legal de obligatorio seguimiento dictada por el STJER en ejercicio de su función monofiláctica respecto de los intereses aplicables a una deuda motivada en una indemnización laboral impaga. Y esto por...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085417
+- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
+- **Fecha:** 2024-09-03
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7145-800isoiramus
+
+El principio de reparación plena consiste en la restitución de la situación del damnificado al estado anterior al hecho dañoso, sea por el pago en dinero o en especie (art. 1740 CCC). Queda claro, entonces, que la restitutio in integrum abarca no...
+
+---
+
+## Accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085414
+- **Caratula:** Irigoyen, Francisco Agustín Ismael c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ accidente de trabajo
+- **Fecha:** 2024-09-03
+- **Provincia:** Entre Ríos
+- **Materia:** LABORAL-PROCESAL-CIVIL
+- **Descriptores:** accidentes de trabajo, Derecho laboral, liquidación, jurisprudencia aplicable, apreciación de la prueba
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4145-800isoiramus
+
+Lo que el STJER decidió en "Crettaz" fue "actualizar" monetariamente la variable remuneratoria que se utiliza como "ingreso base" para calcular la prestación dineraria que la ART debe abonar para reparar el daño sufrido por la víctima de un...
+
+---
+
+## Notificación, traslado de la demanda, carta documento
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085374
+- **Caratula:** Villagra, Sergio Humberto y otra c/ López, José Orlando y otra s/ ordinario daños y perjuicios
+- **Fecha:** 2024-08-26
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** notificación, traslado de la demanda, carta documento
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4735-800isoiramus
+
+El empleo de la carta documento con aviso de visita y de retorno es un medio idóneo para realizar el particular acto de notificación del traslado de la demanda, en función de las condiciones y resguardos previstos para el mecanismo en el Resolución...
+
+---
+
+## Contratos, obligaciones, pago, dólares
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085360
+- **Caratula:** A., G. R. c/ E., C. I. s/ ordinario acción de consignación (remitidopor juz. civil y comercial)
+- **Fecha:** 2024-08-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** contratos, obligaciones, pago, dólares
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0635-800isoiramus
+
+Si bajo el principio de autonomía de la voluntad se pactó el cumplimiento de una obligación en dólares estadounidenses billetes conforme a la práctica del mercado inmobiliario -en el caso respecto del precio de un inmueble que integraba la comunidad...
 
 ---
 
@@ -15215,19 +15247,51 @@ En paralelo a las reglas del debido proceso, el nuevo paradigma constitucional e
 
 ---
 
+## Contratos, obligaciones, pago, dólares
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085359
+- **Caratula:** A., G. R. c/ E., C. I. s/ ordinario acción de consignación (remitidopor juz. civil y comercial)
+- **Fecha:** 2024-08-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** contratos, obligaciones, pago, dólares
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9535-800isoiramus
+
+En la discusión sobre la forma de cumplimiento de un pacto en dólares estadounidenses billetes - en el caso, respecto del precio de un inmueble que integraba la comunidad de bienes extinguida-, es necesario advertir que los arts. 765 y 766 del CCC...
+
+---
+
 ## Notificación, traslado de la demanda, carta documento
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085374
+- **Numero:** I0085377
 - **Caratula:** Villagra, Sergio Humberto y otra c/ López, José Orlando y otra s/ ordinario daños y perjuicios
 - **Fecha:** 2024-08-26
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
 - **Descriptores:** notificación, traslado de la demanda, carta documento
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4735-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7735-800isoiramus
 
-El empleo de la carta documento con aviso de visita y de retorno es un medio idóneo para realizar el particular acto de notificación del traslado de la demanda, en función de las condiciones y resguardos previstos para el mecanismo en el Resolución...
+La notificación del traslado de la demanda por medio de carta documento no es un tema que involucre el "orden público procesal", si se atiende que sin desdeñar el resguardo de la seguridad del acto traslado de la demanda, de cuya trascendencia nadie...
+
+---
+
+## Contratos, obligaciones, pago, dólares
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085358
+- **Caratula:** A., G. R. c/ E., C. I. s/ ordinario acción de consignación (remitidopor juz. civil y comercial)
+- **Fecha:** 2024-08-26
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** contratos, obligaciones, pago, dólares
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8535-800isoiramus
+
+La discusión sobre la forma de cumplimiento de un pacto en dólares estadounidenses billetes -en el caso, respecto del precio de un inmueble que integraba la comunidad de bienes extinguida-, resulta diferente en el plano fáctico y jurídico, desde lo...
 
 ---
 
@@ -15267,54 +15331,6 @@ El empleo de la carta documento para la notificación del traslado de la demanda
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085360
-- **Caratula:** A., G. R. c/ E., C. I. s/ ordinario acción de consignación (remitidopor juz. civil y comercial)
-- **Fecha:** 2024-08-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** contratos, obligaciones, pago, dólares
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0635-800isoiramus
-
-Si bajo el principio de autonomía de la voluntad se pactó el cumplimiento de una obligación en dólares estadounidenses billetes conforme a la práctica del mercado inmobiliario -en el caso respecto del precio de un inmueble que integraba la comunidad...
-
----
-
-## Notificación, traslado de la demanda, carta documento
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085377
-- **Caratula:** Villagra, Sergio Humberto y otra c/ López, José Orlando y otra s/ ordinario daños y perjuicios
-- **Fecha:** 2024-08-26
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** notificación, traslado de la demanda, carta documento
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7735-800isoiramus
-
-La notificación del traslado de la demanda por medio de carta documento no es un tema que involucre el "orden público procesal", si se atiende que sin desdeñar el resguardo de la seguridad del acto traslado de la demanda, de cuya trascendencia nadie...
-
----
-
-## Contratos, obligaciones, pago, dólares
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085358
-- **Caratula:** A., G. R. c/ E., C. I. s/ ordinario acción de consignación (remitidopor juz. civil y comercial)
-- **Fecha:** 2024-08-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** contratos, obligaciones, pago, dólares
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8535-800isoiramus
-
-La discusión sobre la forma de cumplimiento de un pacto en dólares estadounidenses billetes -en el caso, respecto del precio de un inmueble que integraba la comunidad de bienes extinguida-, resulta diferente en el plano fáctico y jurídico, desde lo...
-
----
-
-## Contratos, obligaciones, pago, dólares
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0085361
 - **Caratula:** A., G. R. c/ E., C. I. s/ ordinario acción de consignación (remitidopor juz. civil y comercial)
 - **Fecha:** 2024-08-26
@@ -15324,86 +15340,6 @@ La discusión sobre la forma de cumplimiento de un pacto en dólares estadounide
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1635-800isoiramus
 
 En los acuerdos referidos al precio de inmuebles el valor estable de la divisa extranjera es tenido en cuenta a tales efectos, en consonancia con el valor comercial del bien, siendo un hecho notorio que el mercado inmobiliario se rige por ese...
-
----
-
-## Contratos, obligaciones, pago, dólares
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085359
-- **Caratula:** A., G. R. c/ E., C. I. s/ ordinario acción de consignación (remitidopor juz. civil y comercial)
-- **Fecha:** 2024-08-26
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** contratos, obligaciones, pago, dólares
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9535-800isoiramus
-
-En la discusión sobre la forma de cumplimiento de un pacto en dólares estadounidenses billetes - en el caso, respecto del precio de un inmueble que integraba la comunidad de bienes extinguida-, es necesario advertir que los arts. 765 y 766 del CCC...
-
----
-
-## Responsabilidad civil, privación del uso de la cosa, presunciones
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085351
-- **Caratula:** Acosta, Luis Emilio c/ Barrionuevo, José Amado y otro s/ ordinario daños y perjuicios
-- **Fecha:** 2024-08-22
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** responsabilidad civil, privación del uso de la cosa, presunciones
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1535-800isoiramus
-
-En el reclamo de una indemnización por privación de uso del vehículo, la alegada ausencia de recursos económicos para efectuar la reparación del rodado por un lapso superior al que demande su reparación, se exhibe ciertamente y a partir de su propia...
-
----
-
-## Responsabilidad civil, privación del uso de la cosa, presunciones
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085349
-- **Caratula:** Acosta, Luis Emilio c/ Barrionuevo, José Amado y otro s/ ordinario daños y perjuicios
-- **Fecha:** 2024-08-22
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** responsabilidad civil, privación del uso de la cosa, presunciones
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9435-800isoiramus
-
-La presunción hominis -prueba indirecta- sobre la existencia y cuantía del daño por privación de uso está limitada a la cantidad de días que de ordinario demanda su reparación, remitiendo este último aspecto y por toda lógica a la entidad de los...
-
----
-
-## Incapacidad sobreviniente, base imponible, indemnización, daños y perjuicios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085354
-- **Caratula:** Acosta, Luis Emilio c/ Barrionuevo, José Amado y otro s/ ordinario daños y perjuicios
-- **Fecha:** 2024-08-22
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** incapacidad sobreviniente, base imponible, indemnización, daños y perjuicios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4535-800isoiramus
-
-Si el juez al determinar la indemnización por incapacidad sobreviniente utiliza variables en términos laxos, tales como "las condiciones personales de la víctima, su efectiva dimensión y ganancias hipotéticas", prescinde de exponer con arreglo a la...
-
----
-
-## Responsabilidad civil, privación del uso de la cosa, presunciones
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085350
-- **Caratula:** Acosta, Luis Emilio c/ Barrionuevo, José Amado y otro s/ ordinario daños y perjuicios
-- **Fecha:** 2024-08-22
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** responsabilidad civil, privación del uso de la cosa, presunciones
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0535-800isoiramus
-
-El objeto resarcible en la privación de uso del vehículo está dado por los gastos de traslado o los que demanden la sustitución transitoria del rodado. El lapso indemnizable, por otro lado, no debe superar el tiempo que demanden las reparaciones,...
 
 ---
 
@@ -15423,6 +15359,54 @@ El empleo de fórmulas matemáticas de cara a la determinación de la indemnizac
 
 ---
 
+## Responsabilidad civil, privación del uso de la cosa, presunciones
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085349
+- **Caratula:** Acosta, Luis Emilio c/ Barrionuevo, José Amado y otro s/ ordinario daños y perjuicios
+- **Fecha:** 2024-08-22
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** responsabilidad civil, privación del uso de la cosa, presunciones
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9435-800isoiramus
+
+La presunción hominis -prueba indirecta- sobre la existencia y cuantía del daño por privación de uso está limitada a la cantidad de días que de ordinario demanda su reparación, remitiendo este último aspecto y por toda lógica a la entidad de los...
+
+---
+
+## Responsabilidad civil, privación del uso de la cosa, presunciones
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085350
+- **Caratula:** Acosta, Luis Emilio c/ Barrionuevo, José Amado y otro s/ ordinario daños y perjuicios
+- **Fecha:** 2024-08-22
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** responsabilidad civil, privación del uso de la cosa, presunciones
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0535-800isoiramus
+
+El objeto resarcible en la privación de uso del vehículo está dado por los gastos de traslado o los que demanden la sustitución transitoria del rodado. El lapso indemnizable, por otro lado, no debe superar el tiempo que demanden las reparaciones,...
+
+---
+
+## Responsabilidad civil, privación del uso de la cosa, presunciones
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085351
+- **Caratula:** Acosta, Luis Emilio c/ Barrionuevo, José Amado y otro s/ ordinario daños y perjuicios
+- **Fecha:** 2024-08-22
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** responsabilidad civil, privación del uso de la cosa, presunciones
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1535-800isoiramus
+
+En el reclamo de una indemnización por privación de uso del vehículo, la alegada ausencia de recursos económicos para efectuar la reparación del rodado por un lapso superior al que demande su reparación, se exhibe ciertamente y a partir de su propia...
+
+---
+
 ## Incapacidad sobreviniente, base imponible, indemnización, daños y perjuicios
 
 - **Tipo:** Jurisprudencia
@@ -15436,6 +15420,22 @@ El empleo de fórmulas matemáticas de cara a la determinación de la indemnizac
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3535-800isoiramus
 
 Los serios inconvenientes que reporta la cuantificación de la incapacidad sobrevinientes sin recurrir al uso de fórmulas matemáticas, queda en evidencia cuando utilizando este último mecanismo la indemnización reclamada -en el caso, incapacidad...
+
+---
+
+## Incapacidad sobreviniente, base imponible, indemnización, daños y perjuicios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085354
+- **Caratula:** Acosta, Luis Emilio c/ Barrionuevo, José Amado y otro s/ ordinario daños y perjuicios
+- **Fecha:** 2024-08-22
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** incapacidad sobreviniente, base imponible, indemnización, daños y perjuicios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4535-800isoiramus
+
+Si el juez al determinar la indemnización por incapacidad sobreviniente utiliza variables en términos laxos, tales como "las condiciones personales de la víctima, su efectiva dimensión y ganancias hipotéticas", prescinde de exponer con arreglo a la...
 
 ---
 
@@ -15475,22 +15475,6 @@ Si la regulación de honorarios obedece a una tarea realizada con anterioridad a
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085340
-- **Caratula:** R., R. c/ V., A. C. s/ incidente aumento cuota alimentaria
-- **Fecha:** 2024-08-16
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** alimentos, abuelos, recursos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0435-800isoiramus
-
-El hecho de que el abuelo perciba un beneficio previsional superior al mínimo que reciben los jubilados de este país, no es razón suficiente para activar su obligación subsidiaria sin evaluar su situación y la circunstancia de que el alimentado...
-
----
-
-## Alimentos, abuelos, recursos
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0085339
 - **Caratula:** R., R. c/ V., A. C. s/ incidente aumento cuota alimentaria
 - **Fecha:** 2024-08-16
@@ -15519,19 +15503,83 @@ Al disponerse una obligación alimentaria a un ascendiente, debe hacerse mérito
 
 ---
 
-## Notificación, traslado de la demanda, carta documento
+## Alimentos, abuelos, recursos
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085371
+- **Numero:** I0085340
+- **Caratula:** R., R. c/ V., A. C. s/ incidente aumento cuota alimentaria
+- **Fecha:** 2024-08-16
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** alimentos, abuelos, recursos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0435-800isoiramus
+
+El hecho de que el abuelo perciba un beneficio previsional superior al mínimo que reciben los jubilados de este país, no es razón suficiente para activar su obligación subsidiaria sin evaluar su situación y la circunstancia de que el alimentado...
+
+---
+
+## Alimentos, obligación alimentaria, abuelos
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085334
+- **Caratula:** M., E. T. C. V., A. C. S. Alimentos c/ s/ incidente cese cuota alimentaria
+- **Fecha:** 2024-08-07
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** alimentos, obligación alimentaria, abuelos
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4335-800isoiramus
+
+El reclamo alimentario contra el abuelo en base al supuesto previsto por el art. 663 CCC -hijo mayor que se capacita-, permite apreciar la doble excepcionalidad con la que debe medirse su procedencia, desde que lo son por la circunstancia de...
+
+---
+
+## Alimentos, medidas cautelares, alimentos futuros
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085337
+- **Caratula:** M., D. A. por si y en representación de sus hijos menores C S.A..D. c/ s/ violencia familiar
+- **Fecha:** 2024-08-07
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** alimentos, medidas cautelares, alimentos futuros
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7335-800isoiramus
+
+Frente al despido e indemnización laboral del alimentante, debe atenderse que la pérdida de trabajo acreditada tiene potencialidad de agravar la situación de los alimentados, tornando ilusorio su derecho a la pensión e impone la necesidad de...
+
+---
+
+## Tercerías, medidas cautelares, procedencia del recurso
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085364
 - **Caratula:** Municipalidad de San José de Gualeguaychú c/ Fernández, Mario Hugo S. Apremio s/ incidente (promov. por mara figueroa)
 - **Fecha:** 2024-08-07
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
-- **Descriptores:** notificación, traslado de la demanda, carta documento
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1735-800isoiramus
+- **Descriptores:** tercerías, medidas cautelares, procedencia del recurso
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4635-800isoiramus
 
-Las reglas procesales se han establecido para respetar el derecho de defensa, el debido proceso y la igualdad ante la ley. Existe un órgano con la facultad de determinar cómo se notifica cada acto procesal, y ese órgano es el que dicta las leyes....
+Por aplicación del principio iura novit curia, es el juez quien debe calificar según el relato de los hechos invocados en la pretensión si la tercería es de dominio o de mejor derecho.
+
+---
+
+## Tercerías, inhibición general de bienes
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085368
+- **Caratula:** Municipalidad de San José de Gualeguaychú c/ Fernández, Mario Hugo S. Apremio s/ incidente (promov. por mara figueroa)
+- **Fecha:** 2024-08-07
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** tercerías, inhibición general de bienes
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8635-800isoiramus
+
+La tercería de mejor derecho articulada por el adquirente de un vehículo por boleto no inscripto, es una via que contempla de modo excepcional situaciones en las que la estricta aplicación del régimen registral conllevaría una clara injusticia,...
 
 ---
 
@@ -15555,79 +15603,15 @@ Frente al reclamo alimentario contra un abuelo en base al supuesto previsto por 
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085366
+- **Numero:** I0085367
 - **Caratula:** Municipalidad de San José de Gualeguaychú c/ Fernández, Mario Hugo S. Apremio s/ incidente (promov. por mara figueroa)
 - **Fecha:** 2024-08-07
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
 - **Descriptores:** tercerías, inhibición general de bienes
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6635-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7635-800isoiramus
 
-En materia de tercería, la referencia a "bienes embargados" por la normativa procesal no excluye la posibilidad de que el proceso que allí se instituye pueda encauzarse con el fin de procurar el levantamiento de la inhibición de bienes que pesa...
-
----
-
-## Prescripción adquisitiva, poseedor, cesión de bienes, prueba, actos posesorios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085346
-- **Caratula:** Rebossio, Ricardo Adolfo Hipólito c/ Quien O Quienes se consideren con Derecho sobre el Inmueble s/ usucapión
-- **Fecha:** 2024-08-07
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** prescripción adquisitiva, poseedor, cesión de bienes, prueba, actos posesorios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6435-800isoiramus
-
-Si el usucapiente para complementar el período que se necesita para prescribir se vale de los anteriores poseedores, la cuestión no se dirime con la existencia de un documento de cesión y lo dicho por testigos o cuántos impuestos se pagaron, sino...
-
----
-
-## Alimentos, medidas cautelares, alimentos futuros
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085336
-- **Caratula:** M., D. A. por si y en representación de sus hijos menores C S.A..D. c/ s/ violencia familiar
-- **Fecha:** 2024-08-07
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** alimentos, medidas cautelares, alimentos futuros
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6335-800isoiramus
-
-El art. 550 CCC consagra la posibilidad de asegurar mediante una cautelar el pago de alimentos futuros, provisionales, definitivos o convenidos. En materia cautelar opera un microsistema creado en torno a la necesidad de asegurar al acreedor...
-
----
-
-## Sucesiones, bienes, documentos en poder de terceros, posesión
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085362
-- **Caratula:** Ledesma, Hugo Santiago c/ s/ sucesorio ab intestato (- tpro: sucesorio ab intestato)
-- **Fecha:** 2024-08-07
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** sucesiones, bienes, documentos en poder de terceros, posesión
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2635-800isoiramus
-
-Si la posesión o tenencia de ciertos bienes hereditarios la detenta un tercero, los herederos deben ejercitar las acciones pertinentes para obtener la restitución o devolución y, en su caso, con las medidas cautelares que al efecto deban ejercitarse...
-
----
-
-## Notificación, traslado de la demanda, carta documento
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085370
-- **Caratula:** Municipalidad de San José de Gualeguaychú c/ Fernández, Mario Hugo S. Apremio s/ incidente (promov. por mara figueroa)
-- **Fecha:** 2024-08-07
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** notificación, traslado de la demanda, carta documento
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0735-800isoiramus
-
-El modo en que se notifica el traslado de la demanda se encuentra expresamente regulado en los arts. 132 inciso 1, 133, y 326 a 331 del CPCC. Bajo tales disposiciones, la notificación de dicho acto por medio de carta documento no es un modo previsto...
+Permitir que la tercería pueda articularse frente a una inhibición general de bienes, cuya finalidad es anotar registralmente el traspaso dominial a favor de un tercero de un bien del afectado, es la solución que mejor armoniza con un instituto que...
 
 ---
 
@@ -15647,51 +15631,51 @@ Sin desconocer que ciertas reglamentaciones, algunas motivadas por hechos imprev
 
 ---
 
+## Sucesiones, resoluciones judiciales, pretensión
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085363
+- **Caratula:** Ledesma, Hugo Santiago c/ s/ sucesorio ab intestato (- tpro: sucesorio ab intestato)
+- **Fecha:** 2024-08-07
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** sucesiones, resoluciones judiciales, pretensión
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3635-800isoiramus
+
+Si en el marco de un proceso, las partes deducen determinada pretensión y el juez en respuesta habla de "ocurra por la vía que corresponda" sin mayores precisiones incumple con la razonable fundamentación que exige el art. 3 del CCC
+
+---
+
+## Sucesiones, bienes, documentos en poder de terceros, posesión
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085362
+- **Caratula:** Ledesma, Hugo Santiago c/ s/ sucesorio ab intestato (- tpro: sucesorio ab intestato)
+- **Fecha:** 2024-08-07
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** sucesiones, bienes, documentos en poder de terceros, posesión
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2635-800isoiramus
+
+Si la posesión o tenencia de ciertos bienes hereditarios la detenta un tercero, los herederos deben ejercitar las acciones pertinentes para obtener la restitución o devolución y, en su caso, con las medidas cautelares que al efecto deban ejercitarse...
+
+---
+
 ## Alimentos, medidas cautelares, alimentos futuros
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085337
+- **Numero:** I0085336
 - **Caratula:** M., D. A. por si y en representación de sus hijos menores C S.A..D. c/ s/ violencia familiar
 - **Fecha:** 2024-08-07
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-PROCESAL
 - **Descriptores:** alimentos, medidas cautelares, alimentos futuros
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7335-800isoiramus
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6335-800isoiramus
 
-Frente al despido e indemnización laboral del alimentante, debe atenderse que la pérdida de trabajo acreditada tiene potencialidad de agravar la situación de los alimentados, tornando ilusorio su derecho a la pensión e impone la necesidad de...
-
----
-
-## Tercerías, inhibición general de bienes
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085369
-- **Caratula:** Municipalidad de San José de Gualeguaychú c/ Fernández, Mario Hugo S. Apremio s/ incidente (promov. por mara figueroa)
-- **Fecha:** 2024-08-07
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** tercerías, inhibición general de bienes
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9635-800isoiramus
-
-Si la adquisición del bien por parte del primer adquirente del vehículo fue posterior al crédito del embargante, y el boleto de compraventa celebrado por el tercerista -segundo adquirente- lo fue con una persona distinta del titular registral -en el...
-
----
-
-## Prescripción adquisitiva, poseedor, cesión de bienes, prueba, actos posesorios
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085347
-- **Caratula:** Rebossio, Ricardo Adolfo Hipólito c/ Quien O Quienes se consideren con Derecho sobre el Inmueble s/ usucapión
-- **Fecha:** 2024-08-07
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** prescripción adquisitiva, poseedor, cesión de bienes, prueba, actos posesorios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7435-800isoiramus
-
-Si el usucapiente para complementar el período que se necesita para prescribir se vale de los anteriores poseedores, no sólo debe explicarse qué tareas o actividades habría cumplido en el inmueble el actor, sino también respecto de sus antecesores...
+El art. 550 CCC consagra la posibilidad de asegurar mediante una cautelar el pago de alimentos futuros, provisionales, definitivos o convenidos. En materia cautelar opera un microsistema creado en torno a la necesidad de asegurar al acreedor...
 
 ---
 
@@ -15715,6 +15699,22 @@ Ambas clases de tercería - dominio y la de mejor derecho- proceden ante la trab
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
+- **Numero:** I0085371
+- **Caratula:** Municipalidad de San José de Gualeguaychú c/ Fernández, Mario Hugo S. Apremio s/ incidente (promov. por mara figueroa)
+- **Fecha:** 2024-08-07
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** notificación, traslado de la demanda, carta documento
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1735-800isoiramus
+
+Las reglas procesales se han establecido para respetar el derecho de defensa, el debido proceso y la igualdad ante la ley. Existe un órgano con la facultad de determinar cómo se notifica cada acto procesal, y ese órgano es el que dicta las leyes....
+
+---
+
+## Notificación, traslado de la demanda, carta documento
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
 - **Numero:** I0085372
 - **Caratula:** Municipalidad de San José de Gualeguaychú c/ Fernández, Mario Hugo S. Apremio s/ incidente (promov. por mara figueroa)
 - **Fecha:** 2024-08-07
@@ -15724,22 +15724,6 @@ Ambas clases de tercería - dominio y la de mejor derecho- proceden ante la trab
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2735-800isoiramus
 
 La notificación del traslado de demanda por carta documento no contempla la participación de un oficial público alguno, ni la entrega de copias a las que refiere el art. 117 de nuestro Código de procedimiento, ni los pasos establecidos para la...
-
----
-
-## Tercerías, inhibición general de bienes
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085368
-- **Caratula:** Municipalidad de San José de Gualeguaychú c/ Fernández, Mario Hugo S. Apremio s/ incidente (promov. por mara figueroa)
-- **Fecha:** 2024-08-07
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** tercerías, inhibición general de bienes
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8635-800isoiramus
-
-La tercería de mejor derecho articulada por el adquirente de un vehículo por boleto no inscripto, es una via que contempla de modo excepcional situaciones en las que la estricta aplicación del régimen registral conllevaría una clara injusticia,...
 
 ---
 
@@ -15759,6 +15743,70 @@ La falta de ofrecimiento de otras garantías por parte del alimentante suficient
 
 ---
 
+## Tercerías, inhibición general de bienes
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085369
+- **Caratula:** Municipalidad de San José de Gualeguaychú c/ Fernández, Mario Hugo S. Apremio s/ incidente (promov. por mara figueroa)
+- **Fecha:** 2024-08-07
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** tercerías, inhibición general de bienes
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9635-800isoiramus
+
+Si la adquisición del bien por parte del primer adquirente del vehículo fue posterior al crédito del embargante, y el boleto de compraventa celebrado por el tercerista -segundo adquirente- lo fue con una persona distinta del titular registral -en el...
+
+---
+
+## Notificación, traslado de la demanda, carta documento
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085370
+- **Caratula:** Municipalidad de San José de Gualeguaychú c/ Fernández, Mario Hugo S. Apremio s/ incidente (promov. por mara figueroa)
+- **Fecha:** 2024-08-07
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** notificación, traslado de la demanda, carta documento
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg0735-800isoiramus
+
+El modo en que se notifica el traslado de la demanda se encuentra expresamente regulado en los arts. 132 inciso 1, 133, y 326 a 331 del CPCC. Bajo tales disposiciones, la notificación de dicho acto por medio de carta documento no es un modo previsto...
+
+---
+
+## Tercerías, inhibición general de bienes
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085366
+- **Caratula:** Municipalidad de San José de Gualeguaychú c/ Fernández, Mario Hugo S. Apremio s/ incidente (promov. por mara figueroa)
+- **Fecha:** 2024-08-07
+- **Provincia:** Entre Ríos
+- **Materia:** PROCESAL
+- **Descriptores:** tercerías, inhibición general de bienes
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6635-800isoiramus
+
+En materia de tercería, la referencia a "bienes embargados" por la normativa procesal no excluye la posibilidad de que el proceso que allí se instituye pueda encauzarse con el fin de procurar el levantamiento de la inhibición de bienes que pesa...
+
+---
+
+## Prescripción adquisitiva, poseedor, cesión de bienes, prueba, actos posesorios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085347
+- **Caratula:** Rebossio, Ricardo Adolfo Hipólito c/ Quien O Quienes se consideren con Derecho sobre el Inmueble s/ usucapión
+- **Fecha:** 2024-08-07
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** prescripción adquisitiva, poseedor, cesión de bienes, prueba, actos posesorios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7435-800isoiramus
+
+Si el usucapiente para complementar el período que se necesita para prescribir se vale de los anteriores poseedores, no sólo debe explicarse qué tareas o actividades habría cumplido en el inmueble el actor, sino también respecto de sus antecesores...
+
+---
+
 ## Alimentos, obligación alimentaria, abuelos
 
 - **Tipo:** Jurisprudencia
@@ -15775,83 +15823,19 @@ Los alimentos al hijo mayor que se capacita constituye una obligación en princi
 
 ---
 
-## Alimentos, obligación alimentaria, abuelos
+## Prescripción adquisitiva, poseedor, cesión de bienes, prueba, actos posesorios
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085334
-- **Caratula:** M., E. T. C. V., A. C. S. Alimentos c/ s/ incidente cese cuota alimentaria
-- **Fecha:** 2024-08-07
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** alimentos, obligación alimentaria, abuelos
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4335-800isoiramus
-
-El reclamo alimentario contra el abuelo en base al supuesto previsto por el art. 663 CCC -hijo mayor que se capacita-, permite apreciar la doble excepcionalidad con la que debe medirse su procedencia, desde que lo son por la circunstancia de...
-
----
-
-## Tercerías, inhibición general de bienes
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085367
-- **Caratula:** Municipalidad de San José de Gualeguaychú c/ Fernández, Mario Hugo S. Apremio s/ incidente (promov. por mara figueroa)
-- **Fecha:** 2024-08-07
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** tercerías, inhibición general de bienes
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7635-800isoiramus
-
-Permitir que la tercería pueda articularse frente a una inhibición general de bienes, cuya finalidad es anotar registralmente el traspaso dominial a favor de un tercero de un bien del afectado, es la solución que mejor armoniza con un instituto que...
-
----
-
-## Tercerías, medidas cautelares, procedencia del recurso
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085364
-- **Caratula:** Municipalidad de San José de Gualeguaychú c/ Fernández, Mario Hugo S. Apremio s/ incidente (promov. por mara figueroa)
-- **Fecha:** 2024-08-07
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL
-- **Descriptores:** tercerías, medidas cautelares, procedencia del recurso
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4635-800isoiramus
-
-Por aplicación del principio iura novit curia, es el juez quien debe calificar según el relato de los hechos invocados en la pretensión si la tercería es de dominio o de mejor derecho.
-
----
-
-## Sucesiones, resoluciones judiciales, pretensión
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085363
-- **Caratula:** Ledesma, Hugo Santiago c/ s/ sucesorio ab intestato (- tpro: sucesorio ab intestato)
+- **Numero:** I0085346
+- **Caratula:** Rebossio, Ricardo Adolfo Hipólito c/ Quien O Quienes se consideren con Derecho sobre el Inmueble s/ usucapión
 - **Fecha:** 2024-08-07
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL-PROCESAL
-- **Descriptores:** sucesiones, resoluciones judiciales, pretensión
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3635-800isoiramus
+- **Descriptores:** prescripción adquisitiva, poseedor, cesión de bienes, prueba, actos posesorios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6435-800isoiramus
 
-Si en el marco de un proceso, las partes deducen determinada pretensión y el juez en respuesta habla de "ocurra por la vía que corresponda" sin mayores precisiones incumple con la razonable fundamentación que exige el art. 3 del CCC
-
----
-
-## Responsabilidad civil, responsabilidad objetiva, daños y perjuicios, cosa riesgosa
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085343
-- **Caratula:** Videla, Irina c/ Ramos, Ernestina Susana y otros s/ ordinario daños y perjuicios
-- **Fecha:** 2024-08-01
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** responsabilidad civil, responsabilidad objetiva, daños y perjuicios, cosa riesgosa
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3435-800isoiramus
-
-El riesgo de la cosa inerte nunca es la causa exclusiva del daño, pues éste siempre resulta de una agravación o deformación del riesgo que encierra la cosa: manipuleos o uso erróneo, falta de adopción de medidas de seguridad, deficiencias en la...
+Si el usucapiente para complementar el período que se necesita para prescribir se vale de los anteriores poseedores, la cuestión no se dirime con la existencia de un documento de cesión y lo dicho por testigos o cuántos impuestos se pagaron, sino...
 
 ---
 
@@ -15871,6 +15855,22 @@ El lucro cesante debe ser justificado mediante prueba directa, recayendo la carg
 
 ---
 
+## Responsabilidad civil, daño estético, daños y perjuicios
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085345
+- **Caratula:** Videla, Irina c/ Ramos, Ernestina Susana y otros s/ ordinario daños y perjuicios
+- **Fecha:** 2024-08-01
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** responsabilidad civil, daño estético, daños y perjuicios
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5435-800isoiramus
+
+El daño estético no es una tercera categoría autónoma por fuera del binomio daño patrimonial/daño extrapatrimonial o moral. Si aquél no provoca un desorden orgánico o funcional que evidencie limitación física, y que como tal cabría su absorción...
+
+---
+
 ## Responsabilidad civil, responsabilidad objetiva, daños y perjuicios, cosa riesgosa
 
 - **Tipo:** Jurisprudencia
@@ -15887,19 +15887,19 @@ En la responsabilidad objetiva por el riesgo originado en cosas inertes, no es e
 
 ---
 
-## Responsabilidad civil, daño estético, daños y perjuicios
+## Responsabilidad civil, responsabilidad objetiva, daños y perjuicios, cosa riesgosa
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085345
+- **Numero:** I0085343
 - **Caratula:** Videla, Irina c/ Ramos, Ernestina Susana y otros s/ ordinario daños y perjuicios
 - **Fecha:** 2024-08-01
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** responsabilidad civil, daño estético, daños y perjuicios
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5435-800isoiramus
+- **Descriptores:** responsabilidad civil, responsabilidad objetiva, daños y perjuicios, cosa riesgosa
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3435-800isoiramus
 
-El daño estético no es una tercera categoría autónoma por fuera del binomio daño patrimonial/daño extrapatrimonial o moral. Si aquél no provoca un desorden orgánico o funcional que evidencie limitación física, y que como tal cabría su absorción...
+El riesgo de la cosa inerte nunca es la causa exclusiva del daño, pues éste siempre resulta de una agravación o deformación del riesgo que encierra la cosa: manipuleos o uso erróneo, falta de adopción de medidas de seguridad, deficiencias en la...
 
 ---
 
@@ -15919,19 +15919,19 @@ Demostrar que un bien determinado fue adquirido durante la vigencia de la unión
 
 ---
 
-## Honorarios, recurso de apelación (procesal), interpretación de la ley
+## Cuestiones de competencia, prestaciones de la obra social, juicio sumarísimo
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085024
-- **Caratula:** Barreto, Etelvina Gabriela c/ Aranda, Pablo Antonio Y Otro s/ ordinario daños y perjuicios
+- **Numero:** I0085014
+- **Caratula:** Daneri, Pablo Manuel c/ Asociación Mutual Sancor Salud (R.N.E.M.P. N° 1137) s/ sumarísimo (civil)
 - **Fecha:** 2024-07-25
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
-- **Descriptores:** honorarios, recurso de apelación (procesal), interpretación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4205-800isoiramus
+- **Descriptores:** cuestiones de competencia, prestaciones de la obra social, juicio sumarísimo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4105-800isoiramus
 
-La apelación de honorarios "en diligencia" se justificaba en el hecho de que el profesional no tenía a su alcance ni los recursos, ni la bibliografía, ni el tiempo para poder fundamentar.Hoy en día, no existe obstáculo para que la apelación,...
+Si la pretensión está vinculada directamente con las consecuencias de la actividad específica en la prestación médica-asistencial atribuida a una obra social nacional, la competencia corresponde a la justicia federal, en tanto el art. 38 de la Ley...
 
 ---
 
@@ -15967,67 +15967,19 @@ Si bien el Reglamento de Presentaciones Electrónicas no podría modificar una a
 
 ---
 
-## Cuestiones de competencia, prestaciones de la obra social, juicio sumarísimo
+## Honorarios, recurso de apelación (procesal), interpretación de la ley
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085014
-- **Caratula:** Daneri, Pablo Manuel c/ Asociación Mutual Sancor Salud (R.N.E.M.P. N° 1137) s/ sumarísimo (civil)
+- **Numero:** I0085024
+- **Caratula:** Barreto, Etelvina Gabriela c/ Aranda, Pablo Antonio Y Otro s/ ordinario daños y perjuicios
 - **Fecha:** 2024-07-25
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
-- **Descriptores:** cuestiones de competencia, prestaciones de la obra social, juicio sumarísimo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4105-800isoiramus
+- **Descriptores:** honorarios, recurso de apelación (procesal), interpretación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4205-800isoiramus
 
-Si la pretensión está vinculada directamente con las consecuencias de la actividad específica en la prestación médica-asistencial atribuida a una obra social nacional, la competencia corresponde a la justicia federal, en tanto el art. 38 de la Ley...
-
----
-
-## Violencia familiar, violencia de género, medidas cautelares, mascotas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085006
-- **Caratula:** M., R. S. c/ A., J. R. s/ violencia de género
-- **Fecha:** 2024-07-24
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-DERECHOS HUMANOS
-- **Descriptores:** violencia familiar, violencia de género, medidas cautelares, mascotas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6005-800isoiramus
-
-En el marco de una tutela de protección desplegada en función de una denuncia por violencia familiar o de género, la orden cautelar para que el denunciado reintegre las mascotas a la denunciante -tres perros de raza- en base a la verosimilitud de...
-
----
-
-## Violencia familiar, violencia de género, medidas cautelares, mascotas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085004
-- **Caratula:** M., R. S. c/ A., J. R. s/ violencia de género
-- **Fecha:** 2024-07-24
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-DERECHOS HUMANOS
-- **Descriptores:** violencia familiar, violencia de género, medidas cautelares, mascotas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4005-800isoiramus
-
-En el marco de una tutela de protección producto de una denuncia de género, la decisión cautelar que se adopte respecto a la restitución de las mascotas de la pareja -en el caso, tres perros de raza-, debe atender que la cuestión no involucra...
-
----
-
-## Violencia familiar, violencia de género, medidas cautelares, mascotas
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085005
-- **Caratula:** M., R. S. c/ A., J. R. s/ violencia de género
-- **Fecha:** 2024-07-24
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-DERECHOS HUMANOS
-- **Descriptores:** violencia familiar, violencia de género, medidas cautelares, mascotas
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5005-800isoiramus
-
-En el marco de una tutela de protección producto de una denuncia de género, la decisión cautelar de restituir las mascotas a uno de los integrantes de la ex pareja, debe atender que si aquéllas pertenecen a ambos y en razón de que los perros...
+La apelación de honorarios "en diligencia" se justificaba en el hecho de que el profesional no tenía a su alcance ni los recursos, ni la bibliografía, ni el tiempo para poder fundamentar.Hoy en día, no existe obstáculo para que la apelación,...
 
 ---
 
@@ -16047,19 +15999,35 @@ Corresponde rechazar el recurso planteado por quien apeló la decisión que orde
 
 ---
 
-## Obligatoriedad del precedente, sujetos de derecho, tenencia de animales, mascotas, interpretación sistemática, interpretación amplia
+## Violencia familiar, violencia de género, medidas cautelares, mascotas
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0084723
+- **Numero:** I0085006
+- **Caratula:** M., R. S. c/ A., J. R. s/ violencia de género
+- **Fecha:** 2024-07-24
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-DERECHOS HUMANOS
+- **Descriptores:** violencia familiar, violencia de género, medidas cautelares, mascotas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6005-800isoiramus
+
+En el marco de una tutela de protección desplegada en función de una denuncia por violencia familiar o de género, la orden cautelar para que el denunciado reintegre las mascotas a la denunciante -tres perros de raza- en base a la verosimilitud de...
+
+---
+
+## Revocación de sentencia, sujetos de derecho, tenencia de animales, mascotas, interpretación amplia, aplicación analógica de la ley, uniones convivenciales
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0084724
 - **Caratula:** M. R. S. c/ A. J. R. s/ violencia de género
 - **Fecha:** 2024-07-24
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
-- **Descriptores:** obligatoriedad del precedente, sujetos de derecho, tenencia de animales, mascotas, interpretación sistemática, interpretación amplia
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3274-800isoiramus
+- **Descriptores:** revocación de sentencia, sujetos de derecho, tenencia de animales, mascotas, interpretación amplia, analogía, uniones convivenciales
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4274-800isoiramus
 
-Conforme lo estableció la jurisprudencia en temas vinculados a sujetos no humanos (animales), debe aplicarse una interpretación jurídica dinámica que les reconozca su carácter de sujeto de derechos toda vez que se les otorgó la condición de personas...
+La cuestión relativa a la tenencia de los tres canes caniches de quienes integraban una pareja debe abordarse utilizando premisas similares a las empleadas con los humanos modificando en consecuencia la decisión del a quo que dispuso su tenencia...
 
 ---
 
@@ -16095,35 +16063,51 @@ Corresponde revocar lo dispuesto por el a quo que adjudicó en forma exclusiva l
 
 ---
 
-## Revocación de sentencia, sujetos de derecho, tenencia de animales, mascotas, interpretación amplia, aplicación analógica de la ley, uniones convivenciales
+## Violencia familiar, violencia de género, medidas cautelares, mascotas
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0084724
+- **Numero:** I0085004
+- **Caratula:** M., R. S. c/ A., J. R. s/ violencia de género
+- **Fecha:** 2024-07-24
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-DERECHOS HUMANOS
+- **Descriptores:** violencia familiar, violencia de género, medidas cautelares, mascotas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4005-800isoiramus
+
+En el marco de una tutela de protección producto de una denuncia de género, la decisión cautelar que se adopte respecto a la restitución de las mascotas de la pareja -en el caso, tres perros de raza-, debe atender que la cuestión no involucra...
+
+---
+
+## Violencia familiar, violencia de género, medidas cautelares, mascotas
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085005
+- **Caratula:** M., R. S. c/ A., J. R. s/ violencia de género
+- **Fecha:** 2024-07-24
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-DERECHOS HUMANOS
+- **Descriptores:** violencia familiar, violencia de género, medidas cautelares, mascotas
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5005-800isoiramus
+
+En el marco de una tutela de protección producto de una denuncia de género, la decisión cautelar de restituir las mascotas a uno de los integrantes de la ex pareja, debe atender que si aquéllas pertenecen a ambos y en razón de que los perros...
+
+---
+
+## Obligatoriedad del precedente, sujetos de derecho, tenencia de animales, mascotas, interpretación sistemática, interpretación amplia
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0084723
 - **Caratula:** M. R. S. c/ A. J. R. s/ violencia de género
 - **Fecha:** 2024-07-24
 - **Provincia:** Entre Ríos
 - **Materia:** PROCESAL
-- **Descriptores:** revocación de sentencia, sujetos de derecho, tenencia de animales, mascotas, interpretación amplia, analogía, uniones convivenciales
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg4274-800isoiramus
+- **Descriptores:** obligatoriedad del precedente, sujetos de derecho, tenencia de animales, mascotas, interpretación sistemática, interpretación amplia
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg3274-800isoiramus
 
-La cuestión relativa a la tenencia de los tres canes caniches de quienes integraban una pareja debe abordarse utilizando premisas similares a las empleadas con los humanos modificando en consecuencia la decisión del a quo que dispuso su tenencia...
-
----
-
-## Derechos y garantías constitucionales, amparo por mora, derecho a la información
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085026
-- **Caratula:** Pérez, Dante Andrés c/ Municipalidad de Gualeguaychú s/ acción de amparo por mora
-- **Fecha:** 2024-07-07
-- **Provincia:** Entre Ríos
-- **Materia:** CONSTITUCIONAL
-- **Descriptores:** derechos y garantías constitucionales, amparo por mora, derecho a la información
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6205-800isoiramus
-
-La transparencia en las acciones gubernamentales y la rendición de cuentas son fundamentales para evitar eventuales actos arbitrarios, o irregularidades o abuso de poder. De allí que se intenten regular instancias administrativas y judiciales para...
+Conforme lo estableció la jurisprudencia en temas vinculados a sujetos no humanos (animales), debe aplicarse una interpretación jurídica dinámica que les reconozca su carácter de sujeto de derechos toda vez que se les otorgó la condición de personas...
 
 ---
 
@@ -16140,6 +16124,22 @@ La transparencia en las acciones gubernamentales y la rendición de cuentas son 
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg5205-800isoiramus
 
 En términos generales, el derecho a la información pública permite a los ciudadanos acceder a datos y conocimientos necesarios para adoptar decisiones personales y/o participar en actividades públicas. El acceso a esa información conlleva a la idea...
+
+---
+
+## Derechos y garantías constitucionales, amparo por mora, derecho a la información
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085026
+- **Caratula:** Pérez, Dante Andrés c/ Municipalidad de Gualeguaychú s/ acción de amparo por mora
+- **Fecha:** 2024-07-07
+- **Provincia:** Entre Ríos
+- **Materia:** CONSTITUCIONAL
+- **Descriptores:** derechos y garantías constitucionales, amparo por mora, derecho a la información
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg6205-800isoiramus
+
+La transparencia en las acciones gubernamentales y la rendición de cuentas son fundamentales para evitar eventuales actos arbitrarios, o irregularidades o abuso de poder. De allí que se intenten regular instancias administrativas y judiciales para...
 
 ---
 
@@ -16163,22 +16163,6 @@ Tal como lo prevé el art. 1746 CCC, la indemnización por incapacidad sobrevini
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085011
-- **Caratula:** Escobar, Norberto Guillermo c/ Ramírez, Adolfo Francisco Juan Y/O Quien Resulte Responsable s/ ordinario daños y perjuicios
-- **Fecha:** 2024-07-04
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** daño causado con la cosa, eximentes de responsabilidad, uso y habitación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1105-800isoiramus
-
-En los supuestos en que el dueño o guardián aleguen como eximente de responsabilidad que la cosa dañosa fue usada en contra de su voluntad expresa o presunta (art. 1758 CCC), es necesario probar que el uso opuesto a la voluntad configuró una...
-
----
-
-## Daño causado con la cosa, eximentes de responsabilidad, uso y habitación
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0085012
 - **Caratula:** Escobar, Norberto Guillermo c/ Ramírez, Adolfo Francisco Juan Y/O Quien Resulte Responsable s/ ordinario daños y perjuicios
 - **Fecha:** 2024-07-04
@@ -16188,6 +16172,22 @@ En los supuestos en que el dueño o guardián aleguen como eximente de responsab
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg2105-800isoiramus
 
 Si el dueño o guardián alegan el uso de la cosa en contra de su voluntad expresa o presunta (art. 1758 CCC), no quedan liberados de responsabilidad por la sola circunstancia de haber adoptado medidas de precaución para impedirlo, sino cuando han...
+
+---
+
+## Daño causado con la cosa, eximentes de responsabilidad, uso y habitación
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085011
+- **Caratula:** Escobar, Norberto Guillermo c/ Ramírez, Adolfo Francisco Juan Y/O Quien Resulte Responsable s/ ordinario daños y perjuicios
+- **Fecha:** 2024-07-04
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** daño causado con la cosa, eximentes de responsabilidad, uso y habitación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1105-800isoiramus
+
+En los supuestos en que el dueño o guardián aleguen como eximente de responsabilidad que la cosa dañosa fue usada en contra de su voluntad expresa o presunta (art. 1758 CCC), es necesario probar que el uso opuesto a la voluntad configuró una...
 
 ---
 
@@ -16211,22 +16211,6 @@ Si el demandado en una acción reivindicatoria realizó construcciones en el inm
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085001
-- **Caratula:** F., R. M. y A., E. J. c/ s/ divorcio por mutuo consentimiento (incidente de cese y disminución de cuota alimentaria)
-- **Fecha:** 2024-07-03
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** alimentos, mayor de edad, educación
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1005-800isoiramus
-
-Para la procedencia de los alimentos previstos para hijos mayores de 21 años que se capacitan, resulta necesario que la formación sea sostenida, regular y con cierta eficacia de acuerdo a las circunstancias de cada caso.
-
----
-
-## Alimentos, mayor de edad, educación
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
 - **Numero:** I0085002
 - **Caratula:** F., R. M. y A., E. J. c/ s/ divorcio por mutuo consentimiento (incidente de cese y disminución de cuota alimentaria)
 - **Fecha:** 2024-07-03
@@ -16239,19 +16223,19 @@ En el caso de los alimentos previstos para hijos mayores de 21 años que se capa
 
 ---
 
-## Daños y perjuicios, accidente de tránsito, interpretación sistemática, aplicación de la ley
+## Alimentos, mayor de edad, educación
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0085009
-- **Caratula:** González, Ximena Agostina c/ García, Sergio Miguel Y Otros s/ ordinario daños y perjuicios
-- **Fecha:** 2024-07-02
+- **Numero:** I0085001
+- **Caratula:** F., R. M. y A., E. J. c/ s/ divorcio por mutuo consentimiento (incidente de cese y disminución de cuota alimentaria)
+- **Fecha:** 2024-07-03
 - **Provincia:** Entre Ríos
 - **Materia:** CIVIL
-- **Descriptores:** daños y perjuicios, accidente de tránsito, interpretación sistemática, aplicación de la ley
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9005-800isoiramus
+- **Descriptores:** alimentos, mayor de edad, educación
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1005-800isoiramus
 
-Si el reclamante al momento del siniestro vial gozaba de la prioridad de paso por transitar por la derecha, pero lo hacía en un vehículo sin dominio, sin contar con el trámite de registro para conducir, ni seguro, sin casco normalizado y a exceso de...
+Para la procedencia de los alimentos previstos para hijos mayores de 21 años que se capacitan, resulta necesario que la formación sea sostenida, regular y con cierta eficacia de acuerdo a las circunstancias de cada caso.
 
 ---
 
@@ -16271,6 +16255,22 @@ Quien desprecie las normas regulatorias de tránsito y su finalidad con un obrar
 
 ---
 
+## Daños y perjuicios, accidente de tránsito, interpretación sistemática, aplicación de la ley
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0085009
+- **Caratula:** González, Ximena Agostina c/ García, Sergio Miguel Y Otros s/ ordinario daños y perjuicios
+- **Fecha:** 2024-07-02
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** daños y perjuicios, accidente de tránsito, interpretación sistemática, aplicación de la ley
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9005-800isoiramus
+
+Si el reclamante al momento del siniestro vial gozaba de la prioridad de paso por transitar por la derecha, pero lo hacía en un vehículo sin dominio, sin contar con el trámite de registro para conducir, ni seguro, sin casco normalizado y a exceso de...
+
+---
+
 ## Aumento de cuota alimentaria
 
 - **Tipo:** Jurisprudencia
@@ -16284,54 +16284,6 @@ Quien desprecie las normas regulatorias de tránsito y su finalidad con un obrar
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9064-800isoiramus
 
 Corresponde aumentar la cuota alimentaria a cargo del progenitor en favor de sus tres hijas a la suma equivalente a tres y medio salarios mínimos vitales y confirmar la obligación de los abuelos de hacerse cargo en forma subsidiaria de los alimentos...
-
----
-
-## Actuaciones administrativas, honorarios, base regulatoria, homologación del acuerdo
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0085139
-- **Caratula:** B. G. A. c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ regulación de honorarios
-- **Fecha:** 2024-05-31
-- **Provincia:** Entre Ríos
-- **Materia:** PROCESAL-CIVIL
-- **Descriptores:** actuaciones administrativas, honorarios, base regulatoria, homologación del acuerdo
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9315-800isoiramus
-
-El criterio correcto para determinar la cuantía económica de la indemnización que corresponde en casos de infortunios laborales indica que los intereses se adicionarán al capital tomando como dies a quo el día del siniestro, criterio que aparece...
-
----
-
-## Alimentos extraordinarios, responsabilidad parental
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0084669
-- **Caratula:** L. M. S. c/ T. H. A. s/ incidente aumento cuota alimentaria
-- **Fecha:** 2024-05-31
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL
-- **Descriptores:** alimentos extraordinarios, responsabilidad parental
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9664-800isoiramus
-
-Los alimentos extraordinarios derivan de necesidades que no fueron previstas al momento de establecerse el monto de la cuota ordinaria, por ser sobrevinientes, pero que los progenitores deben cubrir por responder a las necesidades de cuidado y...
-
----
-
-## Procedencia del recurso, alimentos extraordinarios, responsabilidad parental
-
-- **Tipo:** Jurisprudencia
-- **Ambito:** Entre Ríos
-- **Numero:** I0084668
-- **Caratula:** L. M. S. c/ T. H. A. s/ incidente aumento cuota alimentaria
-- **Fecha:** 2024-05-31
-- **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** procedencia del recurso, alimentos extraordinarios, responsabilidad parental
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8664-800isoiramus
-
-Resulta procedente el recurso de apelación incoado contra la sentencia que desestimó el planteo de alimentos extraordinarios por cumpleaños de quince, y en su mérito, el padre debe reembolsar el 50% de los gastos que fueron afrontados por la madre,...
 
 ---
 
@@ -16351,6 +16303,22 @@ El principio de tipicidad probatorio y la reglamentación normativa vigente (Res
 
 ---
 
+## Procedencia del recurso, alimentos extraordinarios, responsabilidad parental
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0084668
+- **Caratula:** L. M. S. c/ T. H. A. s/ incidente aumento cuota alimentaria
+- **Fecha:** 2024-05-31
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** procedencia del recurso, alimentos extraordinarios, responsabilidad parental
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg8664-800isoiramus
+
+Resulta procedente el recurso de apelación incoado contra la sentencia que desestimó el planteo de alimentos extraordinarios por cumpleaños de quince, y en su mérito, el padre debe reembolsar el 50% de los gastos que fueron afrontados por la madre,...
+
+---
+
 ## Recurso de inaplicabilidad de ley, aplicación de la ley, pago, inconstitucionalidad
 
 - **Tipo:** Jurisprudencia
@@ -16364,6 +16332,38 @@ El principio de tipicidad probatorio y la reglamentación normativa vigente (Res
 - **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg7215-800isoiramus
 
 No aparece justo, ni lógico que el cliente que se vio obligado a estar en juicio y lo ganó deba asumir la parte de los honorarios de sus abogados que quedan fuera de la prorrata, o de lo contrario, esa cuota no resultará cancelada por nadie, con el...
+
+---
+
+## Relaciones de familia, alimentos extraordinarios, presunciones, costo de vida
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0084861
+- **Caratula:** L., M. S. C c/ T., H. A. S s/ Incidente aumento cuota alimentaria
+- **Fecha:** 2024-05-31
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL-PROCESAL
+- **Descriptores:** relaciones de familia, alimentos extraordinarios, presunciones, costo de vida
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1684-800isoiramus
+
+Si el progenitor demandado no efectuó una oposición expresa y documentada a la celebración de la fiesta de 15 años de su hija -lo que autoriza a presumir su conformidad tácita (art. 641 CCC-)-, sino que, por el contrario, fue él mismo quien acompañó...
+
+---
+
+## Alimentos extraordinarios, responsabilidad parental
+
+- **Tipo:** Jurisprudencia
+- **Ambito:** Entre Ríos
+- **Numero:** I0084669
+- **Caratula:** L. M. S. c/ T. H. A. s/ incidente aumento cuota alimentaria
+- **Fecha:** 2024-05-31
+- **Provincia:** Entre Ríos
+- **Materia:** CIVIL
+- **Descriptores:** alimentos extraordinarios, responsabilidad parental
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9664-800isoiramus
+
+Los alimentos extraordinarios derivan de necesidades que no fueron previstas al momento de establecerse el monto de la cuota ordinaria, por ser sobrevinientes, pero que los progenitores deben cubrir por responder a las necesidades de cuidado y...
 
 ---
 
@@ -16383,18 +16383,18 @@ En un proceso monitorio, aun cuando puede constatarse una inactividad superior a
 
 ---
 
-## Relaciones de familia, alimentos extraordinarios, presunciones, costo de vida
+## Actuaciones administrativas, honorarios, base regulatoria, homologación del acuerdo
 
 - **Tipo:** Jurisprudencia
 - **Ambito:** Entre Ríos
-- **Numero:** I0084861
-- **Caratula:** L., M. S. C c/ T., H. A. S s/ Incidente aumento cuota alimentaria
+- **Numero:** I0085139
+- **Caratula:** B. G. A. c/ Instituto Autárquico Provincial del Seguro de Entre Rios s/ regulación de honorarios
 - **Fecha:** 2024-05-31
 - **Provincia:** Entre Ríos
-- **Materia:** CIVIL-PROCESAL
-- **Descriptores:** relaciones de familia, alimentos extraordinarios, presunciones, costo de vida
-- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg1684-800isoiramus
+- **Materia:** PROCESAL-CIVIL
+- **Descriptores:** actuaciones administrativas, honorarios, base regulatoria, homologación del acuerdo
+- **Fuente:** https://www.saij.gob.ar/123456789-0abc-defg9315-800isoiramus
 
-Si el progenitor demandado no efectuó una oposición expresa y documentada a la celebración de la fiesta de 15 años de su hija -lo que autoriza a presumir su conformidad tácita (art. 641 CCC-)-, sino que, por el contrario, fue él mismo quien acompañó...
+El criterio correcto para determinar la cuantía económica de la indemnización que corresponde en casos de infortunios laborales indica que los intereses se adicionarán al capital tomando como dies a quo el día del siniestro, criterio que aparece...
 
 ---
